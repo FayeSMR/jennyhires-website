@@ -22,7 +22,7 @@ Open http://localhost:4173/. The interactive workspace is at http://localhost:41
 
 ## Current page
 
-Human-led hero → reference logo strip → concise before/after comparison → compact interactive Jenny workspace → audience paths → restored recruitment-expertise block → draft testimonials → closing CTA → footer.
+Hero headline and actions → compact interactive Jenny workspace → reference logo strip → concise before/after comparison → audience paths → restored recruitment-expertise block → draft testimonials → closing CTA → footer. The interactive workspace replaces the former hero photo.
 
 The interactive workspace replaces the former black workflow, capability carousel and differentiation sections. A concise before/after comparison has been restored above it, covering forgotten talent, manual research, stalled candidate conversations and a day dominated by administration. The admin-time wording describes that scenario rather than claiming an industry-wide statistic. The remaining information is retained across five views:
 

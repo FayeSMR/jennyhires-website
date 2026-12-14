@@ -7,8 +7,8 @@
   <meta name="description" content="JennyHires — Jenny helps recruiters find candidates, develop business and make more placements.">
   <title>JennyHires — Your recruitment partner</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261214-agentic-headline">
-  <script src="app.js?v=20261214-agentic-headline" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261214-hero-platform-headline">
+  <script src="app.js?v=20261214-hero-platform-headline" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -45,25 +45,67 @@
 
   <main id="main">
     <section class="hero section-wrap" aria-labelledby="hero-title">
-      <h1 id="hero-title">The unique Agentic AI solution to make your recruitment process successful</h1>
+      <h1 id="hero-title"><span>The unique Agentic AI solution to make</span> <span>your recruitment process successful</span></h1>
       <p class="hero-description" id="hero-description">Jenny helps you find talent, uncover new business opportunities and manage everyday recruitment tasks, giving you more time with candidates and clients.</p>
       <div class="hero-actions">
         <a class="button" data-contact data-book-demo id="hero-cta" href="#contact">Book a demo</a>
         <a class="button hero-secondary" href="#product" data-get-started>Get started</a>
       </div>
 
-      <div class="hero-visual">
-        <img class="team-image" src="assets/generated/recruiter-hero-v1.jpg" alt="A recruiter working at her laptop in a bright modern office" fetchpriority="high" width="1672" height="941">
-        <a class="panel-contact" href="#demo-enquiry" data-contact data-book-demo>Book a demo</a>
-        <div class="panel-copy"><h2>You lead.<br>Jenny supports you.</h2><p>You build the relationships.<br>You decide what happens next.</p></div>
-        <div class="role-labels" aria-label="Explore how Jenny supports recruiters">
-          <a class="role-label" href="#product" data-tour-step="candidates"><span class="role-initial" aria-hidden="true">J</span><span>Candidate discovery<small>Build your next shortlist</small></span></a>
-          <a class="role-label" href="#product" data-tour-step="business"><span class="role-initial" aria-hidden="true">J</span><span>Business development<small>Find new opportunities</small></span></a>
-          <a class="role-label" href="#product" data-tour-step="admin"><span class="role-initial" aria-hidden="true">J</span><span>Administration<small>Make time for people</small></span></a>
-          <a class="role-label" href="#product" data-tour-step="candidates"><span class="role-initial" aria-hidden="true">J</span><span>Talent discovery<small>Look beyond your usual search</small></span></a>
+    </section>
+
+    <section class="product-tour product-tour-hero section-wrap" id="product" aria-labelledby="product-title">
+      <div class="tour-heading"><h2 id="product-title">Put Jenny to work alongside you.</h2></div>
+      <div class="tour-window" id="client-access">
+<svg class="workspace-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+            <symbol id="ui-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10h-6v-7H9v7H3z"/></symbol>
+            <symbol id="ui-inbox" viewBox="0 0 24 24"><path d="M4 4h16l2 10v6H2v-6L4 4Z M2 14h6l2 3h4l2-3h6"/></symbol>
+            <symbol id="ui-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M2 21v-3a7 7 0 0 1 14 0v3 M17 5a3 3 0 0 1 0 6 M19 15c2 1 3 3 3 6"/></symbol>
+            <symbol id="ui-connect" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M6 9v6a3 3 0 0 0 3 3h6 M9 6h6a3 3 0 0 1 3 3v6"/></symbol>
+            <symbol id="ui-project" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M8 5V2h8v3 M3 11h18"/></symbol>
+            <symbol id="ui-plus" viewBox="0 0 24 24"><path d="M12 4v16 M4 12h16"/></symbol>
+          </defs></svg>
+        <aside class="tour-sidebar"><div class="tour-brand"><span class="jenny-orbit" aria-hidden="true">j</span><strong>Jenny Hires</strong></div><span class="tour-nav-label">YOUR WORKSPACE</span><div class="tour-tablist" role="tablist" aria-label="Explore Jenny’s workflow" aria-orientation="vertical">
+<button id="tour-tab-brief" class="tour-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="tour-panel-brief" tabindex="0" data-tour-step="brief"><svg aria-hidden="true"><use href="#ui-plus"/></svg>Your brief</button>
+<button id="tour-tab-candidates" class="tour-tab" type="button" role="tab" aria-selected="false" aria-controls="tour-panel-candidates" tabindex="-1" data-tour-step="candidates"><svg aria-hidden="true"><use href="#ui-people"/></svg>Candidates</button>
+<button id="tour-tab-business" class="tour-tab" type="button" role="tab" aria-selected="false" aria-controls="tour-panel-business" tabindex="-1" data-tour-step="business"><svg aria-hidden="true"><use href="#ui-project"/></svg>Client opportunities</button>
+<button id="tour-tab-admin" class="tour-tab" type="button" role="tab" aria-selected="false" aria-controls="tour-panel-admin" tabindex="-1" data-tour-step="admin"><svg aria-hidden="true"><use href="#ui-inbox"/></svg>Everyday admin</button>
+<button id="tour-tab-review" class="tour-tab" type="button" role="tab" aria-selected="false" aria-controls="tour-panel-review" tabindex="-1" data-tour-step="review"><svg aria-hidden="true"><use href="#ui-home"/></svg>Your review</button>
+        </div><div class="tour-sidebar-note"><span class="tour-user" aria-hidden="true">Y</span><div><strong>You lead.</strong><span>Jenny supports.</span></div></div></aside>
+        <div class="tour-demo-cursor" aria-hidden="true" hidden><span class="tour-demo-click"></span><svg viewBox="0 0 24 30"><path d="M3 2v23l6-6 4 9 5-2-4-9h9L3 2Z" fill="#111" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+        <div class="tour-workspace"><div class="tour-topbar"><span>Workspace <span class="tour-breadcrumb" id="tour-breadcrumb">Your brief</span></span><div class="tour-preview-controls"><span class="tour-example-label">Example data</span><button id="tour-demo-toggle" type="button" aria-label="Pause animated preview" aria-pressed="true"><span class="tour-demo-toggle-icon" aria-hidden="true">Ⅱ</span><span class="tour-demo-toggle-label">Pause preview</span></button></div></div>
+          <div class="tour-stage-layout">
+            <div class="tour-panels">
+              <section class="tour-panel" id="tour-panel-brief" role="tabpanel" aria-labelledby="tour-tab-brief" tabindex="-1">
+                <div class="tour-panel-header"><span class="tour-kicker">START WITH YOUR TASK</span><h3>Tell Jenny who you need.</h3><p>A role to fill, an opportunity to explore. You set the priorities.</p></div>
+                <form id="tour-brief-form" novalidate><label for="tour-brief-input">Your recruitment brief</label><textarea id="tour-brief-input" name="brief" rows="4" maxlength="600" required>Find software developers in Miami with JavaScript and React experience.</textarea><p id="tour-brief-error" class="tour-brief-error" role="alert" hidden></p><div class="tour-form-bottom"><span>This preview uses prepared examples.<br>No live search is run.</span><button class="tour-action" type="submit">Prepare example</button></div></form>
+                <details class="tour-context"><summary>The work Jenny helps you move forward</summary><div><p><strong>A thin shortlist.</strong> More people to discover, less time to search.</p><p><strong>Unanswered follow-ups.</strong> Candidate updates and client conversations to prepare.</p><p><strong>Everyday admin.</strong> Research, records and details competing for your time.</p></div></details>
+              </section>
+              <section class="tour-panel" id="tour-panel-candidates" role="tabpanel" aria-labelledby="tour-tab-candidates" tabindex="-1" hidden>
+                <div class="tour-panel-header"><span class="tour-kicker">CANDIDATE DISCOVERY</span><h3>Your next shortlist starts here.</h3><p>Explore experience, including people worth another look. Your judgment leads.</p></div><div class="tour-brief-reference"><span>Your brief</span><p class="tour-current-brief"></p></div><span class="tour-list-label">EXAMPLE PROFILES</span><div class="tour-candidates">
+<article class="tour-candidate"><div class="tour-person"><span class="tour-initials" aria-hidden="true">EM</span><div><h4>Emma</h4><p>Software developer · Miami</p></div><label class="tour-selection"><input type="checkbox" data-candidate="emma" aria-label="Add Emma to your review"><span>Add to review</span></label></div><p class="tour-skills">JavaScript · React · Product teams</p><details><summary>View experience</summary><p>Example experience includes frontend development and working with product teams. Confirm role requirements and availability in a conversation.</p></details></article>
+<article class="tour-candidate"><div class="tour-person"><span class="tour-initials" aria-hidden="true">ML</span><div><h4>Marco</h4><p>Frontend engineer · Miami</p></div><label class="tour-selection"><input type="checkbox" data-candidate="marco" aria-label="Add Marco to your review"><span>Add to review</span></label></div><p class="tour-skills">React · TypeScript · Web applications</p><details><summary>View experience</summary><p>Example experience includes web applications and frontend engineering. Review the full background against your brief.</p></details></article>
+<article class="tour-candidate"><div class="tour-person"><span class="tour-initials" aria-hidden="true">AK</span><div><h4>Alex</h4><p>Full-stack developer · Remote</p></div><label class="tour-selection"><input type="checkbox" data-candidate="alex" aria-label="Add Alex to your review"><span>Add to review</span></label></div><p class="tour-skills">JavaScript · Node.js · Collaboration</p><details><summary>View experience</summary><p>Example experience includes development across the stack. Explore transferable skills and location preferences with the candidate.</p></details></article>
+                </div><div class="tour-panel-actions"><span id="tour-selection-count" aria-live="polite">No profiles selected</span><button class="tour-action" type="button" data-tour-step="review" data-focus-panel>Review selected profiles</button></div>
+              </section>
+              <section class="tour-panel" id="tour-panel-business" role="tabpanel" aria-labelledby="tour-tab-business" tabindex="-1" hidden>
+                <div class="tour-panel-header"><span class="tour-kicker">BUSINESS DEVELOPMENT</span><h3>Turn research into conversations.</h3><p>Explore potential opportunities and prepare for your next client relationship.</p></div>
+                <article class="tour-opportunity"><div class="tour-opportunity-heading"><span class="tour-company-mark" aria-hidden="true">P</span><div><h4>Product studio</h4><p>Example opportunity · Frontend hiring</p></div><span class="tour-tag">To explore</span></div><p class="tour-opportunity-context">A starting point for a conversation about their next engineering hire.</p><details><summary>Prepare conversation</summary><label>Conversation notes<textarea rows="3" aria-label="Product studio conversation notes">Ask about upcoming frontend roles, the skills they need and how their team makes hiring decisions.</textarea></label><p class="tour-small-note">Editable example notes. Nothing is sent.</p></details></article>
+                <article class="tour-opportunity"><div class="tour-opportunity-heading"><span class="tour-company-mark" aria-hidden="true">S</span><div><h4>Growing software team</h4><p>Example opportunity · Team expansion</p></div><span class="tour-tag">To explore</span></div><p class="tour-opportunity-context">Preparation for a discussion about hiring plans and specialist talent.</p><details><summary>Prepare conversation</summary><label>Conversation notes<textarea rows="3" aria-label="Software team conversation notes">Explore the team’s growth plans, roles that are difficult to fill and where recruitment support would help.</textarea></label><p class="tour-small-note">Editable example notes. Nothing is sent.</p></details></article>
+              </section>
+              <section class="tour-panel" id="tour-panel-admin" role="tabpanel" aria-labelledby="tour-tab-admin" tabindex="-1" hidden>
+                <div class="tour-panel-header"><span class="tour-kicker">EVERYDAY ADMINISTRATION</span><h3>Make room for people.</h3><p>Keep follow-ups, feedback and the work around each placement in view.</p></div><div class="tour-task-list">
+                  <label class="tour-task"><input type="checkbox"><span>Prepare candidate follow-ups</span><small>To review</small></label><label class="tour-task"><input type="checkbox"><span>Collect interview feedback</span><small>To review</small></label><label class="tour-task"><input type="checkbox"><span>Update placement notes</span><small>To review</small></label>
+                </div><label class="tour-draft-label" for="tour-followup">Candidate follow-up · Example draft</label><textarea id="tour-followup" rows="4">Hi Emma, I wanted to follow up on the software development role we discussed. Would you be available for a conversation this week?</textarea><p class="tour-small-note">Edit the preparation. Review the details. You choose what to send.</p>
+              </section>
+              <section class="tour-panel" id="tour-panel-review" role="tabpanel" aria-labelledby="tour-tab-review" tabindex="-1" hidden>
+                <div class="tour-panel-header"><span class="tour-kicker">YOUR JUDGMENT</span><h3>You lead. Jenny supports you.</h3><p>Recruitment expertise and technology, working alongside the person doing the job.</p></div><div class="tour-review-selection"><span class="tour-list-label">YOUR SELECTED EXAMPLE PROFILES</span><div id="tour-review-profiles"></div></div><div class="tour-expertise"><div><strong>Market knowledge</strong><span>You know your industry.</span></div><div><strong>Relationships</strong><span>You know your people.</span></div><div><strong>Judgment</strong><span>You make the call.</span></div></div><div class="tour-review-checks"><label><input type="checkbox">Role requirements checked</label><label><input type="checkbox">Experience reviewed</label><label><input type="checkbox">Candidate conversation planned</label></div><div class="tour-panel-actions"><span>Decisions and relationships stay with you.</span><button class="tour-secondary-action" type="button" data-tour-step="brief" data-focus-panel>Edit your brief</button></div>
+              </section>
+            </div>
+            <aside class="tour-guide"><span class="jenny-orbit" aria-hidden="true">j</span><h3>Alongside your work.</h3><div><span class="tour-guide-label">JENNY’S PART</span><p id="tour-guide-jenny"></p></div><div><span class="tour-guide-label">YOUR PART</span><p id="tour-guide-you"></p></div><div class="tour-guide-people"><img src="assets/people/recruiter-man.jpg" alt="" width="27" height="27"><img src="assets/portrait.jpg" alt="" width="27" height="27"><span>Built around people.</span></div></aside>
+          </div><div class="tour-bottom-bar"><span class="tour-status-dot" aria-hidden="true"></span><p id="tour-status" role="status">Your brief sets the direction.</p></div>
         </div>
       </div>
-
     </section>
 
     <section class="logo-section" id="services" aria-labelledby="logos-title">
@@ -148,60 +190,6 @@
           <a class="reference-flow-node" href="#product" data-tour-step="admin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4V4Z M8 8h8 M8 12h5"/></svg><span>Make time for conversations</span><span class="reference-node-mark" aria-hidden="true">✓</span></a><span class="reference-flow-line" aria-hidden="true"></span>
           <a class="reference-flow-plus" href="#product" data-get-started aria-label="Get started">+</a></div>
         </div></article>
-      </div>
-    </section>
-
-    <section class="product-tour section-wrap" id="product" aria-labelledby="product-title">
-      <div class="tour-heading"><h2 id="product-title">Put Jenny to work alongside you.</h2></div>
-      <div class="tour-window" id="client-access">
-<svg class="workspace-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
-            <symbol id="ui-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10h-6v-7H9v7H3z"/></symbol>
-            <symbol id="ui-inbox" viewBox="0 0 24 24"><path d="M4 4h16l2 10v6H2v-6L4 4Z M2 14h6l2 3h4l2-3h6"/></symbol>
-            <symbol id="ui-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M2 21v-3a7 7 0 0 1 14 0v3 M17 5a3 3 0 0 1 0 6 M19 15c2 1 3 3 3 6"/></symbol>
-            <symbol id="ui-connect" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M6 9v6a3 3 0 0 0 3 3h6 M9 6h6a3 3 0 0 1 3 3v6"/></symbol>
-            <symbol id="ui-project" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M8 5V2h8v3 M3 11h18"/></symbol>
-            <symbol id="ui-plus" viewBox="0 0 24 24"><path d="M12 4v16 M4 12h16"/></symbol>
-          </defs></svg>
-        <aside class="tour-sidebar"><div class="tour-brand"><span class="jenny-orbit" aria-hidden="true">j</span><strong>Jenny Hires</strong></div><span class="tour-nav-label">YOUR WORKSPACE</span><div class="tour-tablist" role="tablist" aria-label="Explore Jenny’s workflow" aria-orientation="vertical">
-<button id="tour-tab-brief" class="tour-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="tour-panel-brief" tabindex="0" data-tour-step="brief"><svg aria-hidden="true"><use href="#ui-plus"/></svg>Your brief</button>
-<button id="tour-tab-candidates" class="tour-tab" type="button" role="tab" aria-selected="false" aria-controls="tour-panel-candidates" tabindex="-1" data-tour-step="candidates"><svg aria-hidden="true"><use href="#ui-people"/></svg>Candidates</button>
-<button id="tour-tab-business" class="tour-tab" type="button" role="tab" aria-selected="false" aria-controls="tour-panel-business" tabindex="-1" data-tour-step="business"><svg aria-hidden="true"><use href="#ui-project"/></svg>Client opportunities</button>
-<button id="tour-tab-admin" class="tour-tab" type="button" role="tab" aria-selected="false" aria-controls="tour-panel-admin" tabindex="-1" data-tour-step="admin"><svg aria-hidden="true"><use href="#ui-inbox"/></svg>Everyday admin</button>
-<button id="tour-tab-review" class="tour-tab" type="button" role="tab" aria-selected="false" aria-controls="tour-panel-review" tabindex="-1" data-tour-step="review"><svg aria-hidden="true"><use href="#ui-home"/></svg>Your review</button>
-        </div><div class="tour-sidebar-note"><span class="tour-user" aria-hidden="true">Y</span><div><strong>You lead.</strong><span>Jenny supports.</span></div></div></aside>
-        <div class="tour-demo-cursor" aria-hidden="true" hidden><span class="tour-demo-click"></span><svg viewBox="0 0 24 30"><path d="M3 2v23l6-6 4 9 5-2-4-9h9L3 2Z" fill="#111" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
-        <div class="tour-workspace"><div class="tour-topbar"><span>Workspace <span class="tour-breadcrumb" id="tour-breadcrumb">Your brief</span></span><div class="tour-preview-controls"><span class="tour-example-label">Example data</span><button id="tour-demo-toggle" type="button" aria-label="Pause animated preview" aria-pressed="true"><span class="tour-demo-toggle-icon" aria-hidden="true">Ⅱ</span><span class="tour-demo-toggle-label">Pause preview</span></button></div></div>
-          <div class="tour-stage-layout">
-            <div class="tour-panels">
-              <section class="tour-panel" id="tour-panel-brief" role="tabpanel" aria-labelledby="tour-tab-brief" tabindex="-1">
-                <div class="tour-panel-header"><span class="tour-kicker">START WITH YOUR TASK</span><h3>Tell Jenny who you need.</h3><p>A role to fill, an opportunity to explore. You set the priorities.</p></div>
-                <form id="tour-brief-form" novalidate><label for="tour-brief-input">Your recruitment brief</label><textarea id="tour-brief-input" name="brief" rows="4" maxlength="600" required>Find software developers in Miami with JavaScript and React experience.</textarea><p id="tour-brief-error" class="tour-brief-error" role="alert" hidden></p><div class="tour-form-bottom"><span>This preview uses prepared examples.<br>No live search is run.</span><button class="tour-action" type="submit">Prepare example</button></div></form>
-                <details class="tour-context"><summary>The work Jenny helps you move forward</summary><div><p><strong>A thin shortlist.</strong> More people to discover, less time to search.</p><p><strong>Unanswered follow-ups.</strong> Candidate updates and client conversations to prepare.</p><p><strong>Everyday admin.</strong> Research, records and details competing for your time.</p></div></details>
-              </section>
-              <section class="tour-panel" id="tour-panel-candidates" role="tabpanel" aria-labelledby="tour-tab-candidates" tabindex="-1" hidden>
-                <div class="tour-panel-header"><span class="tour-kicker">CANDIDATE DISCOVERY</span><h3>Your next shortlist starts here.</h3><p>Explore experience, including people worth another look. Your judgment leads.</p></div><div class="tour-brief-reference"><span>Your brief</span><p class="tour-current-brief"></p></div><span class="tour-list-label">EXAMPLE PROFILES</span><div class="tour-candidates">
-<article class="tour-candidate"><div class="tour-person"><span class="tour-initials" aria-hidden="true">EM</span><div><h4>Emma</h4><p>Software developer · Miami</p></div><label class="tour-selection"><input type="checkbox" data-candidate="emma" aria-label="Add Emma to your review"><span>Add to review</span></label></div><p class="tour-skills">JavaScript · React · Product teams</p><details><summary>View experience</summary><p>Example experience includes frontend development and working with product teams. Confirm role requirements and availability in a conversation.</p></details></article>
-<article class="tour-candidate"><div class="tour-person"><span class="tour-initials" aria-hidden="true">ML</span><div><h4>Marco</h4><p>Frontend engineer · Miami</p></div><label class="tour-selection"><input type="checkbox" data-candidate="marco" aria-label="Add Marco to your review"><span>Add to review</span></label></div><p class="tour-skills">React · TypeScript · Web applications</p><details><summary>View experience</summary><p>Example experience includes web applications and frontend engineering. Review the full background against your brief.</p></details></article>
-<article class="tour-candidate"><div class="tour-person"><span class="tour-initials" aria-hidden="true">AK</span><div><h4>Alex</h4><p>Full-stack developer · Remote</p></div><label class="tour-selection"><input type="checkbox" data-candidate="alex" aria-label="Add Alex to your review"><span>Add to review</span></label></div><p class="tour-skills">JavaScript · Node.js · Collaboration</p><details><summary>View experience</summary><p>Example experience includes development across the stack. Explore transferable skills and location preferences with the candidate.</p></details></article>
-                </div><div class="tour-panel-actions"><span id="tour-selection-count" aria-live="polite">No profiles selected</span><button class="tour-action" type="button" data-tour-step="review" data-focus-panel>Review selected profiles</button></div>
-              </section>
-              <section class="tour-panel" id="tour-panel-business" role="tabpanel" aria-labelledby="tour-tab-business" tabindex="-1" hidden>
-                <div class="tour-panel-header"><span class="tour-kicker">BUSINESS DEVELOPMENT</span><h3>Turn research into conversations.</h3><p>Explore potential opportunities and prepare for your next client relationship.</p></div>
-                <article class="tour-opportunity"><div class="tour-opportunity-heading"><span class="tour-company-mark" aria-hidden="true">P</span><div><h4>Product studio</h4><p>Example opportunity · Frontend hiring</p></div><span class="tour-tag">To explore</span></div><p class="tour-opportunity-context">A starting point for a conversation about their next engineering hire.</p><details><summary>Prepare conversation</summary><label>Conversation notes<textarea rows="3" aria-label="Product studio conversation notes">Ask about upcoming frontend roles, the skills they need and how their team makes hiring decisions.</textarea></label><p class="tour-small-note">Editable example notes. Nothing is sent.</p></details></article>
-                <article class="tour-opportunity"><div class="tour-opportunity-heading"><span class="tour-company-mark" aria-hidden="true">S</span><div><h4>Growing software team</h4><p>Example opportunity · Team expansion</p></div><span class="tour-tag">To explore</span></div><p class="tour-opportunity-context">Preparation for a discussion about hiring plans and specialist talent.</p><details><summary>Prepare conversation</summary><label>Conversation notes<textarea rows="3" aria-label="Software team conversation notes">Explore the team’s growth plans, roles that are difficult to fill and where recruitment support would help.</textarea></label><p class="tour-small-note">Editable example notes. Nothing is sent.</p></details></article>
-              </section>
-              <section class="tour-panel" id="tour-panel-admin" role="tabpanel" aria-labelledby="tour-tab-admin" tabindex="-1" hidden>
-                <div class="tour-panel-header"><span class="tour-kicker">EVERYDAY ADMINISTRATION</span><h3>Make room for people.</h3><p>Keep follow-ups, feedback and the work around each placement in view.</p></div><div class="tour-task-list">
-                  <label class="tour-task"><input type="checkbox"><span>Prepare candidate follow-ups</span><small>To review</small></label><label class="tour-task"><input type="checkbox"><span>Collect interview feedback</span><small>To review</small></label><label class="tour-task"><input type="checkbox"><span>Update placement notes</span><small>To review</small></label>
-                </div><label class="tour-draft-label" for="tour-followup">Candidate follow-up · Example draft</label><textarea id="tour-followup" rows="4">Hi Emma, I wanted to follow up on the software development role we discussed. Would you be available for a conversation this week?</textarea><p class="tour-small-note">Edit the preparation. Review the details. You choose what to send.</p>
-              </section>
-              <section class="tour-panel" id="tour-panel-review" role="tabpanel" aria-labelledby="tour-tab-review" tabindex="-1" hidden>
-                <div class="tour-panel-header"><span class="tour-kicker">YOUR JUDGMENT</span><h3>You lead. Jenny supports you.</h3><p>Recruitment expertise and technology, working alongside the person doing the job.</p></div><div class="tour-review-selection"><span class="tour-list-label">YOUR SELECTED EXAMPLE PROFILES</span><div id="tour-review-profiles"></div></div><div class="tour-expertise"><div><strong>Market knowledge</strong><span>You know your industry.</span></div><div><strong>Relationships</strong><span>You know your people.</span></div><div><strong>Judgment</strong><span>You make the call.</span></div></div><div class="tour-review-checks"><label><input type="checkbox">Role requirements checked</label><label><input type="checkbox">Experience reviewed</label><label><input type="checkbox">Candidate conversation planned</label></div><div class="tour-panel-actions"><span>Decisions and relationships stay with you.</span><button class="tour-secondary-action" type="button" data-tour-step="brief" data-focus-panel>Edit your brief</button></div>
-              </section>
-            </div>
-            <aside class="tour-guide"><span class="jenny-orbit" aria-hidden="true">j</span><h3>Alongside your work.</h3><div><span class="tour-guide-label">JENNY’S PART</span><p id="tour-guide-jenny"></p></div><div><span class="tour-guide-label">YOUR PART</span><p id="tour-guide-you"></p></div><div class="tour-guide-people"><img src="assets/people/recruiter-man.jpg" alt="" width="27" height="27"><img src="assets/portrait.jpg" alt="" width="27" height="27"><span>Built around people.</span></div></aside>
-          </div><div class="tour-bottom-bar"><span class="tour-status-dot" aria-hidden="true"></span><p id="tour-status" role="status">Your brief sets the direction.</p></div>
-        </div>
       </div>
     </section>
 

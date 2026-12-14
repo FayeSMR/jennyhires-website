@@ -350,22 +350,11 @@ document.querySelectorAll('[data-social]').forEach(button => button.addEventList
 
 // Solid sticky navigation and simultaneous reveals of complete content blocks.
 const siteHeader = document.querySelector('.header');
-const heroVisual = document.querySelector('.hero-visual');
-const heroPhoto = heroVisual.querySelector('.team-image');
 let scrollEffectFrame = 0;
 
 function updateScrollEffects() {
   scrollEffectFrame = 0;
   siteHeader.classList.toggle('is-scrolled', window.scrollY > 8 && siteHeader.getBoundingClientRect().top <= 1);
-  if (motionPreference.matches) return;
-
-  const heroBounds = heroVisual.getBoundingClientRect();
-  if (heroBounds.bottom > 0 && heroBounds.top < window.innerHeight) {
-    const shift = Math.max(-12, Math.min(12, (window.innerHeight * .45 - heroBounds.top) * .035));
-    heroPhoto.style.setProperty('--hero-shift', `${shift.toFixed(2)}px`);
-  }
-
-
 }
 function queueScrollEffects() {
   if (!scrollEffectFrame) scrollEffectFrame = requestAnimationFrame(updateScrollEffects);
@@ -377,7 +366,7 @@ updateScrollEffects();
 
 if (!motionPreference.matches && 'IntersectionObserver' in window) {
   // Animate complete headings and information groups together, with no word or column staggering.
-  const revealTargets = [...document.querySelectorAll('.hero h1, .hero-description, .hero-actions, .hero-visual, .tour-before-after, .product-tour, .audience-heading-row, .audience-grid, .about, .testimonials, .closing-intro, .footer-top')];
+  const revealTargets = [...document.querySelectorAll('.hero h1, .hero-description, .hero-actions, .tour-before-after, .product-tour, .audience-heading-row, .audience-grid, .about, .testimonials, .closing-intro, .footer-top')];
   revealTargets.forEach(target => target.classList.add('motion-reveal'));
   function reveal(target) {
     target.classList.add('is-revealed');
