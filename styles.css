@@ -40,6 +40,7 @@
 }
 .hero h1 {
   max-width: 800px;
+  text-wrap: balance;
   margin: 0 auto;
   font-size: clamp(48px, 4.9vw, 70px);
   line-height: 1.02;
