@@ -55,7 +55,7 @@ Proposed path: `/`
 
 ### Hero
 
-Find the right candidates.  
+Find the right candidates.
 Make more placements.
 
 Jenny helps you discover relevant talent, prepare for client conversations and keep everyday recruitment tasks moving. Make more time for candidates and clients.
@@ -262,7 +262,7 @@ Proposed path: `/solutions/everyday-administration`
 
 ### Hero
 
-Keep the details moving.  
+Keep the details moving.
 Make room for people.
 
 Follow-ups, candidate updates and recruitment records all need attention. Jenny supports the routine work that sits between your conversations.
@@ -1019,4 +1019,3 @@ Affects: Recruitment insights, Footer.
 Confirm the actual login URL and provide approved company policy documents for the footer destinations. Which reference footer links should remain?
 
 Affects: Footer, Log in, Legal and policy pages.
-
