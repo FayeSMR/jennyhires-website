@@ -2077,6 +2077,7 @@ summary:focus-visible { outline: 2px solid #000; outline-offset: 6px; border-rad
 #your-day + #audiences { padding-top: 64px; }
 .launch-video-frame { margin-top: 48px; border: 1px solid #eeeeee; border-radius: 22px; overflow: hidden; background: #fff; }
 .launch-video-frame video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; background: #fff; }
+@media (min-width: 701px) { .launch-video-frame video { height: clamp(300px,38vw,480px); aspect-ratio: auto; } }
 .launch-video-controls { display: flex; align-items: center; gap: 14px; min-height: 48px; padding: 8px 16px; border-top: 1px solid #eee; background: #fff; }
 .launch-video-controls button { display: grid; place-items: center; min-width: 28px; min-height: 30px; padding: 3px; background: #fff; color: #111; font-size: 13px; border-radius: 5px; }
 .launch-video-controls button:hover { background: #f4f4f4; }
