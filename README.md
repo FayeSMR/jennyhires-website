@@ -125,7 +125,7 @@ Shareable menu comparison: https://jennyhires-preview-fi0q0qhnh-faye-smernou-s-p
 
 Dropdown links now align precisely with the left edge of the Solutions text in the header, across all menus and width studies. Alignment is measured from the label and recalculated when the viewport changes; verified at 1110/1210/1280/1512px.
 
-Selected menu: full header width. It is now the default on the main page, with a continuous white surface, no dividing seam, rounded lower corners and all first-column links aligned beneath Solutions. Other widths remain available in the review page.
+Selected menu: nearly full viewport width, with 8px side margins. It is now the default on the main page, with a continuous white surface, no dividing seam, rounded lower corners and all first-column links aligned beneath Solutions. Other widths remain available in the review page.
 
 The full-width dropdown joins the white header with no outer grey frame. A 520ms downward reveal and 360ms retraction use a gentle ease-in/ease-out curve. A short hover-leave grace period prevents flicker, and navigation changes fade the columns together. Rapid changes cancel or reverse the current transition; closed/closing panels are inert and hidden from assistive technology. Reduced-motion preferences switch instantly. Verified alignment, rapid hovering, reopening, keyboard navigation, demo links and the mobile menu.
 

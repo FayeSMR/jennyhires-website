@@ -2053,3 +2053,12 @@ summary:focus-visible { outline: 2px solid #000; outline-offset: 6px; border-rad
  .header[data-menu-preview]:has(.nav-trigger[aria-expanded=true])::after { opacity: 1; }
 }
 @media (prefers-reduced-motion: reduce) { .header[data-menu-preview]::after { transition: none; } }
+
+/* Latest width annotation: nearly edge to edge, with a small corner inset. */
+@media (min-width: 1101px) {
+ .header[data-menu-preview=wide] .nav-panel {
+  left: calc((100% - 100vw) / 2 + 8px);
+  right: calc((100% - 100vw) / 2 + 8px);
+  width: auto;
+ }
+}
