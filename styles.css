@@ -2065,6 +2065,10 @@ summary:focus-visible { outline: 2px solid #000; outline-offset: 6px; border-rad
 }
 
 /* The interactive workspace now follows the main hero actions. */
+@media (min-width: 1101px) {
+ .header { grid-template-columns: max-content max-content minmax(0,1fr); column-gap: 36px; }
+ .header .desktop-nav { margin-left: 0; }
+}
 .hero h1 { max-width: 1080px; font-size: clamp(40px,4.2vw,60px); line-height: 1.08; letter-spacing: -2.4px; }
 @media (min-width: 701px) { .hero h1>span { display: block; } }
 @media (max-width: 700px) { .hero h1 { font-size: clamp(30px,7.5vw,42px); letter-spacing: -1.4px; } }
