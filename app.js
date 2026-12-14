@@ -39,6 +39,7 @@ function alignDropdownList(panel) {
   const labelLeft = text.getBoundingClientRect().left;
   const border = parseFloat(getComputedStyle(panel).borderLeftWidth) || 0;
   panel.style.setProperty('--menu-list-inset', `${Math.max(0, labelLeft - panel.getBoundingClientRect().left - border)}px`);
+  panel.closest('.header').style.setProperty('--open-menu-height', `${panel.offsetHeight}px`);
 }
 window.addEventListener('resize', () => requestAnimationFrame(() => {
   document.querySelectorAll('.nav-panel:not([hidden])').forEach(alignDropdownList);

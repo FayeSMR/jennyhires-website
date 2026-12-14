@@ -126,3 +126,5 @@ Shareable menu comparison: https://jennyhires-preview-fi0q0qhnh-faye-smernou-s-p
 Dropdown links now align precisely with the left edge of the Solutions text in the header, across all menus and width studies. Alignment is measured from the label and recalculated when the viewport changes; verified at 1110/1210/1280/1512px.
 
 Selected menu: full header width. It is now the default on the main page, with a continuous white surface, no dividing seam, rounded lower corners and all first-column links aligned beneath Solutions. Other widths remain available in the review page.
+
+The open full-width menu now uses one rounded outer frame around the header and dropdown, following the latest reference: a 5px soft-grey border, 26px corners and one lower shadow. Frame height follows the open panel. Verified alignment, responsive widths, closing behavior and the mobile menu.

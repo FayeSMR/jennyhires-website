@@ -2033,3 +2033,15 @@ summary:focus-visible { outline: 2px solid #000; outline-offset: 6px; border-rad
 @media (min-width: 1101px) {
  .header .nav-panel, .header[data-menu-preview] .nav-panel { padding-left: var(--menu-list-inset,30px); }
 }
+
+/* A single rounded grey frame wraps the open header and full-width menu. */
+@media (min-width: 1101px) {
+ .header[data-menu-preview=wide]:has(.nav-panel:not([hidden])) { background: transparent; border-bottom-color: transparent; }
+ .header[data-menu-preview=wide]:has(.nav-panel:not([hidden]))::before {
+  left: -16px; right: -16px; top: 0; bottom: auto;
+  height: calc(100% + var(--open-menu-height,201px) + 3px);
+  background: #fff; border: 5px solid #cececc; border-radius: 26px;
+  box-shadow: 0 22px 38px #00000016;
+ }
+ .header[data-menu-preview=wide] .nav-panel { box-shadow: none; }
+}
