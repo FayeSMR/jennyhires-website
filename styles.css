@@ -490,7 +490,7 @@ summary:focus-visible { outline: 2px solid #000; outline-offset: 6px; border-rad
 .audience-visual-employer { background: radial-gradient(ellipse at 20% 12%,#92adb5,transparent 70%),linear-gradient(165deg,#7c9ba8,#436775 56%,#1e3440); }
 .audience-visual-employer::after { opacity: .55; }
 .audience-visual-jobseeker { background: #183325; }
-.audience-visual-jobseeker::before { content: ''; position: absolute; inset: -32px; z-index: -1; background: radial-gradient(ellipse at 16% 20%,#a7b38999,transparent 30%),radial-gradient(ellipse at 80% 65%,#7b8e6266,transparent 40%),linear-gradient(#173d2199,#0d291ab3),url('assets/hero-office.jpg') 100% 40% / auto 140%; filter: blur(12px); transform: scale(1.12); }
+.audience-visual-jobseeker::before { content: ''; position: absolute; inset: -32px; z-index: -1; background: radial-gradient(ellipse at 16% 20%,#a7b38999,transparent 30%),radial-gradient(ellipse at 80% 65%,#7b8e6266,transparent 40%),linear-gradient(#173d2199,#0d291ab3),url('assets/generated/recruiter-hero-v1.jpg') 100% 40% / auto 140%; filter: blur(12px); transform: scale(1.12); }
 .audiences .audience-card h3 { font-size: 16px; line-height: 1.25; font-weight: 400; letter-spacing: -.25px; margin: 12px 0 0; }
 .audiences .audience-card>p { font-size: 11px; line-height: 1.45; color: #939393; margin: 6px 0 0; max-width: 95%; }
 .shortlist-illustration { width: 66%; background: #fff; color: #171717; border: 1px solid #00000008; border-radius: 11px; padding: 18px 16px 13px; box-shadow: 0 14px 28px #00000026; transform: translateY(5px); }
@@ -2045,3 +2045,15 @@ summary:focus-visible { outline: 2px solid #000; outline-offset: 6px; border-rad
  }
  .header[data-menu-preview=wide] .nav-panel { box-shadow: none; }
 }
+
+/* Crops for the new coordinated recruiter photo collection. */
+.hero-visual .team-image { object-position: 50% 0%; }
+.reference-visual-before .reference-scene-photo, .reference-visual-after .reference-scene-photo { object-position: 50% 20%; }
+@media (max-width: 700px) {
+ .hero-visual .team-image { object-position: 63% 50%; }
+ .reference-visual-before .reference-scene-photo { object-position: 60% 50%; }
+ .reference-visual-after .reference-scene-photo { object-position: 82% 50%; }
+ .comparison-brief-card { top: 4%; }
+}
+@media (max-width: 700px) { .hero-visual .panel-copy { bottom: 125px; } }
+@media (max-width: 350px) { .hero-visual .panel-copy { left: 16px; max-width: calc(100% - 32px); padding: 16px; } .hero-visual .panel-copy h2 { font-size: 24px; } }

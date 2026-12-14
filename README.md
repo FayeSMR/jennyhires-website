@@ -128,3 +128,7 @@ Dropdown links now align precisely with the left edge of the Solutions text in t
 Selected menu: full header width. It is now the default on the main page, with a continuous white surface, no dividing seam, rounded lower corners and all first-column links aligned beneath Solutions. Other widths remain available in the review page.
 
 The open full-width menu now uses one rounded outer frame around the header and dropdown, following the latest reference: a 5px soft-grey border, 26px corners and one lower shadow. Frame height follows the open panel. Verified alignment, responsive widths, closing behavior and the mobile menu.
+
+## Generated recruiter photography
+
+Three new coordinated recruiter-at-work images were generated with the built-in image-generation tool, with natural office light, crisp detail, richer blue/terracotta colours and controlled contrast. Optimized JPEGs under `assets/generated/` now supply the hero and both comparison scenes. Original 1672×941 PNGs and the complete prompt set are retained under `design-previews/recruiter-photos/`. Subjects are synthetic models, not actual customers or employees. Previous stock images are retained. Desktop/mobile crops and overlay placement were checked; mobile hero copy was lowered to keep the face clear.
