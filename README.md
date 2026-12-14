@@ -132,3 +132,7 @@ The open full-width menu now uses one rounded outer frame around the header and 
 ## Generated recruiter photography
 
 Three new coordinated recruiter-at-work images were generated with the built-in image-generation tool, with natural office light, crisp detail, richer blue/terracotta colours and controlled contrast. Optimized JPEGs under `assets/generated/` now supply the hero and both comparison scenes. Original 1672×941 PNGs and the complete prompt set are retained under `design-previews/recruiter-photos/`. Subjects are synthetic models, not actual customers or employees. Previous stock images are retained. Desktop/mobile crops and overlay placement were checked; mobile hero copy was lowered to keep the face clear.
+
+## Website copy draft
+
+First-draft copy for 14 proposed marketing pages is in `content/website-copy-v1.md` and the structured companion `content/website-copy-v1.json`. Review it page by page at `design-previews/copy-review.html`. The draft uses the positioning and capabilities established in this conversation. It includes shared navigation/form/product-preview wording, search metadata and separate editorial notes. Product specifics, commercial terms, customer proof and policy sources are listed for confirmation. The draft is not applied to the main website.

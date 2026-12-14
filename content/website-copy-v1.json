@@ -1,0 +1,1003 @@
+{
+  "title": "JennyHires website copy — first draft",
+  "version": "v1",
+  "date": "2026-12-14",
+  "status": "Draft for discussion. Proposed page routes; not yet applied to the live website.",
+  "basis": "The positioning and capabilities established in this conversation, as requested by Faye. The current site is one landing page; this draft develops the current menu destinations into a proposed multi-page structure.",
+  "direction": {
+    "positioning": "Jenny helps recruitment teams discover relevant talent, prepare client research and keep everyday recruitment work moving. Recruiters bring the market knowledge, relationships and judgment behind each hire.",
+    "brandLine": "Less time on tasks. More time for people.",
+    "primaryAudience": "Recruitment agencies and the people running their desks.",
+    "supportingAudiences": [
+      "Employer hiring teams",
+      "Jobseekers learning how Jenny supports the recruiters they work with"
+    ],
+    "pillars": [
+      {
+        "name": "Candidates",
+        "message": "A stronger starting point for your next shortlist."
+      },
+      {
+        "name": "Clients",
+        "message": "Preparation for your next client conversation."
+      },
+      {
+        "name": "Everyday work",
+        "message": "More room for the conversations behind a placement."
+      },
+      {
+        "name": "People",
+        "message": "Your knowledge. Your relationships. Your decision."
+      }
+    ],
+    "voice": [
+      "Professional, direct and human. Write as a recruitment partner who understands a working recruiter's day.",
+      "Lead with a concrete recruitment task, then explain how Jenny supports it.",
+      "Use short sentences and familiar words. Give each page its own purpose and vocabulary.",
+      "Express the people-led principle clearly once, then demonstrate it through the workflow.",
+      "Use Jenny as the product name. Explain the support in ordinary language before discussing technology.",
+      "Keep the existing marketing actions: Book a demo and Get started. Retain Book Appointment inside the demo form."
+    ],
+    "boundaries": [
+      "No invented customer quotes, logos, success metrics or quantified time savings.",
+      "No guaranteed placements, job offers, response rates or hiring outcomes.",
+      "No claims of autonomous hiring decisions, automatic messages, live database searches, integrations or record syncing without product confirmation.",
+      "No claims about pricing, free-trial terms, security certifications, legal compliance, data retention or where candidate information comes from without confirmed facts."
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "group": "Home",
+      "path": "/",
+      "label": "Home",
+      "hero": {
+        "heading": "Find the right candidates.\nMake more placements.",
+        "body": "Jenny helps you discover relevant talent, prepare for client conversations and keep everyday recruitment tasks moving. Make more time for candidates and clients."
+      },
+      "sections": [
+        {
+          "heading": "Less time on tasks.\nMore time for people.",
+          "body": "Discovery, research and follow-ups all need attention. Jenny supports the preparation, so you can give more of your day to the people behind each placement.",
+          "items": [
+            {
+              "title": "Before Jenny",
+              "body": "Forgotten profiles. Unanswered follow-ups. Manual research."
+            },
+            {
+              "title": "With Jenny",
+              "body": "Relevant talent to review. Research for your next conversation. Follow-ups to prepare."
+            }
+          ]
+        },
+        {
+          "heading": "Put Jenny to work alongside you.",
+          "body": "Start with a role to fill, a client opportunity to explore or a task that needs attention. See the work take shape in Jenny's workspace.",
+          "items": [
+            {
+              "title": "Set the direction",
+              "body": "Describe what you need and what matters."
+            },
+            {
+              "title": "Explore the preparation",
+              "body": "Review relevant experience, research and the details behind your next step."
+            },
+            {
+              "title": "Make the next move",
+              "body": "Choose who to meet, what to ask and how to move the conversation forward."
+            }
+          ]
+        },
+        {
+          "heading": "For the people behind every hire.",
+          "body": "",
+          "items": [
+            {
+              "title": "Recruitment agencies",
+              "body": "Support the searches, client development and everyday work behind your next placement."
+            },
+            {
+              "title": "Employers",
+              "body": "Give your hiring team relevant information to review and a clearer starting point for candidate conversations."
+            },
+            {
+              "title": "Jobseekers",
+              "body": "Understand how Jenny helps recruiters explore your experience and prepare for a conversation."
+            }
+          ]
+        },
+        {
+          "heading": "Built around the work of recruitment.",
+          "body": "Good recruitment depends on understanding people and knowing your market. Jenny supports the discovery and preparation. You bring the relationships and make the call.",
+          "items": [
+            {
+              "title": "Built on recruitment expertise",
+              "body": "Supporting the work behind each search and conversation."
+            },
+            {
+              "title": "You stay in control",
+              "body": "Your market knowledge and judgment guide the next step."
+            }
+          ]
+        }
+      ],
+      "cta": {
+        "heading": "What could you get done with Jenny?",
+        "body": "Find your next candidate. Start your next conversation. Make more time for the work you do best.",
+        "primary": "Book a demo",
+        "secondary": "Get started"
+      },
+      "seo": {
+        "title": "JennyHires | Less time on tasks. More time for people.",
+        "description": "Discover relevant talent, prepare client research and keep recruitment tasks moving with Jenny. More time for candidates, clients and conversations."
+      },
+      "notes": [
+        "Keep before/after wording within the photo overlays; the previously removed captions and standalone statement do not return.",
+        "Retain the approved visual layout. The proof module needs verified customer logos and approved testimonials; this draft does not supply quotes.",
+        "The hero is the existing approved headline. The rest is a proposed copy refinement."
+      ],
+      "faqs": []
+    },
+    {
+      "id": "candidate-discovery",
+      "group": "Solutions",
+      "path": "/solutions/candidate-discovery",
+      "label": "Candidate discovery",
+      "hero": {
+        "heading": "A stronger starting point for your next shortlist.",
+        "body": "Explore relevant experience and potential matches with Jenny, then spend your time deciding who is worth a conversation."
+      },
+      "sections": [
+        {
+          "heading": "Start with a clear role.",
+          "body": "Tell Jenny about the role you need to fill and the experience that matters. Give the search a clear direction before you begin reviewing people.",
+          "items": []
+        },
+        {
+          "heading": "Put experience in context.",
+          "body": "A title or keyword is only part of the picture. Use the information in front of you to explore a person's background, the work they have done and the questions you want to ask.",
+          "items": []
+        },
+        {
+          "heading": "Build a shortlist you can explain.",
+          "body": "Review potential candidates against the role, bring your understanding of the market and choose who to speak with.",
+          "items": [
+            {
+              "title": "Your brief",
+              "body": "Set the priorities for the role."
+            },
+            {
+              "title": "Your review",
+              "body": "Consider relevant experience and the questions it raises."
+            },
+            {
+              "title": "Your shortlist",
+              "body": "Choose the people you want to get to know."
+            }
+          ]
+        }
+      ],
+      "cta": {
+        "heading": "Give your next search a clearer starting point.",
+        "body": "Bring the role. Explore the preparation with Jenny.",
+        "primary": "Book a demo",
+        "secondary": "Get started"
+      },
+      "seo": {
+        "title": "Candidate discovery for recruiters | JennyHires",
+        "description": "Explore relevant talent and experience with Jenny. Start from your recruitment brief, review potential candidates and build your next shortlist."
+      },
+      "notes": [
+        "Confirm candidate-data sources, search coverage, matching behaviour and any filters before adding feature-specific copy.",
+        "Do not imply Jenny ranks, approves or rejects candidates automatically."
+      ],
+      "faqs": [
+        {
+          "question": "Who decides which candidates to contact?",
+          "answer": "Your recruitment team reviews the information and decides who to speak with."
+        },
+        {
+          "question": "What should I start with?",
+          "answer": "A clear description of the role, the experience you need and the priorities behind the search."
+        }
+      ]
+    },
+    {
+      "id": "business-development",
+      "group": "Solutions",
+      "path": "/solutions/business-development",
+      "label": "Business development",
+      "hero": {
+        "heading": "Prepare for your next client conversation.",
+        "body": "Jenny supports the research behind potential client opportunities, so you can spend more time understanding a business and building the relationship."
+      },
+      "sections": [
+        {
+          "heading": "Research with a conversation in mind.",
+          "body": "Start with the market or opportunity you want to explore. Bring together the context you need before deciding where to focus your attention.",
+          "items": []
+        },
+        {
+          "heading": "Know what you want to ask.",
+          "body": "Use the preparation to develop thoughtful questions about a business, its team and its hiring needs. Bring your knowledge of the market to the conversation.",
+          "items": []
+        },
+        {
+          "heading": "Make the relationship your own.",
+          "body": "Good client development takes curiosity and follow-through. Jenny supports the preparation; your understanding of the client shapes what happens next.",
+          "items": [
+            {
+              "title": "Explore the opportunity",
+              "body": "Consider the context behind a potential client conversation."
+            },
+            {
+              "title": "Prepare your approach",
+              "body": "Review the research and decide what is relevant."
+            },
+            {
+              "title": "Build the relationship",
+              "body": "Ask better-informed questions and listen to what the business needs."
+            }
+          ]
+        }
+      ],
+      "cta": {
+        "heading": "Make room for your next client conversation.",
+        "body": "Bring the opportunity you want to explore. See how Jenny could support the preparation.",
+        "primary": "Book a demo",
+        "secondary": "Get started"
+      },
+      "seo": {
+        "title": "Business development for recruiters | JennyHires",
+        "description": "Prepare research for potential client opportunities with Jenny. Bring more context to recruitment conversations and make the relationship your own."
+      },
+      "notes": [
+        "Confirm company-data sources, opportunity signals and research outputs. Do not claim verified buying intent, contact enrichment or automatic prospecting.",
+        "No promise that outreach is sent or meetings are booked."
+      ],
+      "faqs": []
+    },
+    {
+      "id": "everyday-administration",
+      "group": "Solutions",
+      "path": "/solutions/everyday-administration",
+      "label": "Everyday administration",
+      "hero": {
+        "heading": "Keep the details moving.\nMake room for people.",
+        "body": "Follow-ups, candidate updates and recruitment records all need attention. Jenny supports the routine work that sits between your conversations."
+      },
+      "sections": [
+        {
+          "heading": "Give the next task a clear starting point.",
+          "body": "Prepare the follow-up, review the details and work through what needs to happen next. Keep the small tasks from becoming the whole day.",
+          "items": []
+        },
+        {
+          "heading": "Keep communication personal.",
+          "body": "Review the preparation, add the context only you know and make the wording your own before sharing it.",
+          "items": []
+        },
+        {
+          "heading": "Bring the work back to the relationship.",
+          "body": "Candidate questions, client feedback and the details around a placement all connect to real people. Keep those conversations at the centre of the day.",
+          "items": [
+            {
+              "title": "Follow-up preparation",
+              "body": "Start with the message you need to prepare."
+            },
+            {
+              "title": "Candidate updates",
+              "body": "Review the information that needs attention."
+            },
+            {
+              "title": "Everyday details",
+              "body": "Work through the tasks behind the next step."
+            }
+          ]
+        }
+      ],
+      "cta": {
+        "heading": "What is taking up your recruitment day?",
+        "body": "See where Jenny could support the routine work around your next hire.",
+        "primary": "Book a demo",
+        "secondary": "Get started"
+      },
+      "seo": {
+        "title": "Recruitment administration support | JennyHires",
+        "description": "Support candidate updates, follow-up preparation and everyday recruitment tasks with Jenny. Review the details and make more time for people."
+      },
+      "notes": [
+        "Confirm exactly which administrative actions Jenny performs. Drafting support, checklists, saved records and system write-backs are different capabilities.",
+        "Do not say messages are sent, records sync or tasks run unattended unless confirmed."
+      ],
+      "faqs": []
+    },
+    {
+      "id": "next-shortlist",
+      "group": "Use cases",
+      "path": "/use-cases/build-your-next-shortlist",
+      "label": "Build your next shortlist",
+      "hero": {
+        "heading": "A new role. A shortlist worth a closer look.",
+        "body": "Move from the role you need to fill to a considered list of people you want to speak with."
+      },
+      "sections": [
+        {
+          "heading": "Make the brief useful.",
+          "body": "What does the role need? Which experience matters? What would help someone succeed in this team? Start with the questions that give your search direction.",
+          "items": []
+        },
+        {
+          "heading": "Review people against the work.",
+          "body": "Explore the relevant information with Jenny. Look for experience you want to understand, questions you need to ask and gaps to discuss with the client.",
+          "items": []
+        },
+        {
+          "heading": "Prepare for the conversation.",
+          "body": "Your shortlist is a starting point for getting to know people. Decide who to meet and what you need to learn.",
+          "items": [
+            {
+              "title": "Define the role",
+              "body": "Set the priorities behind the search."
+            },
+            {
+              "title": "Review the experience",
+              "body": "Explore potential relevance and the questions it raises."
+            },
+            {
+              "title": "Choose the next conversations",
+              "body": "Bring a considered shortlist to the next stage."
+            }
+          ]
+        }
+      ],
+      "cta": {
+        "heading": "What role are you working on?",
+        "body": "Bring your next brief and explore the workflow with Jenny.",
+        "primary": "Book a demo",
+        "secondary": "Get started"
+      },
+      "seo": {
+        "title": "Build your next recruitment shortlist | JennyHires",
+        "description": "Start with a recruitment brief, explore relevant experience and decide who to speak with. See how Jenny supports the work behind a shortlist."
+      },
+      "notes": [
+        "This is a workflow page. Keep detailed search features on the Candidate discovery solution page."
+      ],
+      "faqs": []
+    },
+    {
+      "id": "client-relationships",
+      "group": "Use cases",
+      "path": "/use-cases/develop-client-relationships",
+      "label": "Develop client relationships",
+      "hero": {
+        "heading": "Start a conversation with something useful to say.",
+        "body": "Prepare the context behind your next client approach, then give the relationship your attention."
+      },
+      "sections": [
+        {
+          "heading": "Choose a reason to get in touch.",
+          "body": "Consider what you know about the business and the market it operates in. Explore where your recruitment knowledge could make a useful contribution.",
+          "items": []
+        },
+        {
+          "heading": "Turn preparation into good questions.",
+          "body": "Review research with Jenny, decide what matters and prepare the questions that help you understand the client's priorities.",
+          "items": []
+        },
+        {
+          "heading": "Follow the conversation where it goes.",
+          "body": "Listen to what the business actually needs. Use your experience to decide how you can help, then prepare a personal next step.",
+          "items": []
+        }
+      ],
+      "cta": {
+        "heading": "Who is your next client conversation with?",
+        "body": "See how Jenny could support the research and preparation.",
+        "primary": "Book a demo",
+        "secondary": "Get started"
+      },
+      "seo": {
+        "title": "Develop recruitment client relationships | JennyHires",
+        "description": "Bring context to your next client approach. Prepare research and questions with Jenny, then build the recruitment relationship in your own way."
+      },
+      "notes": [
+        "This page focuses on the recruiter's approach and relationship, not lead-volume or conversion promises."
+      ],
+      "faqs": []
+    },
+    {
+      "id": "overlooked-talent",
+      "group": "Use cases",
+      "path": "/use-cases/discover-overlooked-talent",
+      "label": "Discover overlooked talent",
+      "hero": {
+        "heading": "Give relevant experience another look.",
+        "body": "A person's potential can be easy to miss in a busy recruitment day. Explore the experience behind a profile and the conversation it could lead to."
+      },
+      "sections": [
+        {
+          "heading": "Look beyond the familiar profile.",
+          "body": "Consider the work someone has done, the skills they bring and the context behind their experience. A job title is a starting point for questions.",
+          "items": []
+        },
+        {
+          "heading": "Revisit the role with fresh context.",
+          "body": "Use Jenny to support discovery and preparation. Bring your understanding of the brief to what you review and consider who deserves a closer look.",
+          "items": []
+        },
+        {
+          "heading": "Get to know the person.",
+          "body": "Potential relevance needs a conversation. Ask about their experience, interests and the kind of work they want to do next.",
+          "items": []
+        }
+      ],
+      "cta": {
+        "heading": "Who might deserve another look?",
+        "body": "Explore candidate discovery with Jenny.",
+        "primary": "Book a demo",
+        "secondary": "Get started"
+      },
+      "seo": {
+        "title": "Discover overlooked recruitment talent | JennyHires",
+        "description": "Give relevant experience another look. Explore skills, background and potential with Jenny, then decide which candidate conversations to start."
+      },
+      "notes": [
+        "Do not imply access to a customer's ATS, automatic reactivation of old contacts or a proprietary talent database until confirmed.",
+        "Rediscovery wording should be made specific once the supported data sources are known."
+      ],
+      "faqs": []
+    },
+    {
+      "id": "recruitment-agencies",
+      "group": "Who we serve",
+      "path": "/for/recruitment-agencies",
+      "label": "Recruitment agencies",
+      "hero": {
+        "heading": "More time for the conversations that lead to placements.",
+        "body": "Your recruiters balance candidate searches, client development and the details around every hire. Jenny supports the preparation across that working day."
+      },
+      "sections": [
+        {
+          "heading": "Support the whole recruitment desk.",
+          "body": "A search rarely stands alone. There are clients to understand, candidates to get to know and follow-ups to prepare. Keep the work connected to the relationships behind it.",
+          "items": [
+            {
+              "title": "Candidates",
+              "body": "Explore relevant experience and prepare the next shortlist."
+            },
+            {
+              "title": "Clients",
+              "body": "Bring context to new business and client conversations."
+            },
+            {
+              "title": "Everyday work",
+              "body": "Give follow-ups and recruitment details the attention they need."
+            }
+          ]
+        },
+        {
+          "heading": "Keep your recruiters' knowledge at the centre.",
+          "body": "Your team knows its markets and the people in them. Jenny supports the research and preparation that help recruiters put that knowledge to work.",
+          "items": []
+        },
+        {
+          "heading": "Start with the way your team works.",
+          "body": "Bring a live recruitment task to the conversation. Explore where Jenny could fit across the searches, relationships and daily work your team manages.",
+          "items": []
+        }
+      ],
+      "cta": {
+        "heading": "Put Jenny alongside your recruitment team.",
+        "body": "Let's look at the work you want to move forward.",
+        "primary": "Book a demo",
+        "secondary": "Get started"
+      },
+      "seo": {
+        "title": "Jenny for recruitment agencies | JennyHires",
+        "description": "Support candidate discovery, client development and everyday recruitment work with Jenny. Give your agency more time for candidates and clients."
+      },
+      "notes": [
+        "Agency is the primary commercial audience. Do not claim shared workspaces, permissions, management reporting or team-wide automation without confirmation."
+      ],
+      "faqs": []
+    },
+    {
+      "id": "employers",
+      "group": "Who we serve",
+      "path": "/for/employers",
+      "label": "Employers",
+      "hero": {
+        "heading": "Prepare for a better hiring conversation.",
+        "body": "Give your team relevant information to review before deciding who to meet and what to ask."
+      },
+      "sections": [
+        {
+          "heading": "Start with the work the person will do.",
+          "body": "Define the role and the experience that matters to your team. Give your search a clear brief that people can review and discuss.",
+          "items": []
+        },
+        {
+          "heading": "Bring context to the review.",
+          "body": "Explore relevant backgrounds with Jenny. Look at the information behind a profile and prepare questions for the next conversation.",
+          "items": []
+        },
+        {
+          "heading": "Keep the decision with your team.",
+          "body": "Your team understands the role, the business and the people it needs. Use that knowledge to decide who to speak with and what happens next.",
+          "items": []
+        }
+      ],
+      "cta": {
+        "heading": "What hire is your team preparing for?",
+        "body": "Explore how Jenny could support your next search.",
+        "primary": "Book a demo",
+        "secondary": "Get started"
+      },
+      "seo": {
+        "title": "Jenny for employer hiring teams | JennyHires",
+        "description": "Prepare for candidate conversations with Jenny. Define the role, explore relevant experience and keep hiring decisions with your team."
+      },
+      "notes": [
+        "Confirm the employer product and onboarding journey. Avoid claims about interview scheduling, applicant tracking, scorecards or automated screening."
+      ],
+      "faqs": []
+    },
+    {
+      "id": "jobseekers",
+      "group": "Who we serve",
+      "path": "/for/jobseekers",
+      "label": "Jobseekers",
+      "hero": {
+        "heading": "Your experience deserves a closer look.",
+        "body": "Jenny supports recruiters as they explore people's skills and experience. Recruiters review the information and lead the conversation about what could come next."
+      },
+      "sections": [
+        {
+          "heading": "There is more to your experience than a title.",
+          "body": "The work you have done, the skills you have developed and the direction you want to take all matter in a recruitment conversation.",
+          "items": []
+        },
+        {
+          "heading": "Be ready to tell your story.",
+          "body": "Keep the information you share with recruiters clear and current. Prepare examples of your work and the questions you want to ask about an opportunity.",
+          "items": []
+        },
+        {
+          "heading": "The conversation is still with a person.",
+          "body": "Jenny supports the recruiter's preparation. A recruiter or hiring team gets to know you, answers your questions and decides how an application moves forward.",
+          "items": []
+        },
+        {
+          "heading": "Questions about an opportunity?",
+          "body": "Speak with the recruiter or employer handling that opportunity. They can explain the role, the process and the next step.",
+          "items": []
+        }
+      ],
+      "cta": null,
+      "seo": {
+        "title": "What Jenny means for jobseekers | JennyHires",
+        "description": "Learn how Jenny supports recruiters as they explore your skills and experience. People lead the conversations and decisions behind every hire."
+      },
+      "notes": [
+        "This is an explanatory page, not a candidate-account or application promise. Do not introduce CV upload, job matching, direct applications or job guarantees.",
+        "No page-specific Get started button until a real jobseeker entry journey is confirmed. The shared company navigation can retain its existing actions.",
+        "Candidate data handling and privacy information must come from the actual product policy."
+      ],
+      "faqs": []
+    },
+    {
+      "id": "how-jenny-works",
+      "group": "Resources",
+      "path": "/how-jenny-works",
+      "label": "How Jenny works",
+      "hero": {
+        "heading": "Start with the work you need to move forward.",
+        "body": "A role to fill. A client conversation to prepare for. Follow-ups that need attention. Give Jenny a clear starting point, then review the work and choose the next step."
+      },
+      "sections": [
+        {
+          "heading": "01 · Set the direction.",
+          "body": "Describe the role, opportunity or task. Add the context that helps explain what matters.",
+          "items": []
+        },
+        {
+          "heading": "02 · Explore the preparation.",
+          "body": "Review relevant experience, research or the details behind the task. Consider what is useful, what needs another look and what you want to ask.",
+          "items": []
+        },
+        {
+          "heading": "03 · Bring your judgment.",
+          "body": "Apply your market knowledge and understanding of the people involved. Make the preparation your own.",
+          "items": []
+        },
+        {
+          "heading": "04 · Lead the conversation.",
+          "body": "Decide who to speak with, what to share and how to move the work forward.",
+          "items": []
+        }
+      ],
+      "cta": {
+        "heading": "See the workflow for yourself.",
+        "body": "Bring a recruitment task and explore where Jenny could help.",
+        "primary": "Book a demo",
+        "secondary": "Get started"
+      },
+      "seo": {
+        "title": "How Jenny works | JennyHires",
+        "description": "Start with a role, client opportunity or everyday recruitment task. Explore Jenny's preparation, review the information and decide what happens next."
+      },
+      "notes": [
+        "The current interactive website is an illustrative workspace. Make that explicit beside the preview, not inside the main value proposition.",
+        "Confirm production outputs and onboarding before replacing examples with live-product claims."
+      ],
+      "faqs": [
+        {
+          "question": "What should I bring to a demo?",
+          "answer": "A role, client-development task or everyday recruitment process you would like to discuss."
+        },
+        {
+          "question": "Does Jenny make the hiring decision?",
+          "answer": "People review the information, lead the conversations and make hiring decisions."
+        }
+      ]
+    },
+    {
+      "id": "why-jennyhires",
+      "group": "Resources",
+      "path": "/why-jennyhires",
+      "label": "Why JennyHires",
+      "hero": {
+        "heading": "Built around the work of recruitment.",
+        "body": "Recruitment moves through conversations. Jenny supports the discovery, research and preparation that sit between them."
+      },
+      "sections": [
+        {
+          "heading": "Technology should fit the job.",
+          "body": "Recruiters move between candidates, clients and the details behind a placement. Jenny's role is to support that work in a way that keeps it connected to people.",
+          "items": []
+        },
+        {
+          "heading": "Your knowledge is part of the process.",
+          "body": "Knowing a market means understanding context. Knowing people means listening. That knowledge shapes the questions you ask and the decisions you make.",
+          "items": [
+            {
+              "title": "Market knowledge",
+              "body": "You understand the industry and the brief."
+            },
+            {
+              "title": "Relationships",
+              "body": "You know the people behind the profiles and businesses."
+            },
+            {
+              "title": "Judgment",
+              "body": "You decide which information matters and what to do next."
+            }
+          ]
+        },
+        {
+          "heading": "More room for the human side of recruitment.",
+          "body": "There is work to do before and after every good conversation. Jenny supports that preparation so your attention can stay with the candidate or client.",
+          "items": []
+        }
+      ],
+      "cta": {
+        "heading": "Meet Jenny through the work.",
+        "body": "See how the approach fits a real task from your recruitment day.",
+        "primary": "Book a demo",
+        "secondary": "Get started"
+      },
+      "seo": {
+        "title": "Why JennyHires | Built around recruitment",
+        "description": "Jenny supports discovery, research and preparation while recruiters bring market knowledge, relationships and judgment. Learn the approach behind Jenny."
+      },
+      "notes": [
+        "Do not invent founder biographies, recruiter credentials, years of experience, company history or named customer stories.",
+        "Add a factual company story here when the original team and founding details are provided."
+      ],
+      "faqs": []
+    },
+    {
+      "id": "recruitment-insights",
+      "group": "Resources",
+      "path": "/resources",
+      "label": "Recruitment insights",
+      "hero": {
+        "heading": "Useful ideas for the work behind every hire.",
+        "body": "Practical perspectives on candidate discovery, client conversations and the everyday details of recruitment."
+      },
+      "sections": [
+        {
+          "heading": "Candidates and shortlists.",
+          "body": "Explore how to build a useful brief, look at experience in context and prepare for candidate conversations.",
+          "items": []
+        },
+        {
+          "heading": "Clients and relationships.",
+          "body": "Consider the research and questions that help you understand a business before making an approach.",
+          "items": []
+        },
+        {
+          "heading": "The recruitment day.",
+          "body": "Look at the follow-ups, records and preparation that keep work moving between conversations.",
+          "items": []
+        },
+        {
+          "heading": "Keep the conversation going.",
+          "body": "Get new JennyHires insights in your inbox.",
+          "items": []
+        }
+      ],
+      "cta": null,
+      "seo": {
+        "title": "Recruitment insights and ideas | JennyHires",
+        "description": "Practical perspectives on candidate discovery, client relationships and everyday recruitment work from JennyHires."
+      },
+      "notes": [
+        "This is hub copy. Publish article cards only when the articles exist; do not invent authors, dates, reading times or article links.",
+        "Newsletter signup must use an actual subscription destination before promising delivery. Keep the local demo signup clearly marked while it is unconnected."
+      ],
+      "faqs": []
+    },
+    {
+      "id": "pricing",
+      "group": "Pricing",
+      "path": "/pricing",
+      "label": "Pricing",
+      "hero": {
+        "heading": "Find the right starting point for your team.",
+        "body": "Tell us about your recruitment work and the people who will use Jenny. We can walk through the options and where Jenny could fit."
+      },
+      "sections": [
+        {
+          "heading": "Start with the work.",
+          "body": "Which searches are you working on? Where does client research take time? What routine tasks need attention? Bring the priorities that will make the conversation useful.",
+          "items": []
+        },
+        {
+          "heading": "Talk through your team's needs.",
+          "body": "Consider who would use Jenny and the support they need across candidate discovery, business development and everyday recruitment work.",
+          "items": []
+        },
+        {
+          "heading": "See Jenny before you decide.",
+          "body": "Book a demo to explore the workflow and discuss the right next step for your team.",
+          "items": []
+        }
+      ],
+      "cta": {
+        "heading": "Let's look at your team's recruitment day.",
+        "body": "Book a demo to discuss the options.",
+        "primary": "Book a demo",
+        "secondary": "Get started"
+      },
+      "seo": {
+        "title": "Pricing and team options | JennyHires",
+        "description": "Discuss JennyHires pricing and the needs of your recruitment team. Book a demo to explore candidate discovery, client research and everyday work."
+      },
+      "notes": [
+        "Temporary contact-led draft. Add real prices, billing basis, plan inclusions, limits and commercial terms before presenting this as a complete pricing page.",
+        "The earlier one-month-free offer has no confirmed current terms or end date. Do not repeat it as an active promotion without confirmation.",
+        "Do not infer a pricing model from the previously supplied number of paid seats.",
+        "Get started destination must be confirmed before implying immediate signup, a free trial or access to a paid account."
+      ],
+      "faqs": []
+    }
+  ],
+  "shared": {
+    "navigation": {
+      "solutions": [
+        "Candidate discovery",
+        "Business development",
+        "Everyday administration"
+      ],
+      "useCases": [
+        "Build your next shortlist",
+        "Develop client relationships",
+        "Discover overlooked talent"
+      ],
+      "audiences": [
+        "Recruitment agencies",
+        "Employers",
+        "Jobseekers"
+      ],
+      "resources": [
+        "How Jenny works",
+        "Why JennyHires",
+        "Recruitment insights"
+      ],
+      "pricing": "Pricing"
+    },
+    "menuContact": {
+      "label": "LET'S TALK",
+      "heading": "More time for people.",
+      "body": "See where Jenny could support your recruitment day.",
+      "action": "Book a demo"
+    },
+    "footer": {
+      "brandLine": "Less time on tasks. More time for people.",
+      "newsletterLabel": "Your email address",
+      "newsletterPlaceholder": "you@example.com",
+      "newsletterAction": "Join",
+      "newsletterSuccess": "You're subscribed to JennyHires insights.",
+      "newsletterPreview": "This is a preview. Your email has not been subscribed."
+    },
+    "demoForm": {
+      "heading": "Book a demo.",
+      "nameLabel": "Your name",
+      "namePlaceholder": "First and last name",
+      "emailLabel": "Email",
+      "emailPlaceholder": "you@example.com",
+      "companyLabel": "Agency or company",
+      "companyPlaceholder": "Agency or company name (optional)",
+      "audienceLegend": "I'm a",
+      "audienceOptions": [
+        "Recruitment agency",
+        "Employer",
+        "Jobseeker"
+      ],
+      "submit": "Book Appointment",
+      "requiredError": "Enter your name and a valid email address.",
+      "networkError": "We couldn't send your request. Please try again.",
+      "previewHeading": "Your appointment request",
+      "previewNotice": "This is a preview. No appointment has been booked, and your details have not been sent or stored."
+    },
+    "demoNotes": [
+      "Keep the current minimal form. The user explicitly removed the icon, subtitle and message field.",
+      "Do not use an appointment-confirmed success message unless a real scheduling system has reserved a time.",
+      "When connected, choose request confirmation or appointment confirmation to match what the integration actually does."
+    ],
+    "getStarted": {
+      "label": "Get started",
+      "previewDestination": "Interactive Jenny workspace — Your brief",
+      "previewExplanation": "Explore Jenny with example information. Your changes stay in this preview.",
+      "productDestination": "To be confirmed: account creation, assisted onboarding or another actual entry flow."
+    },
+    "productPreview": {
+      "badge": "Interactive preview · Example information",
+      "play": "Play preview",
+      "pause": "Pause preview",
+      "tabs": [
+        "Your brief",
+        "Candidates",
+        "Client opportunities",
+        "Everyday admin",
+        "Your review"
+      ],
+      "briefHeading": "What are you working on?",
+      "briefBody": "Start with a role, an opportunity or a task. You set the priorities.",
+      "briefField": "Your recruitment brief",
+      "prepareAction": "Prepare example",
+      "exampleNotice": "Prepared examples. No live search is run.",
+      "candidatesHeading": "Your next shortlist starts here.",
+      "candidatesBody": "Explore relevant experience and decide who you want to speak with.",
+      "selectionAction": "Add to review",
+      "reviewAction": "Review selected profiles",
+      "businessHeading": "Prepare your next client conversation.",
+      "businessBody": "Review the context, make your notes and decide how you want to approach the conversation.",
+      "adminHeading": "Make room for people.",
+      "adminBody": "Work through the follow-ups and details around each hire.",
+      "reviewHeading": "Your knowledge. Your next step.",
+      "reviewBody": "Review what matters, bring your market understanding and decide what happens next.",
+      "guideHeading": "Alongside your work.",
+      "jennyLabel": "JENNY'S PART",
+      "youLabel": "YOUR PART"
+    },
+    "utilities": {
+      "loginLabel": "Log in",
+      "loginDestination": "Confirm the real Jenny application URL before treating this as an active login route.",
+      "legalLinks": [
+        "Disclaimer",
+        "Privacy Policy",
+        "Cookie Settings",
+        "Legal Hub",
+        "Whistleblower Policy",
+        "Disclosures",
+        "Licenses and Compliance"
+      ],
+      "legalNotes": "These currently exist as reference footer controls. Establish the actual company and product policies, and which destinations belong on this site, before developing or publishing those pages. No legal-policy text is invented in this draft."
+    }
+  },
+  "confirmations": [
+    {
+      "id": "C01",
+      "topic": "Candidate information",
+      "question": "What information can Jenny search, where does it come from and what access is required?",
+      "affects": [
+        "Candidate discovery",
+        "Discover overlooked talent",
+        "Jobseekers"
+      ]
+    },
+    {
+      "id": "C02",
+      "topic": "Research outputs",
+      "question": "Which candidate and company research outputs exist in the live product? Which inputs and filters are supported?",
+      "affects": [
+        "Solutions",
+        "How Jenny works",
+        "Use cases"
+      ]
+    },
+    {
+      "id": "C03",
+      "topic": "Follow-ups and administration",
+      "question": "Does Jenny prepare drafts, send messages, save records, sync systems or require approval for each action? Confirm each separately.",
+      "affects": [
+        "Everyday administration",
+        "Client relationships",
+        "Product microcopy"
+      ]
+    },
+    {
+      "id": "C04",
+      "topic": "Integrations",
+      "question": "Which ATS, CRM, email or other connections are actually available, and what does each connection do?",
+      "affects": [
+        "Solutions",
+        "Agencies",
+        "Employers"
+      ]
+    },
+    {
+      "id": "C05",
+      "topic": "Commercial terms",
+      "question": "Confirm prices, billing model, plan inclusions, limits and any current promotional or trial terms.",
+      "affects": [
+        "Pricing",
+        "Offer banner",
+        "Get started"
+      ]
+    },
+    {
+      "id": "C06",
+      "topic": "Entry journeys",
+      "question": "Where should Get started lead for agencies, employers and jobseekers? What happens after Book Appointment?",
+      "affects": [
+        "Global CTAs",
+        "Audience pages",
+        "Demo form"
+      ]
+    },
+    {
+      "id": "C07",
+      "topic": "Customer evidence",
+      "question": "Which customers, logos, quotes, results and company background details are approved for use?",
+      "affects": [
+        "Home",
+        "Why JennyHires",
+        "Proof modules"
+      ]
+    },
+    {
+      "id": "C08",
+      "topic": "Data and policies",
+      "question": "Provide the actual privacy, retention, security and candidate-data policies before drafting those statements.",
+      "affects": [
+        "Jobseekers",
+        "FAQs",
+        "Legal pages"
+      ]
+    },
+    {
+      "id": "C09",
+      "topic": "Resources",
+      "question": "Which articles and newsletter destination exist and are ready to link?",
+      "affects": [
+        "Recruitment insights",
+        "Footer"
+      ]
+    },
+    {
+      "id": "C10",
+      "topic": "Footer and utility destinations",
+      "question": "Confirm the actual login URL and provide approved company policy documents for the footer destinations. Which reference footer links should remain?",
+      "affects": [
+        "Footer",
+        "Log in",
+        "Legal and policy pages"
+      ]
+    }
+  ]
+}
