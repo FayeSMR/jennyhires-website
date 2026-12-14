@@ -2069,6 +2069,8 @@ summary:focus-visible { outline: 2px solid #000; outline-offset: 6px; border-rad
 @media (min-width: 701px) { .hero h1>span { display: block; } }
 @media (max-width: 700px) { .hero h1 { font-size: clamp(30px,7.5vw,42px); letter-spacing: -1.4px; } }
 .product-tour.product-tour-hero { padding-block: 64px 0; }
+#your-day + #audiences { padding-top: 64px; }
 @media (max-width: 700px) {
  .product-tour.product-tour-hero { padding-top: 40px; }
+ #your-day + #audiences { padding-top: 40px; }
 }

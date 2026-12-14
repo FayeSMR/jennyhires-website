@@ -7,7 +7,8 @@ A responsive website concept built with plain HTML, CSS and JavaScript. No build
 - Live website: https://jennyhires-preview.vercel.app/
 - Public GitHub repository: https://github.com/FayeSMR/jennyhires-website
 - Main entry file: `index.html`
-- Styling: `styles.css`; interactions: `app.js`; images and icons: `assets/`.
+- Solutions page: `solutions.html` (recreated from the supplied screen recording).
+- Shared styling and navigation/forms: `styles.css` and `site.js`; homepage interactions: `app.js`; Solutions layout and examples: `solutions.css` and `solutions.js`; images and icons: `assets/`.
 - Menu-width comparison: `design-previews/menu-widths.html`.
 
 The GitHub repository is public: anyone can view or clone the source. Invite collaborators in repository settings to grant editing access. The Vercel site is public and opens without a login. The appointment form and workspace remain local demonstrations; no booking or messages are sent. Vercel was deployed directly; pushing to GitHub does not currently trigger an automatic deployment.
@@ -22,7 +23,7 @@ Open http://localhost:4173/. The interactive workspace is at http://localhost:41
 
 ## Current page
 
-Hero headline and actions → compact interactive Jenny workspace → reference logo strip → concise before/after comparison → audience paths → restored recruitment-expertise block → draft testimonials → closing CTA → footer. The interactive workspace replaces the former hero photo.
+Hero headline and actions → compact interactive Jenny workspace → concise before/after comparison → audience paths → restored recruitment-expertise block → draft testimonials → closing CTA → footer. The interactive workspace replaces the former hero photo. The logo strip and the Use cases, Who we serve, and Resources navigation entries are hidden for now. The Solutions menu opens the matching sections on the dedicated Solutions page.
 
 The interactive workspace replaces the former black workflow, capability carousel and differentiation sections. A concise before/after comparison has been restored above it, covering forgotten talent, manual research, stalled candidate conversations and a day dominated by administration. The admin-time wording describes that scenario rather than claiming an industry-wide statistic. The remaining information is retained across five views:
 
