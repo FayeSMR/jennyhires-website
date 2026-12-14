@@ -2034,18 +2034,6 @@ summary:focus-visible { outline: 2px solid #000; outline-offset: 6px; border-rad
  .header .nav-panel, .header[data-menu-preview] .nav-panel { padding-left: var(--menu-list-inset,30px); }
 }
 
-/* A single rounded grey frame wraps the open header and full-width menu. */
-@media (min-width: 1101px) {
- .header[data-menu-preview=wide]:has(.nav-panel:not([hidden])) { background: transparent; border-bottom-color: transparent; }
- .header[data-menu-preview=wide]:has(.nav-panel:not([hidden]))::before {
-  left: -16px; right: -16px; top: 0; bottom: auto;
-  height: calc(100% + var(--open-menu-height,201px) + 3px);
-  background: #fff; border: 5px solid #cececc; border-radius: 26px;
-  box-shadow: 0 22px 38px #00000016;
- }
- .header[data-menu-preview=wide] .nav-panel { box-shadow: none; }
-}
-
 /* Crops for the new coordinated recruiter photo collection. */
 .hero-visual .team-image { object-position: 50% 0%; }
 .reference-visual-before .reference-scene-photo, .reference-visual-after .reference-scene-photo { object-position: 50% 20%; }
@@ -2057,3 +2045,11 @@ summary:focus-visible { outline: 2px solid #000; outline-offset: 6px; border-rad
 }
 @media (max-width: 700px) { .hero-visual .panel-copy { bottom: 125px; } }
 @media (max-width: 350px) { .hero-visual .panel-copy { left: 16px; max-width: calc(100% - 32px); padding: 16px; } .hero-visual .panel-copy h2 { font-size: 24px; } }
+
+/* A smooth downward reveal from the header, with no outer frame. */
+@media (min-width: 1101px) {
+ .header .nav-panel:not([hidden]) { animation: none; transform: none; }
+ .header[data-menu-preview]::after { content: ''; position: fixed; inset: 0; z-index: -2; background: #0000000c; pointer-events: none; opacity: 0; transition: opacity .24s ease; }
+ .header[data-menu-preview]:has(.nav-trigger[aria-expanded=true])::after { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) { .header[data-menu-preview]::after { transition: none; } }

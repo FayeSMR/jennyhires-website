@@ -39,38 +39,76 @@ function alignDropdownList(panel) {
   const labelLeft = text.getBoundingClientRect().left;
   const border = parseFloat(getComputedStyle(panel).borderLeftWidth) || 0;
   panel.style.setProperty('--menu-list-inset', `${Math.max(0, labelLeft - panel.getBoundingClientRect().left - border)}px`);
-  panel.closest('.header').style.setProperty('--open-menu-height', `${panel.offsetHeight}px`);
 }
 window.addEventListener('resize', () => requestAnimationFrame(() => {
   document.querySelectorAll('.nav-panel:not([hidden])').forEach(alignDropdownList);
 }));
 const navItems = [...document.querySelectorAll('.nav-item')];
-function closeDropdowns(except) {
+const navDropdowns = new Map();
+function closeDropdowns(except, immediate = false) {
   navItems.forEach(item => {
-    if (item === except) return;
-    item.querySelector('.nav-trigger').setAttribute('aria-expanded', 'false');
-    item.querySelector('.nav-panel').hidden = true;
+    if (item !== except) navDropdowns.get(item)?.close(immediate);
   });
 }
 navItems.forEach(item => {
   const trigger = item.querySelector('.nav-trigger');
   const panel = item.querySelector('.nav-panel');
+  const collapsed = { clipPath: 'inset(0 0 100% 0 round 0 0 18px 18px)', transform: 'translateY(-8px)' };
+  const expanded = { clipPath: 'inset(0 0 0% 0 round 0 0 18px 18px)', transform: 'translateY(0px)' };
   let openedByHover = false;
-  function open(fromHover = false) { closeDropdowns(item); panel.hidden = false; trigger.setAttribute('aria-expanded', 'true'); openedByHover = fromHover; alignDropdownList(panel); }
-  function close() { panel.hidden = true; trigger.setAttribute('aria-expanded', 'false'); openedByHover = false; }
-  item.addEventListener('pointerenter', event => { if (event.pointerType !== 'touch' && panel.hidden) open(true); });
+  let animation = null;
+  let revision = 0;
+  panel.inert = true;
+  panel.setAttribute('aria-hidden', 'true');
+  function currentFrame() {
+    const style = getComputedStyle(panel);
+    return { clipPath: style.clipPath === 'none' ? expanded.clipPath : style.clipPath, transform: style.transform === 'none' ? expanded.transform : style.transform };
+  }
+  function animate(frames, duration, finish) {
+    const request = ++revision;
+    animation?.cancel();
+    animation = null;
+    if (motionPreference.matches || !window.matchMedia('(min-width: 1101px)').matches) { finish(); return; }
+    animation = panel.animate(frames, { duration, easing: 'cubic-bezier(.22,.61,.36,1)', fill: 'both' });
+    animation.finished.then(() => {
+      if (request !== revision) return;
+      animation.cancel(); animation = null; finish();
+    }).catch(() => {});
+  }
+  function open(fromHover = false) {
+    if (trigger.getAttribute('aria-expanded') === 'true') { openedByHover = fromHover; return; }
+    const switching = navItems.some(other => other !== item && other.querySelector('.nav-trigger').getAttribute('aria-expanded') === 'true');
+    const from = panel.hidden ? (switching ? expanded : collapsed) : currentFrame();
+    closeDropdowns(item, true);
+    panel.hidden = false; panel.inert = false; panel.setAttribute('aria-hidden', 'false');
+    trigger.setAttribute('aria-expanded', 'true'); openedByHover = fromHover;
+    alignDropdownList(panel);
+    animate([from, expanded], switching ? 140 : 340, () => {});
+  }
+  function close(immediate = false) {
+    const wasOpen = trigger.getAttribute('aria-expanded') === 'true';
+    trigger.setAttribute('aria-expanded', 'false'); openedByHover = false;
+    panel.inert = true; panel.setAttribute('aria-hidden', 'true');
+    if (immediate || panel.hidden) {
+      revision++; animation?.cancel(); animation = null; panel.hidden = true; return;
+    }
+    if (!wasOpen) return;
+    animate([currentFrame(), collapsed], 240, () => { panel.hidden = true; });
+  }
+  navDropdowns.set(item, { close });
+  item.addEventListener('pointerenter', event => { if (event.pointerType !== 'touch' && trigger.getAttribute('aria-expanded') !== 'true') open(true); });
   item.addEventListener('pointerleave', () => { if (openedByHover && !item.contains(document.activeElement)) close(); });
-  trigger.addEventListener('click', () => { if (panel.hidden || openedByHover) open(); else close(); });
+  trigger.addEventListener('click', () => { if (trigger.getAttribute('aria-expanded') !== 'true' || openedByHover) open(); else close(); });
   trigger.addEventListener('keydown', event => {
-    if (event.key === 'ArrowDown') { event.preventDefault(); open(); panel.querySelector('a').focus(); }
-    if (event.key === 'Escape') close();
+    if (event.key === 'ArrowDown') { event.preventDefault(); open(); panel.querySelector('a').focus({ preventScroll: true }); }
   });
   item.addEventListener('focusout', event => { if (!item.contains(event.relatedTarget)) close(); });
-  item.addEventListener('keydown', event => { if (event.key === 'Escape') { close(); trigger.focus(); } });
-  panel.querySelectorAll('a').forEach(link => link.addEventListener('click', close));
+  item.addEventListener('keydown', event => { if (event.key === 'Escape') { close(); trigger.focus({ preventScroll: true }); } });
+  panel.querySelectorAll('a').forEach(link => link.addEventListener('click', () => close()));
 });
 document.addEventListener('click', event => { if (!event.target.closest('.nav-item')) closeDropdowns(); });
-window.matchMedia('(max-width: 1100px)').addEventListener('change', () => closeDropdowns());
+window.matchMedia('(max-width: 1100px)').addEventListener('change', () => closeDropdowns(undefined, true));
+motionPreference.addEventListener('change', () => closeDropdowns(undefined, true));
 
 const motionButton = document.querySelector('.logo-motion-toggle');
 motionButton.addEventListener('click', () => {
