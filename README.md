@@ -5,12 +5,12 @@ A responsive website concept built with plain HTML, CSS and JavaScript. No build
 ## Share and hand off
 
 - Live website: https://jennyhires-preview.vercel.app/
-- Private GitHub repository: https://github.com/FayeSMR/jennyhires-website
+- Public GitHub repository: https://github.com/FayeSMR/jennyhires-website
 - Main entry file: `index.html`
 - Styling: `styles.css`; interactions: `app.js`; images and icons: `assets/`.
 - Menu-width comparison: `design-previews/menu-widths.html`.
 
-GitHub access is limited to the owner and invited collaborators. Manage invitations in the repository settings. The Vercel site is public and opens without a login. The appointment form and workspace remain local demonstrations; no booking or messages are sent. Vercel was deployed directly; pushing to GitHub does not currently trigger an automatic deployment.
+The GitHub repository is public: anyone can view or clone the source. Invite collaborators in repository settings to grant editing access. The Vercel site is public and opens without a login. The appointment form and workspace remain local demonstrations; no booking or messages are sent. Vercel was deployed directly; pushing to GitHub does not currently trigger an automatic deployment.
 
 ## Preview
 
