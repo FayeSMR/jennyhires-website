@@ -127,7 +127,7 @@ Dropdown links now align precisely with the left edge of the Solutions text in t
 
 Selected menu: full header width. It is now the default on the main page, with a continuous white surface, no dividing seam, rounded lower corners and all first-column links aligned beneath Solutions. Other widths remain available in the review page.
 
-The full-width dropdown joins the white header with no outer grey frame. A 340ms downward reveal and 240ms retraction replace the previous popup animation. Rapid changes cancel or reverse the current transition; closed/closing panels are inert and hidden from assistive technology. Reduced-motion preferences switch instantly. Verified alignment, rapid hovering, reopening, keyboard navigation, demo links and the mobile menu.
+The full-width dropdown joins the white header with no outer grey frame. A 520ms downward reveal and 360ms retraction use a gentle ease-in/ease-out curve. A short hover-leave grace period prevents flicker, and navigation changes fade the columns together. Rapid changes cancel or reverse the current transition; closed/closing panels are inert and hidden from assistive technology. Reduced-motion preferences switch instantly. Verified alignment, rapid hovering, reopening, keyboard navigation, demo links and the mobile menu.
 
 ## Generated recruiter photography
 

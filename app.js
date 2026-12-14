@@ -53,10 +53,12 @@ function closeDropdowns(except, immediate = false) {
 navItems.forEach(item => {
   const trigger = item.querySelector('.nav-trigger');
   const panel = item.querySelector('.nav-panel');
-  const collapsed = { clipPath: 'inset(0 0 100% 0 round 0 0 18px 18px)', transform: 'translateY(-8px)' };
+  const collapsed = { clipPath: 'inset(0 0 100% 0 round 0 0 18px 18px)', transform: 'translateY(-4px)' };
   const expanded = { clipPath: 'inset(0 0 0% 0 round 0 0 18px 18px)', transform: 'translateY(0px)' };
   let openedByHover = false;
   let animation = null;
+  let leaveTimer = null;
+  let contentAnimations = [];
   let revision = 0;
   panel.inert = true;
   panel.setAttribute('aria-hidden', 'true');
@@ -69,13 +71,14 @@ navItems.forEach(item => {
     animation?.cancel();
     animation = null;
     if (motionPreference.matches || !window.matchMedia('(min-width: 1101px)').matches) { finish(); return; }
-    animation = panel.animate(frames, { duration, easing: 'cubic-bezier(.22,.61,.36,1)', fill: 'both' });
+    animation = panel.animate(frames, { duration, easing: 'cubic-bezier(.4,0,.2,1)', fill: 'both' });
     animation.finished.then(() => {
       if (request !== revision) return;
       animation.cancel(); animation = null; finish();
     }).catch(() => {});
   }
   function open(fromHover = false) {
+    clearTimeout(leaveTimer);
     if (trigger.getAttribute('aria-expanded') === 'true') { openedByHover = fromHover; return; }
     const switching = navItems.some(other => other !== item && other.querySelector('.nav-trigger').getAttribute('aria-expanded') === 'true');
     const from = panel.hidden ? (switching ? expanded : collapsed) : currentFrame();
@@ -83,9 +86,20 @@ navItems.forEach(item => {
     panel.hidden = false; panel.inert = false; panel.setAttribute('aria-hidden', 'false');
     trigger.setAttribute('aria-expanded', 'true'); openedByHover = fromHover;
     alignDropdownList(panel);
-    animate([from, expanded], switching ? 140 : 340, () => {});
+    animate([from, expanded], switching ? 200 : 520, () => {});
+    contentAnimations.forEach(a => a.cancel());
+    contentAnimations = [];
+    if (switching && !motionPreference.matches) {
+      contentAnimations = [...panel.querySelectorAll('.mega-column')].map(column => column.animate(
+        [{ opacity: 0, transform: 'translateY(-3px)' }, { opacity: 1, transform: 'translateY(0px)' }],
+        { duration: 200, easing: 'cubic-bezier(.4,0,.2,1)' }
+      ));
+    }
   }
   function close(immediate = false) {
+    clearTimeout(leaveTimer);
+    contentAnimations.forEach(a => a.cancel());
+    contentAnimations = [];
     const wasOpen = trigger.getAttribute('aria-expanded') === 'true';
     trigger.setAttribute('aria-expanded', 'false'); openedByHover = false;
     panel.inert = true; panel.setAttribute('aria-hidden', 'true');
@@ -93,11 +107,18 @@ navItems.forEach(item => {
       revision++; animation?.cancel(); animation = null; panel.hidden = true; return;
     }
     if (!wasOpen) return;
-    animate([currentFrame(), collapsed], 240, () => { panel.hidden = true; });
+    animate([currentFrame(), collapsed], 360, () => { panel.hidden = true; });
   }
   navDropdowns.set(item, { close });
-  item.addEventListener('pointerenter', event => { if (event.pointerType !== 'touch' && trigger.getAttribute('aria-expanded') !== 'true') open(true); });
-  item.addEventListener('pointerleave', () => { if (openedByHover && !item.contains(document.activeElement)) close(); });
+  item.addEventListener('pointerenter', event => {
+    clearTimeout(leaveTimer);
+    if (event.pointerType !== 'touch' && trigger.getAttribute('aria-expanded') !== 'true') open(true);
+  });
+  item.addEventListener('pointerleave', () => {
+    if (openedByHover && !item.contains(document.activeElement)) {
+      leaveTimer = setTimeout(() => { if (!item.matches(':hover') && !item.contains(document.activeElement)) close(); }, 140);
+    }
+  });
   trigger.addEventListener('click', () => { if (trigger.getAttribute('aria-expanded') !== 'true' || openedByHover) open(); else close(); });
   trigger.addEventListener('keydown', event => {
     if (event.key === 'ArrowDown') { event.preventDefault(); open(); panel.querySelector('a').focus({ preventScroll: true }); }

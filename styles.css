@@ -2049,7 +2049,7 @@ summary:focus-visible { outline: 2px solid #000; outline-offset: 6px; border-rad
 /* A smooth downward reveal from the header, with no outer frame. */
 @media (min-width: 1101px) {
  .header .nav-panel:not([hidden]) { animation: none; transform: none; }
- .header[data-menu-preview]::after { content: ''; position: fixed; inset: 0; z-index: -2; background: #0000000c; pointer-events: none; opacity: 0; transition: opacity .24s ease; }
+ .header[data-menu-preview]::after { content: ''; position: fixed; inset: 0; z-index: -2; background: #0000000c; pointer-events: none; opacity: 0; transition: opacity .4s cubic-bezier(.4,0,.2,1); }
  .header[data-menu-preview]:has(.nav-trigger[aria-expanded=true])::after { opacity: 1; }
 }
 @media (prefers-reduced-motion: reduce) { .header[data-menu-preview]::after { transition: none; } }
