@@ -243,25 +243,48 @@ motionPreference.addEventListener('change', () => { stopTourDemo(); if (!motionP
 compactTour.addEventListener('change', () => { stopTourDemo(); if (!compactTour.matches) startTourDemo(); });
 updateTourDemoControl();
 
-
-// Fast crossfade with the same photo position; no carousel movement.
-const comparisonButtons = [...document.querySelectorAll('[data-comparison]')];
-const comparisonSlides = [...document.querySelectorAll('.reference-comparison-card')];
-function showComparison(index) {
-  comparisonButtons.forEach((button, item) => button.setAttribute('aria-pressed', String(item === index)));
-  comparisonSlides.forEach((slide, item) => {
-    const active = item === index;
-    slide.classList.toggle('is-active', active);
-    slide.inert = !active;
-    slide.setAttribute('aria-hidden', String(!active));
+// White playback controls enhance the native player, which remains the fallback.
+const launchVideo = document.querySelector('#jenny-launch-video');
+if (launchVideo) {
+  const frame = launchVideo.closest('.launch-video-frame');
+  const controls = frame.querySelector('.launch-video-controls');
+  const play = frame.querySelector('[data-video-play]');
+  const sound = frame.querySelector('[data-video-sound]');
+  const progress = frame.querySelector('#launch-video-progress');
+  const clock = frame.querySelector('[data-video-time]');
+  const fullscreen = frame.querySelector('[data-video-fullscreen]');
+  const status = frame.querySelector('.launch-video-error');
+  const timeLabel = value => `${Math.floor(value / 60)}:${String(Math.floor(value % 60)).padStart(2, '0')}`;
+  function updateLaunchPlayer() {
+    const duration = Number.isFinite(launchVideo.duration) ? launchVideo.duration : 35;
+    progress.max = duration;
+    progress.value = launchVideo.currentTime;
+    progress.setAttribute('aria-valuetext', `${timeLabel(launchVideo.currentTime)} of ${timeLabel(duration)}`);
+    clock.textContent = `${timeLabel(launchVideo.currentTime)} / ${timeLabel(duration)}`;
+    play.setAttribute('aria-label', launchVideo.paused ? 'Play video' : 'Pause video');
+    play.querySelector('span').textContent = launchVideo.paused ? '▶' : 'Ⅱ';
+    sound.textContent = launchVideo.muted ? 'Sound off' : 'Sound on';
+    sound.setAttribute('aria-label', launchVideo.muted ? 'Unmute video' : 'Mute video');
+  }
+  play.addEventListener('click', async () => {
+    status.hidden = true;
+    if (!launchVideo.paused) { launchVideo.pause(); return; }
+    try { await launchVideo.play(); }
+    catch { status.textContent = 'The video could not start. Please try again.'; status.hidden = false; }
   });
+  progress.addEventListener('input', () => { launchVideo.currentTime = Number(progress.value); });
+  sound.addEventListener('click', () => { launchVideo.muted = !launchVideo.muted; });
+  fullscreen.hidden = !frame.requestFullscreen && !launchVideo.webkitEnterFullscreen;
+  fullscreen.addEventListener('click', async () => {
+    try {
+      if (document.fullscreenElement) await document.exitFullscreen();
+      else if (frame.requestFullscreen) await frame.requestFullscreen();
+      else launchVideo.webkitEnterFullscreen?.();
+    } catch { /* Playback remains available inline. */ }
+  });
+  document.addEventListener('fullscreenchange', () => fullscreen.setAttribute('aria-label', document.fullscreenElement ? 'Exit fullscreen' : 'Enter fullscreen'));
+  ['loadedmetadata', 'timeupdate', 'play', 'pause', 'ended', 'volumechange'].forEach(event => launchVideo.addEventListener(event, updateLaunchPlayer));
+  controls.hidden = false;
+  launchVideo.controls = false;
+  updateLaunchPlayer();
 }
-comparisonButtons.forEach((button, index) => {
-  button.addEventListener('click', () => showComparison(index));
-  button.addEventListener('keydown', event => {
-    if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
-    event.preventDefault();
-    const next = event.key === 'ArrowLeft' || event.key === 'Home' ? 0 : 1;
-    comparisonButtons[next].focus(); showComparison(next);
-  });
-});

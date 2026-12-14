@@ -2068,13 +2068,28 @@ summary:focus-visible { outline: 2px solid #000; outline-offset: 6px; border-rad
 @media (min-width: 1101px) {
  .header { grid-template-columns: max-content max-content minmax(0,1fr); column-gap: 36px; }
  .header .desktop-nav { margin-left: 0; }
+ .header .nav-trigger[aria-controls="nav-solutions"]::after { display: none; }
 }
 .hero h1 { max-width: 1080px; font-size: clamp(40px,4.2vw,60px); line-height: 1.08; letter-spacing: -2.4px; }
 @media (min-width: 701px) { .hero h1>span { display: block; } }
 @media (max-width: 700px) { .hero h1 { font-size: clamp(30px,7.5vw,42px); letter-spacing: -1.4px; } }
 .product-tour.product-tour-hero { padding-block: 64px 0; }
 #your-day + #audiences { padding-top: 64px; }
+.launch-video-frame { margin-top: 48px; border: 1px solid #eeeeee; border-radius: 22px; overflow: hidden; background: #fff; }
+.launch-video-frame video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; background: #fff; }
+.launch-video-controls { display: flex; align-items: center; gap: 14px; min-height: 48px; padding: 8px 16px; border-top: 1px solid #eee; background: #fff; }
+.launch-video-controls button { display: grid; place-items: center; min-width: 28px; min-height: 30px; padding: 3px; background: #fff; color: #111; font-size: 13px; border-radius: 5px; }
+.launch-video-controls button:hover { background: #f4f4f4; }
+.launch-video-time { font-size: 11px; color: #777; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.launch-video-controls input[type=range] { flex: 1; min-width: 25px; width: auto; height: 16px; min-height: 0; padding: 0; margin: 0; border: 0; accent-color: #111; }
+.launch-video-controls .launch-video-sound { font-size: 10px; white-space: nowrap; }
+.launch-video-error { padding: 10px 16px; font-size: 12px; color: #666; }
+.launch-video-frame:fullscreen { display: flex; flex-direction: column; justify-content: center; border: 0; border-radius: 0; }
+.launch-video-frame:fullscreen video { height: calc(100vh - 48px); }
 @media (max-width: 700px) {
  .product-tour.product-tour-hero { padding-top: 40px; }
  #your-day + #audiences { padding-top: 40px; }
+ .launch-video-frame { margin-top: 30px; border-radius: 17px; }
+ .launch-video-controls { gap: 8px; padding-inline: 8px; }
+ .launch-video-time { font-size: 10px; }
 }

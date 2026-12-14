@@ -23,7 +23,9 @@ Open http://localhost:4173/. The interactive workspace is at http://localhost:41
 
 ## Current page
 
-Hero headline and actions → compact interactive Jenny workspace → concise before/after comparison → audience paths → restored recruitment-expertise block → draft testimonials → closing CTA → footer. The interactive workspace replaces the former hero photo. The logo strip and the Use cases, Who we serve, and Resources navigation entries are hidden for now. The Solutions menu opens the matching sections on the dedicated Solutions page.
+Hero headline and actions → compact interactive Jenny workspace → launch video → audience paths → restored recruitment-expertise block → draft testimonials → closing CTA → footer. The interactive workspace replaces the former hero photo. The logo strip and the Use cases, Who we serve, and Resources navigation entries are hidden for now. The Solutions menu opens the matching sections on the dedicated Solutions page.
+
+The supplied 35-second launch video replaces the Before Jenny / With Jenny photo switcher. It uses a white frame and a white poster taken from the video, preserves its original audio and 16:9 format, and plays on request with white playback controls and a native-player fallback. Video files are in `assets/video/`. The Solutions page’s three numbered section labels and repeated section demo buttons have been removed, along with the arrow beside Solutions in the header.
 
 The interactive workspace replaces the former black workflow, capability carousel and differentiation sections. A concise before/after comparison has been restored above it, covering forgotten talent, manual research, stalled candidate conversations and a day dominated by administration. The admin-time wording describes that scenario rather than claiming an industry-wide statistic. The remaining information is retained across five views:
 

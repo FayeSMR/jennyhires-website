@@ -7,9 +7,9 @@
   <meta name="description" content="JennyHires — Jenny helps recruiters find candidates, develop business and make more placements.">
   <title>JennyHires — Your recruitment partner</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261214-left-nav">
-  <script src="site.js?v=20261214-left-nav" defer></script>
-  <script src="app.js?v=20261214-left-nav" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261214-launch-video">
+  <script src="site.js?v=20261214-launch-video" defer></script>
+  <script src="app.js?v=20261214-launch-video" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -173,23 +173,19 @@
 
     <section class="tour-before-after reference-comparison section-wrap" id="your-day" aria-labelledby="before-after-title">
       <div class="reference-comparison-heading"><div><h2 id="before-after-title">Less time on tasks.<br>More time for people.</h2></div><p>Jenny supports discovery, research and follow-ups, so you can focus on candidates and clients.</p></div>
-      <div class="comparison-switch" role="group" aria-label="Compare before and with Jenny"><button type="button" aria-pressed="true" aria-controls="comparison-before" data-comparison="0">Before Jenny</button><button type="button" aria-pressed="false" aria-controls="comparison-after" data-comparison="1">With Jenny</button></div>
-      <div class="reference-comparison-grid" aria-label="Before and with Jenny photos">
-        <article class="reference-comparison-card is-active" id="comparison-before" aria-hidden="false"><div class="reference-visual reference-visual-before" aria-label="Before Jenny: forgotten talent, unanswered candidates and manual research">
-          <img class="reference-scene-photo" src="assets/generated/recruiter-independent-v1.jpg" alt="A recruitment consultant researching at a laptop and taking notes" loading="lazy" width="1672" height="941">
-          <div class="comparison-ui-cluster">
-            <div class="attention-card"><div class="attention-card-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 21h20L12 3Z"/><path d="M12 9v5m0 3v1"/></svg>Needs attention</div><div class="attention-row"><span class="attention-icon" aria-hidden="true">⌕</span><div><strong>Talent search</strong><span>Forgotten profiles</span></div></div><div class="attention-row"><span class="attention-icon" aria-hidden="true">↗</span><div><strong>Candidate follow-ups</strong><span>No reply</span></div></div></div>
-            <div class="manual-research-card"><div class="manual-card-label">Manual research<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M8 6V3h8v3M3 12h18"/></svg></div><strong>Research<br>&amp; records</strong><p>Across notes, tabs and spreadsheets.</p><span class="manual-card-status"><span></span>Still to do</span></div>
-          </div>
-        </div></article>
-        <article class="reference-comparison-card" id="comparison-after" aria-hidden="true" inert><div class="reference-visual reference-visual-after" aria-label="With Jenny: discover relevant talent, prepare research and follow-ups, then review and connect">
-          <img class="reference-scene-photo" src="assets/generated/recruiter-collaboration-v1.jpg" alt="Two recruitment colleagues reviewing information together at a laptop" loading="lazy" width="1672" height="941">
-          <div class="comparison-brief-card"><div>Your brief</div><p>A role to fill.<span>Ready to explore</span></p></div>
-          <div class="reference-flow"><div class="reference-flow-heading">Jenny prepares</div><a class="reference-flow-node" href="#product" data-tour-step="candidates"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3 M17 5a3 3 0 0 1 0 6 M19 15c2 1 2 3 2 6"/></svg><span>Rediscover relevant talent</span><span class="reference-node-mark" aria-hidden="true">✓</span></a><span class="reference-flow-line" aria-hidden="true"></span>
-          <a class="reference-flow-node" href="#product" data-tour-step="business"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M8 6V3h8v3 M3 12h18"/></svg><span>Prepare research &amp; follow-ups</span><span class="reference-node-mark" aria-hidden="true">✓</span></a><span class="reference-flow-line" aria-hidden="true"></span>
-          <a class="reference-flow-node" href="#product" data-tour-step="admin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4V4Z M8 8h8 M8 12h5"/></svg><span>Make time for conversations</span><span class="reference-node-mark" aria-hidden="true">✓</span></a><span class="reference-flow-line" aria-hidden="true"></span>
-          <a class="reference-flow-plus" href="#product" data-get-started aria-label="Get started">+</a></div>
-        </div></article>
+      <div class="launch-video-frame">
+        <video id="jenny-launch-video" controls playsinline preload="metadata" poster="assets/video/jenny-launch-poster.jpg" width="1920" height="1080" aria-label="JennyHires product introduction">
+          <source src="assets/video/jenny-hires-launch.mp4" type="video/mp4">
+          Your browser does not support this video. <a href="assets/video/jenny-hires-launch.mp4">Watch the JennyHires introduction</a>.
+        </video>
+        <div class="launch-video-controls" hidden>
+          <button type="button" data-video-play aria-label="Play video"><span aria-hidden="true">▶</span></button>
+          <span class="launch-video-time" data-video-time>0:00 / 0:35</span>
+          <label class="visually-hidden" for="launch-video-progress">Video progress</label><input id="launch-video-progress" type="range" min="0" max="35" value="0" step="0.1" aria-label="Video progress">
+          <button type="button" class="launch-video-sound" data-video-sound aria-label="Mute video">Sound on</button>
+          <button type="button" data-video-fullscreen aria-label="Enter fullscreen"><svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"/></svg></button>
+        </div>
+        <p class="launch-video-error" role="status" hidden></p>
       </div>
     </section>
 
