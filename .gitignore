@@ -1,0 +1,6 @@
+.DS_Store
+.references/
+.playwright-mcp/
+__pycache__/
+
+.vercel/
