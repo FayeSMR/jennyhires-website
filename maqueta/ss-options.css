@@ -35,3 +35,9 @@
 .sso-card .ss-visual{zoom:.8}
 .sso-card .ss-card{box-shadow:none;border-color:#eef2fb;max-width:none}
 @media(prefers-reduced-motion:reduce){.sso *{transition:none!important}}
+/* Solo títulos grandes: fuera párrafos, listas y pies pequeños dentro de la escena */
+.sso .ss-intro,.sso .ss-feats,.sso .ss-foot,.sso .sso-body{display:none!important}
+.sso-title button{font-size:clamp(38px,4.8vw,76px)!important;line-height:1.04!important;letter-spacing:-.055em!important}
+.sso-list .sso-item{padding:22px 0 22px 30px}
+.sso-list .sso-item::before{top:22px;bottom:22px;width:4px}
+.sso-stack .sso-copy h2{font-size:clamp(40px,5vw,80px)!important;line-height:1.04}
