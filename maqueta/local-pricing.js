@@ -6,6 +6,7 @@ periods.forEach(button=>button.addEventListener('click',()=>{
  document.querySelectorAll('[data-price]').forEach(price=>{
   const total=Number(yearly&&price.dataset.annual?price.dataset.annual:price.dataset.price)*(yearly?12:1);
   price.textContent=`$${total.toLocaleString('en-US')}`;
+  price.dispatchEvent(new CustomEvent('jenny:price-change',{detail:{total}}));
   const was=price.parentElement.querySelector('[data-was]'),tag=price.parentElement.querySelector('[data-save]');
   if(was){const show=yearly&&price.dataset.annual;was.hidden=!show;tag.hidden=!show;was.textContent=`$${(Number(was.dataset.was)*12).toLocaleString('en-US')}`;}
  });
