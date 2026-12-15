@@ -14,7 +14,7 @@
     const brief = v.querySelector('.ss-brief'); const briefText = brief ? brief.textContent : '';
     const acts = [...v.querySelectorAll('.ss-a')];
     let run = 0;
-    const move = (el, dx = .5, dy = .5) => { const a = v.getBoundingClientRect(), b = el.getBoundingClientRect(); cur.style.transform = `translate(${b.left - a.left + b.width * dx}px,${b.top - a.top + b.height * dy}px)`; };
+    const move = (el, dx = .5, dy = .5) => { const a = v.getBoundingClientRect(), b = el.getBoundingClientRect(); const z = a.width / (parseFloat(getComputedStyle(v).width) || a.width) || 1; cur.style.transform = `translate(${(b.left - a.left + b.width * dx) / z}px,${(b.top - a.top + b.height * dy) / z}px)`; };
     const press = async (el) => { cur.classList.add('press'); el.classList.remove('dm-hit'); void el.offsetWidth; el.classList.add('dm-hit'); await sleep(180); cur.classList.remove('press'); };
     async function play(id) {
       const live = () => id === run && v.classList.contains('on') || id === run && v.closest('.sso-card.on');
