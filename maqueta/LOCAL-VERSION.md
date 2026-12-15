@@ -35,3 +35,7 @@ Verified both dropdowns, Escape, cursor movement, manual tab selection, Play/Pau
 ## Local revision 5
 
 Solutions and Resources are once again single dropdown controls: hover or click the label to open the panel, with no arrow or separate toggle. Pricing remains a page link. Added 40px above the desktop hero (88px total top padding), with 64px top padding on small screens. The cursor tour remains intact. Verified menu opening, keyboard toggling, Escape, and absence of horizontal overflow or browser errors.
+
+## Local revision 6
+
+Pricing now opens an arrowless dropdown too, containing View pricing, Book a demo, and Get started. The pricing-page link remains available inside the panel and in mobile navigation. Verified opening, Escape closing, Arrow Down focusing View pricing, and only one expanded menu at a time. No page overflow or browser errors were reported. Changes remain local.
