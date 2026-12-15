@@ -1,7 +1,7 @@
 // Ask Jenny con el Jenny 3D (modelo de Blender v2 de jennyos). Monta un canvas en el lanzador y en la cabecera del panel:
 // mira al cursor, saluda al pasar por encima y piensa mientras se escribe. Sin WebGL queda la cabeza 2D de ask-head.js.
 import { mountJennyBlender } from './ask-jenny-3d-model.js';
-if (!matchMedia('(max-width:600px)').matches && !navigator.connection?.saveData) {
+if (document.documentElement.dataset.ask === '3d') {
   const done = () => { if (![...document.querySelectorAll('.ad-launch .ad-mark')].some((m) => m.dataset.three === 'pending')) document.documentElement.classList.remove('ak-wait'); };
   const mount = async (mark) => {
     if (mark.dataset.three) return; mark.dataset.three = 'pending';
