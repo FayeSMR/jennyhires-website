@@ -2,7 +2,8 @@
 .qh-sub{font-size:19px;line-height:1.55;color:#34405d;max-width:640px;margin-inline:auto}
 @media (min-width:1001px){
   .qh-sub{margin-top:24px}
-  .qh .qh-stage{margin-top:44px;padding:20px 20px 24px;overflow:visible}
+  .qh .qh-stage{margin-top:96px;padding:20px 20px 24px;overflow:visible}
+  .qh{padding-top:128px}
   .qh-stage::after,.qh-ghost{display:none}
   .qh-plane{transform:perspective(1900px) rotateY(calc(-32deg + 32deg*var(--p,0))) rotateX(calc(8deg - 8deg*var(--p,0))) rotateZ(calc(2deg - 2deg*var(--p,0))) scale(calc(1 + .05*var(--p,0))) translateY(calc(var(--p,0)*-24px));transform-origin:70% 50%;will-change:transform;
     background:linear-gradient(180deg,#ffffffeb 0,#ffffffb3 60%,#ffffff00 100%)!important;border:0;
