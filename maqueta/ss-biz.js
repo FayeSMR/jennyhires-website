@@ -29,7 +29,7 @@
       rs[0].classList.add('sel'); card.classList.add('open'); await sleep(650);
       for (let i = 1; i <= DRAFT.length; i++) { if (!live()) return; text.textContent = DRAFT.slice(0, i); await sleep(20); }
       await sleep(600); move(ok, .5, .5); await sleep(900); if (!live()) return; await press();
-      ok.classList.add('is-ok'); ok.querySelector('u').textContent = 'Approved'; chip0.textContent = 'Follow-up ready'; chip0.classList.add('ready'); count.textContent = '1'; card.classList.add('done');
+      ok.classList.add('is-ok'); ok.querySelector('u').textContent = 'Approved'; chip0.textContent = 'Follow-up ready'; chip0.classList.add('ready'); count.textContent = '1'; card.classList.add('done'); setTimeout(() => document.dispatchEvent(new CustomEvent('ss:demo-done')), 900);
       await sleep(2600); if (!live()) return;
       cur.classList.remove('on'); rs.forEach((r) => r.classList.add('bz-h')); card.classList.remove('open'); await sleep(900);
     }

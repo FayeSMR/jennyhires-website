@@ -34,7 +34,7 @@
       rs[0].classList.add('sel'); card.classList.add('open'); await sleep(650);
       if (!await k.type(why, WHY, live, 22)) return;
       await sleep(500); k.move(ok); await sleep(900); if (!live()) return; await k.press();
-      ok.classList.add('is-ok'); ok.querySelector('u').textContent = 'Added'; chip0.textContent = 'On shortlist'; chip0.classList.add('ready'); count.textContent = '1'; card.classList.add('done');
+      ok.classList.add('is-ok'); ok.querySelector('u').textContent = 'Added'; chip0.textContent = 'On shortlist'; chip0.classList.add('ready'); count.textContent = '1'; card.classList.add('done'); setTimeout(() => document.dispatchEvent(new CustomEvent('ss:demo-done')), 900);
       await sleep(2600); if (!live()) return; k.cur.classList.remove('on'); rs.forEach((r) => r.classList.add('bz-h')); card.classList.remove('open'); await sleep(900);
     });
   }
@@ -56,7 +56,7 @@
       await sleep(500); k.cur.classList.add('on'); await sleep(200); k.move(rs[0], .3, .5); await sleep(900); if (!live()) return; await k.press();
       rs[0].classList.add('sel'); card.classList.add('open'); await sleep(900);
       k.move(ok); await sleep(900); if (!live()) return; await k.press();
-      ok.classList.add('is-ok'); ok.querySelector('u').textContent = 'Approved'; rs[0].classList.add('ck'); state(rs[0], 'Done', 'ready'); count.textContent = '1'; card.classList.add('done'); await sleep(900);
+      ok.classList.add('is-ok'); ok.querySelector('u').textContent = 'Approved'; rs[0].classList.add('ck'); state(rs[0], 'Done', 'ready'); count.textContent = '1'; card.classList.add('done'); setTimeout(() => document.dispatchEvent(new CustomEvent('ss:demo-done')), 900); await sleep(900);
       card.classList.remove('open'); rs[0].classList.remove('sel'); await sleep(2200); if (!live()) return; k.cur.classList.remove('on'); rs.forEach((r) => r.classList.add('bz-h')); await sleep(900);
     });
   }
