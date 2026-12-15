@@ -43,3 +43,7 @@ html[data-theme=blue] .solutions-page main{background:radial-gradient(ellipse 14
 @keyframes akBubble{0%,100%{transform:translateY(0)}45%{transform:translateY(-3px)}}
 @keyframes akTail{0%,100%{transform:translateY(0) rotate(45deg)}45%{transform:translateY(-3px) rotate(45deg)}}
 @media(prefers-reduced-motion:reduce){.ad-launch:has(.ad-mark[data-three='1'])::before,.ad-launch:has(.ad-mark[data-three='1'])::after{animation:none}}
+
+/* Colita de la burbuja: triángulo que sale del borde de abajo (antes era un cuadrado girado que sobresalía en la esquina) */
+.ad-launch:has(.ad-mark[data-three='1'])::before{content:'';position:absolute;inset:auto;right:100px;top:44px;width:15px;height:12px;border:0;border-radius:0;transform:none;opacity:1;background:var(--bub);clip-path:polygon(0 0,100% 0,100% 100%);box-shadow:none;z-index:1;animation:akBubble 5s ease-in-out 1s infinite;transition:background .2s}
+@media(prefers-reduced-motion:reduce){.ad-launch:has(.ad-mark[data-three='1'])::before{animation:none}}
