@@ -1,0 +1,13 @@
+/* Bucles tipo vídeo para los visuales de las tres secciones */
+.dm-h{opacity:0!important;transform:translateY(14px) scale(.98)!important}
+.dm-in{transition:opacity .55s ease,transform .7s cubic-bezier(.22,1,.36,1)}
+.dm-cursor{position:absolute;left:0;top:0;width:22px;height:22px;z-index:30;pointer-events:none;opacity:0;transition:transform .6s cubic-bezier(.45,.05,.25,1),opacity .4s ease;filter:drop-shadow(0 3px 5px #12275f55)}
+.dm-cursor.on{opacity:1}
+.dm-cursor.press{scale:.9}
+.dm-hit{animation:dmTap .6s ease}
+@keyframes dmTap{0%{transform:scale(1)}35%{transform:scale(.985);background-color:#f3f6ff}100%{transform:scale(1)}}
+.dm-caret::after{content:"";display:inline-block;width:2px;height:1em;margin-left:2px;background:#2456d6;vertical-align:-.12em;animation:dmBlink .8s steps(2) infinite}
+@keyframes dmBlink{50%{opacity:0}}
+.dm-cursor::after{content:"";position:absolute;left:2px;top:1px;width:12px;height:12px;border-radius:50%;border:2px solid #2456d6;opacity:0;pointer-events:none}
+.dm-cursor.press::after{animation:dmRip .55s ease-out}
+@keyframes dmRip{0%{opacity:.8;transform:scale(.4)}100%{opacity:0;transform:scale(2.6)}}

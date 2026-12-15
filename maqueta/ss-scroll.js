@@ -27,7 +27,7 @@
     const r = track.getBoundingClientRect(), span = r.height - stick.offsetHeight;
     const p = Math.min(1, Math.max(0, -r.top / span));
     const idx = Math.min(2, Math.floor(p * 3 + 0.0001));
-    if (idx !== cur) { cur = idx; secs.forEach((s, i) => { s.classList.toggle('is-on', i === idx); s.classList.toggle('is-past', i < idx); s.setAttribute('aria-hidden', String(i !== idx)); }); tabs.forEach((t, i) => t.classList.toggle('on', i === idx)); }
+    if (idx !== cur) { cur = idx; secs.forEach((s, i) => { s.classList.toggle('is-on', i === idx); s.classList.toggle('is-past', i < idx); s.setAttribute('aria-hidden', String(i !== idx)); }); tabs.forEach((t, i) => t.classList.toggle('on', i === idx)); document.dispatchEvent(new CustomEvent('ss:change', { detail: idx })); }
     tabs.forEach((t, i) => t.style.setProperty('--f', Math.min(1, Math.max(0, p * 3 - i))));
   };
   const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
