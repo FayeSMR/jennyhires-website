@@ -33,3 +33,13 @@ html[data-theme=blue] .solutions-page main{background:radial-gradient(ellipse 14
 .ad-launch:has(.ad-mark[data-three='1']):focus-visible{outline:2px solid #2456d6;outline-offset:4px;border-radius:18px}
 .ad-launch .ad-mark[data-three='1']{right:0;bottom:0;width:100px!important;height:132px!important}
 @media(prefers-reduced-motion:reduce){.ad-launch:has(.ad-mark[data-three='1'])::after{animation:none}}
+
+/* La colita de la burbuja se mueve y cambia de color junto con ella (antes se despegaba) */
+.ad-launch:has(.ad-mark[data-three='1']){--bub:#fff;--bubtxt:#010828}
+.ad-launch:has(.ad-mark[data-three='1']):hover{--bub:#2456d6;--bubtxt:#fff}
+.ad-launch:has(.ad-mark[data-three='1'])::after{background:var(--bub);color:var(--bubtxt);transition:background .2s,color .2s;animation:akBubble 5s ease-in-out 1s infinite}
+.ad-launch:has(.ad-mark[data-three='1'])::before{background:var(--bub);transition:background .2s;animation:akTail 5s ease-in-out 1s infinite;z-index:1;box-shadow:none}
+.ad-launch:has(.ad-mark[data-three='1']):hover::after{background:var(--bub);color:var(--bubtxt)}
+@keyframes akBubble{0%,100%{transform:translateY(0)}45%{transform:translateY(-3px)}}
+@keyframes akTail{0%,100%{transform:translateY(0) rotate(45deg)}45%{transform:translateY(-3px) rotate(45deg)}}
+@media(prefers-reduced-motion:reduce){.ad-launch:has(.ad-mark[data-three='1'])::before,.ad-launch:has(.ad-mark[data-three='1'])::after{animation:none}}
