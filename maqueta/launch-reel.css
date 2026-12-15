@@ -3,3 +3,6 @@
 .reel-frame{max-width:1040px;margin:0 auto;border-radius:28px;overflow:hidden;background:#010828;box-shadow:0 40px 90px -30px rgba(36,86,214,.45),0 0 0 1px rgba(36,86,214,.12)}
 .reel-frame video{display:block;width:100%;height:auto}
 @media(max-width:900px){.reel{padding:24px 0 48px}.reel h2{margin-bottom:22px}.reel-frame{border-radius:18px}}
+
+/* más aire entre los bloques del final: escena, vídeo y cierre */
+@media (min-width:901px){.reel{padding:88px 0 130px}.platform-ending{padding-top:100px}}
