@@ -1,0 +1,5 @@
+.reel{padding:40px 0 70px;text-align:center}
+.reel h2{margin:0 0 36px;font-size:clamp(30px,3.5vw,54px);font-weight:500;letter-spacing:-.05em;line-height:1.05;color:#010828}
+.reel-frame{max-width:1040px;margin:0 auto;border-radius:28px;overflow:hidden;background:#010828;box-shadow:0 40px 90px -30px rgba(36,86,214,.45),0 0 0 1px rgba(36,86,214,.12)}
+.reel-frame video{display:block;width:100%;height:auto}
+@media(max-width:900px){.reel{padding:24px 0 48px}.reel h2{margin-bottom:22px}.reel-frame{border-radius:18px}}
