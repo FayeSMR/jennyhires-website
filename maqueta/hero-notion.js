@@ -8,6 +8,9 @@
   stage.append(box);
   if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
   let t = 0;
-  const upd = () => { t = 0; const k = Math.min(1, Math.max(0, scrollY / 520)); plane.style.setProperty('--ry', (-32 + 20 * k).toFixed(1) + 'deg'); };
+  const upd = () => {
+    t = 0; const p = Math.min(1, Math.max(0, scrollY / 620)); const e = 1 - Math.pow(1 - p, 3);
+    stage.style.setProperty('--p', e.toFixed(3));
+  };
   addEventListener('scroll', () => { if (!t) t = requestAnimationFrame(upd); }, { passive: true }); upd();
 })();
