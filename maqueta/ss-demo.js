@@ -1,7 +1,7 @@
 // Cada visual de las secciones se reproduce en bucle como un pequeño vídeo: aparece el contenido, un cursor entra y pulsa.
 (() => {
   if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
-  const vis = [...document.querySelectorAll('.sso-vis, .sso-card .ss-visual')];
+  const vis = [...document.querySelectorAll('.sso-vis, .sso-card .ss-visual')].filter((e) => !e.dataset.custom);
   if (!vis.length) return;
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const ARROW = '<svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 2l15 9-6.5 1.6L9.5 19z" fill="#0a0a0a" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>';
