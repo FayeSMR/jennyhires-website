@@ -112,3 +112,10 @@ html[data-theme=blue] .solutions-page main { background: radial-gradient(circle 
 html[data-theme=blue] .footer .newsletter-input button { display: grid; place-items: center; background: #2456d6; color: #fff; border: 0; padding: 0; }
 .footer .newsletter-input button svg { display: block; width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 html[data-theme=blue] .footer .newsletter-input button:hover { background: #1c46b4; }
+
+/* Barra de oferta discreta, sin azul: franja fina del color de la página, como Notion y Linear */
+html[data-theme=blue] body .offer-banner{min-height:0;padding:9px 56px;gap:12px;background:#f5f6fa;color:#010828;border-bottom:1px solid #e6e8ef}
+html[data-theme=blue] body .offer-banner p{font-size:13px;line-height:1.4}
+html[data-theme=blue] body .offer-banner a.offer-claim{min-height:0;height:auto;padding:4px 12px;font-size:12px;line-height:1.4;border-radius:999px;background:#010828;color:#fff}
+html[data-theme=blue] body .offer-banner .offer-dismiss{color:#010828}
+@media(max-width:700px){html[data-theme=blue] body .offer-banner{padding:8px 40px 8px 16px;min-height:0}html[data-theme=blue] body .offer-banner p{font-size:12px}}
