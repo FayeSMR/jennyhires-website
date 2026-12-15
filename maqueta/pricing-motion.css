@@ -10,3 +10,11 @@
 .pr-toggle button{transition:background-color .25s ease,color .25s ease,transform .15s ease}.pr-toggle button:active{transform:scale(.96)}
 .pr-list li{transition:transform .2s ease}.pm-in .pr-list li:hover{transform:translateX(4px)}
 @media(prefers-reduced-motion:reduce){.pm{opacity:1;transform:none;transition:none}.pr-badge::after{animation:none;display:none}.pm-pop{animation:none}}
+/* Precio sin descuento tachado + precio real más grande */
+.pricing-page .pr-price b{font-size:56px}
+.pr-was{font-size:22px;color:#8a93a6;text-decoration:line-through;text-decoration-thickness:2px;font-weight:400;order:-1;animation:pmFade .4s ease both}
+.pr-feat .pr-was{color:#b9c3dc}
+.pr-save-tag{font-style:normal;font-size:11px;font-weight:600;color:#2456d6;background:#e8f0ff;border-radius:999px;padding:3px 9px;animation:pmFade .4s ease both}
+.pr-feat .pr-save-tag{background:#fff}
+@keyframes pmFade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.pr-was[hidden],.pr-save-tag[hidden]{display:none}
