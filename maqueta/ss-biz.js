@@ -5,9 +5,9 @@
   if (!v) return;
   v.dataset.custom = '1';
   const DRAFT = 'Hi Anna, it has been a few weeks since we talked about your frontend hiring. Would you like a quick catch-up this week?';
-  const rows = [['PS', 'Product studio', 'Quiet for 14 days', 'Follow-up due'], ['GS', 'Growing software team', 'Asked about two new roles', 'Reply waiting'], ['RG', 'Retail group', 'Placement ends next month', 'Plan ahead']];
+  const rows = [['recruiter-woman', 'Product studio', 'Quiet for 14 days', 'Follow-up due'], ['recruiter-man', 'Growing software team', 'Asked about two new roles', 'Reply waiting'], ['recruiter-senior', 'Retail group', 'Placement ends next month', 'Plan ahead']];
   v.innerHTML = `<div class="ss-card bz"><div class="bz-head"><small class="ss-label">CLIENTS</small><span class="bz-count"><b>0</b> follow-up ready</span></div>
-    ${rows.map(([a, n, s, c]) => `<div class="bz-row"><i class="bz-av">${a}</i><div class="bz-main"><b>${n}</b><small>${s}</small></div><em class="bz-chip" data-t="${c}">${c}</em></div>`).join('')}
+    ${rows.map(([a, n, s, c]) => `<div class="bz-row"><img class="bz-av img" src="assets/people/${a}.jpg" alt="" width="38" height="38"><div class="bz-main"><b>${n}</b><small>${s}</small></div><em class="bz-chip" data-t="${c}">${c}</em></div>`).join('')}
     <div class="bz-panel"><div class="bz-in"><div class="bz-draft"><small>PREPARED BY JENNY · EXAMPLE DRAFT · NOTHING SENT</small><p class="bz-text"></p></div><div class="bz-actions"><span class="bz-btn bz-edit">Edit</span><span class="bz-btn bz-ok"><i></i><u>Approve</u></span></div></div></div></div>`;
   const q = (s) => v.querySelector(s), qa = (s) => [...v.querySelectorAll(s)];
   const card = q('.bz'), rs = qa('.bz-row'), panel = q('.bz-panel'), text = q('.bz-text'), ok = q('.bz-ok'), count = q('.bz-count b'), chip0 = rs[0].querySelector('.bz-chip');

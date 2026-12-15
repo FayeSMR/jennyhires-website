@@ -32,7 +32,7 @@
 .bz.searching .s-search{display:flex}
 .s-search i{width:14px;height:14px;border-radius:50%;border:2px solid #d5def5;border-top-color:#2456d6;animation:sSpin .8s linear infinite}
 @keyframes sSpin{to{transform:rotate(360deg)}}
-.bz-av.img{object-fit:cover;background:#dfe8ff}
+.bz-av.img{object-fit:cover;object-position:50% 25%;background:#dfe8ff;box-shadow:0 0 0 2px #fff,0 2px 8px #12275f26}
 .bz .bz-chip.m{background:#e8f0ff!important;color:#2456d6!important}
 .bz .bz-chip.m.ready{background:#e3f6ea!important;color:#1a7f4b!important}
 .s-ck{width:22px;height:22px;border-radius:50%;border:2px solid #cfd8ee;flex:none;position:relative;transition:background-color .35s,border-color .35s}
