@@ -74,7 +74,7 @@ html[data-theme=blue] main { background: radial-gradient(circle 440px at 55% 330
 .header .nav-trigger { font-size: 14px; line-height: 1.2; padding-block: 12px; }
 .header .nav-trigger::after { display: none!important; }
 .header[data-menu-preview] .mega-contact-copy { max-width: none; white-space: nowrap; }
-.header[data-menu-preview] .nav-panel .mega-contact-link { width: fit-content; min-height: 36px; padding: 9px 17px; border: 1px solid #000; border-radius: 999px; background: #000; color: #fff; font-size: 12px!important; font-weight: 500; line-height: 1.2; }
+.header[data-menu-preview] .nav-panel .mega-contact-link { width: fit-content; min-height: 32px; padding: 7px 14px; border: 1px solid #000; border-radius: 999px; background: #000; color: #fff; font-size: 11px!important; font-weight: 500; line-height: 1.2; }
 .header[data-menu-preview] .nav-panel .mega-contact-link:hover { background: #222; color: #fff; opacity: 1; }
 .qh { padding-top: 88px; }
 @media(max-width:700px) { .qh { padding-top: 64px; } }

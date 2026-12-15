@@ -18,11 +18,11 @@
   <link rel="stylesheet" href="logos.css">
   <link rel="stylesheet" href="ask-drawer.css">
   <link rel="stylesheet" href="scroll-reveal.css">
-  <script src="preview-shared.js?v=11" defer></script>
+  <script src="preview-shared.js?v=12" defer></script>
   <script src="local-chat.js?v=1" defer></script>
-  <link rel="stylesheet" href="local-overrides.css?v=11">
-  <link rel="stylesheet" href="pricing-local.css?v=1">
-  <script src="local-pricing.js?v=1" defer></script>
+  <link rel="stylesheet" href="local-overrides.css?v=12">
+  <link rel="stylesheet" href="pricing-local.css?v=2">
+  <script src="local-pricing.js?v=2" defer></script>
 </head>
 <body class="pricing-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -75,18 +75,36 @@
 
   <main id="main">
     <section class="pr section-wrap" aria-labelledby="pr-title">
-      <h1 id="pr-title">Book a conversation<br>with Kevin.</h1>
-      <p class="pr-sub">Jenny is one subscription per seat. Pick a time and Kevin will walk you through the plan that fits your team.</p>
-      <a class="button" href="https://calendly.com/kevin-jennyhires/jennyhires-demo?utm_source=jennyhires&amp;utm_medium=website&amp;utm_campaign=book_demo&amp;utm_content=maqueta_pricing" target="_blank" rel="noopener">Book with Kevin</a>
+      <h1 id="pr-title">Find the right plan for you</h1>
       <div class="pr-toggle pr-toggle-gap" role="group" aria-label="Billing period"><button type="button" class="on" data-period="1" aria-pressed="true">Monthly</button><button type="button" data-period="12" aria-pressed="false">Yearly</button></div>
       <div class="pr-grid">
-      <article class="pr-card"><p class="pr-badge">&nbsp;</p><h2>Jenny for jobseekers</h2><p class="pr-desc">Support for your own job search.</p><p class="pr-price"><b data-price="50">$50</b><span> per seat / month</span></p><p class="pr-billed" data-billed="50">Billed monthly</p><ul class="pr-list"><li>Prepare your applications and follow-ups</li><li>Keep your search organised in one place</li><li>You review everything before it is sent</li></ul><a class="button button-ghost" href="https://calendly.com/kevin-jennyhires/jennyhires-demo?utm_source=jennyhires&amp;utm_medium=website&amp;utm_campaign=book_demo&amp;utm_content=maqueta_pricing" target="_blank" rel="noopener">Get started</a><p class="pr-note">Placeholder price, to be confirmed.</p></article>
-      <article class="pr-card pr-feat"><p class="pr-badge">Most recommended</p><h2>Jenny Complete</h2><p class="pr-desc">The full recruiting workspace for your team.</p><p class="pr-price"><b data-price="250">$250</b><span> per seat / month</span></p><p class="pr-billed" data-billed="250">Billed monthly</p><ul class="pr-list"><li>Candidate discovery from your own records</li><li>Business development and client follow-ups</li><li>Everyday administration in one review queue</li></ul><a class="button" href="https://calendly.com/kevin-jennyhires/jennyhires-demo?utm_source=jennyhires&amp;utm_medium=website&amp;utm_campaign=book_demo&amp;utm_content=maqueta_pricing" target="_blank" rel="noopener">Book with Kevin</a><p class="pr-note">Get 1 month free.</p></article>
-      <article class="pr-card"><p class="pr-badge">&nbsp;</p><h2>Jenny Intelligence</h2><p class="pr-desc">Jenny beside the ATS you already use.</p><p class="pr-price"><b data-price="150">$150</b><span> per seat / month</span></p><p class="pr-billed" data-billed="150">Billed monthly</p><ul class="pr-list"><li>Works alongside your current system</li><li>Pilots available by request</li><li>You decide what moves forward</li></ul><a class="button button-ghost" href="https://calendly.com/kevin-jennyhires/jennyhires-demo?utm_source=jennyhires&amp;utm_medium=website&amp;utm_campaign=book_demo&amp;utm_content=maqueta_pricing" target="_blank" rel="noopener">Ask about a pilot</a><p class="pr-note">In development. Available as a pilot.</p></article>
+      <article class="pr-card">
+        <div class="pr-card-top"><h2>Jenny for jobseekers</h2><p class="pr-desc">Support for your own job search.</p></div>
+        <p class="pr-price"><b data-price="50">$50</b><span data-price-period> per seat / month</span></p>
+        <a class="button button-ghost pr-start" href="https://calendly.com/kevin-jennyhires/jennyhires-demo?utm_source=jennyhires&amp;utm_medium=website&amp;utm_campaign=book_demo&amp;utm_content=maqueta_pricing" target="_blank" rel="noopener">Get started</a>
+        <h3 class="pr-feature-title">Features</h3>
+        <ul class="pr-list"><li>Prepare your applications and follow-ups</li><li>Keep your search organised in one place</li><li>You review everything before it is sent</li></ul>
+        <p class="pr-note">Placeholder price, to be confirmed.</p>
+      </article>
+      <article class="pr-card pr-feat">
+        <p class="pr-badge">Most recommended</p><div class="pr-card-top"><h2>Jenny Complete</h2><p class="pr-desc">The full recruiting workspace for your team.</p></div>
+        <p class="pr-price"><b data-price="250">$250</b><span data-price-period> per seat / month</span></p>
+        <a class="button pr-start" href="https://calendly.com/kevin-jennyhires/jennyhires-demo?utm_source=jennyhires&amp;utm_medium=website&amp;utm_campaign=book_demo&amp;utm_content=maqueta_pricing" target="_blank" rel="noopener">Get started</a>
+        <h3 class="pr-feature-title">Features</h3>
+        <ul class="pr-list"><li>Candidate discovery from your own records</li><li>Business development and client follow-ups</li><li>Everyday administration in one review queue</li></ul>
+        <p class="pr-note">Get 1 month free.</p>
+      </article>
+      <article class="pr-card">
+        <div class="pr-card-top"><h2>Jenny Intelligence</h2><p class="pr-desc">Jenny beside the ATS you already use.</p></div>
+        <p class="pr-price"><b data-price="150">$150</b><span data-price-period> per seat / month</span></p>
+        <a class="button button-ghost pr-start" href="https://calendly.com/kevin-jennyhires/jennyhires-demo?utm_source=jennyhires&amp;utm_medium=website&amp;utm_campaign=book_demo&amp;utm_content=maqueta_pricing" target="_blank" rel="noopener">Get started</a>
+        <h3 class="pr-feature-title">Features</h3>
+        <ul class="pr-list"><li>Works alongside your current system</li><li>Pilots available by request</li><li>You decide what moves forward</li></ul>
+        <p class="pr-note">In development. Available as a pilot.</p>
+      </article>
       </div>
       <p class="pr-foot">Prices in US dollars per seat, excluding taxes. Pricing shown here is a working draft.</p>
     </section>
-    <section class="tour section-wrap" id="tour" aria-labelledby="tour-title"><div class="tour-copy"><h2 id="tour-title">See Jenny in 35 seconds.</h2><p>Upload a CV or a job description. Review the intros Jenny writes. Connect LinkedIn and send, once you approve.</p></div><video class="tour-video" src="../assets/video/jenny-hires-launch.mp4" controls muted loop playsinline preload="metadata" aria-label="Short tour of Jenny: upload a CV or job description, review the intros she writes and connect LinkedIn"></video></section>
     <section class="platform-ending tour-closing" id="contact" aria-labelledby="contact-title">
       <div class="closing-intro">
         <h2 id="contact-title">What could you get done with Jenny?</h2>

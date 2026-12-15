@@ -63,3 +63,9 @@ Increased space above the Resources title and between the title and video. The v
 Standardized the offer banner, logo, menu labels, dropdowns, actions, and mobile menu across local Solutions, Resources, and Pricing. Added a local Pricing copy so menu navigation no longer opens the older hosted header. All three pages use the same shared navigation definition; content links remain local, while login and booking retain their destinations.
 
 Verified identical desktop header geometry and fonts across all three pages, real navigation between them, the reference monthly/yearly billing behavior, and mobile navigation at 390px without overflow or browser errors. The shared-navigation consistency check passes. No changes were published.
+
+## Pricing layout revision
+
+Changed the heading to “Find the right plan for you” and removed the introductory paragraph, top booking button, and Pricing video block. Reworked the cards to follow the supplied layout: left-aligned plan details, price, full-width Get started button, divider, Features heading, and checked feature lists. Kept the existing blue/white palette, plan names, draft monthly rates, features, and notes. No card logos were added. Removed the separate billing labels.
+
+The period toggle now shows the selected period's total ($50/$250/$150 monthly, or $600/$3,000/$1,800 yearly) with the corresponding per-seat unit. The black dropdown demo buttons are smaller (32px high). Verified both billing states, visible button text, CTA placement above features, requested removals, and a single-column layout at 390px without overflow or browser errors. Shared navigation remains consistent. Changes remain local.
