@@ -2,6 +2,7 @@
 // mira al cursor, saluda al pasar por encima y piensa mientras se escribe. Sin WebGL queda la cabeza 2D de ask-head.js.
 import { mountJennyBlender } from './ask-jenny-3d-model.js';
 if (!matchMedia('(max-width:600px)').matches && !navigator.connection?.saveData) {
+  const done = () => { if (![...document.querySelectorAll('.ad-launch .ad-mark')].some((m) => m.dataset.three === 'pending')) document.documentElement.classList.remove('ak-wait'); };
   const mount = async (mark) => {
     if (mark.dataset.three) return; mark.dataset.three = 'pending';
     const canvas = document.createElement('canvas'); canvas.className = 'ak3d';
@@ -11,6 +12,7 @@ if (!matchMedia('(max-width:600px)').matches && !navigator.connection?.saveData)
       api.play('wave'); setTimeout(() => api.play('idle'), 3400);
       if (mark.closest('.ad-launch')) setInterval(() => { if (api.action === 'idle' && !document.hidden) { api.play('wave'); setTimeout(() => api.play('idle'), 2600); } }, 9000);
     } catch { delete mark.dataset.three; }
+    done();
   };
   const scan = () => document.querySelectorAll('.ad-launch .ad-mark,.ad-head .ad-mark').forEach(mount);
   scan(); new MutationObserver(scan).observe(document.body, { childList: true, subtree: true });
