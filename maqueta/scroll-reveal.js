@@ -2,7 +2,7 @@
 // progress line follows the page. Content stays visible without JavaScript or with reduced motion.
 (() => {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
-  const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'scroll-reveal.css?v=4'; document.head.append(css);
+  // The stylesheet is loaded in the head, before the page's responsive overrides.
   document.documentElement.classList.add('js-rv');
   const SEL = ['main .ss-copy>*', 'main .ss-visual', 'main .ws-copy>*', 'main .ws-photo', 'main .pr>h1', 'main .pr-sub', 'main .pr>.button', 'main .pr-toggle', 'main .pr-card', 'main .rs>h1', 'main .rs-sub', 'main .rs-item', 'main .rs-foot', 'main .tour-copy>*', 'main .tour-video', '.tour-closing .section-wrap>*', 'main .qh-copy>*', 'main .iv>*', 'main .iv-block h2', 'main .iv-stat', 'main .iv-note', 'main .iv-src', 'main .iv-founder', 'main .iv-way'];
   const els = [...new Set(SEL.flatMap((s) => [...document.querySelectorAll(s)]))];

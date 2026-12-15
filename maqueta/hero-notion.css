@@ -1,0 +1,33 @@
+/* Hero al estilo Notion / Monday: titular grande, texto legible, plataforma girada de lado y fundida con el fondo, tarjetas con foto que flotan */
+.qh-sub{font-size:19px;line-height:1.55;color:#34405d;max-width:640px;margin-inline:auto}
+@media (min-width:1001px){
+  .qh-sub{margin-top:24px}
+  .qh .qh-stage{margin-top:44px;padding:20px 20px 24px;overflow:visible}
+  .qh-stage::after,.qh-ghost{display:none}
+  .qh-plane{transform:perspective(1900px) rotateY(calc(-32deg + 32deg*var(--p,0))) rotateX(calc(8deg - 8deg*var(--p,0))) rotateZ(calc(2deg - 2deg*var(--p,0))) scale(calc(1 + .05*var(--p,0))) translateY(calc(var(--p,0)*-24px));transform-origin:70% 50%;will-change:transform;
+    background:linear-gradient(180deg,#ffffffeb 0,#ffffffb3 60%,#ffffff00 100%)!important;border:0;
+    box-shadow:0 60px 140px -50px #2456d673;
+    -webkit-mask-image:linear-gradient(180deg,#000 52%,transparent 97%);mask-image:linear-gradient(180deg,#000 52%,transparent 97%)}
+  .qh-main{border:0!important;box-shadow:none!important;background:transparent!important}
+  .qh-side{box-shadow:0 20px 60px -20px #2456d633}
+}
+/* tarjetas con foto alrededor de la plataforma */
+.qh-float{position:absolute;inset:0;pointer-events:none;z-index:6}
+.qh-fc{position:absolute;display:flex;align-items:center;gap:12px;padding:12px 16px 12px 12px;background:#fff;border-radius:18px;box-shadow:0 24px 50px -16px #12275f55,0 2px 6px #12275f14;opacity:0;transform:translateY(24px) scale(.96);animation:fcIn .9s cubic-bezier(.22,1,.36,1) forwards,fcFloat 6s ease-in-out infinite;animation-delay:var(--d,0s),calc(var(--d,0s) + .9s)}
+.qh-fc img{width:46px;height:46px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #fff,0 4px 10px #0003}
+.qh-fc b{display:block;font-size:15px;font-weight:600;color:#0a0a0a}
+.qh-fc small{display:block;margin-top:2px;font-size:12px;color:#5a6580}
+.qh-fc .qh-ring{margin-left:6px;background:conic-gradient(#2456d6 calc(var(--p)*1%),#e3eafb 0)}
+.qh-fc1{right:4%;top:-74px;--d:.9s}.qh-fc2{right:-1%;bottom:70px;--d:1.3s}.qh-fc3{left:30%;bottom:-6px;--d:1.7s}
+@keyframes fcIn{to{opacity:1;transform:none}}
+@keyframes fcFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@media (max-width:1000px){.qh-float{display:none}}
+@media (prefers-reduced-motion:reduce){.qh-fc{animation:none;opacity:1;transform:none}}
+/* el espaciador blanco cortaba el azul con una línea dura */
+.solutions-spacer{background:transparent!important}
+/* las tarjetas se abren hacia afuera al bajar, cada una a su velocidad */
+.qh-fc1{translate:calc(var(--p,0)*-20px) calc(var(--p,0)*-50px)}
+.qh-fc2{translate:calc(var(--p,0)*-30px) calc(var(--p,0)*40px)}
+.qh-fc3{translate:calc(var(--p,0)*-70px) calc(var(--p,0)*60px)}
+.qh-fc{scale:calc(1 + .12*var(--p,0))}
+@media (prefers-reduced-motion:reduce){.qh-plane,.qh-fc{translate:none;scale:none}}
