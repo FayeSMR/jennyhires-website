@@ -1,0 +1,54 @@
+/* Local version 2: compact copy, a complete workspace, and steady decision controls. */
+.qh-copy h1 { font-size: clamp(38px,4.4vw,68px); line-height: 1.08; max-width: 19em; }
+.qh-sub { font-size: 14px; line-height: 1.65; margin-top: 20px; }
+@media (min-width: 1001px) {
+ .qh-stage { height: auto; margin-top: 20px; padding: 32px 20px 72px; }
+ .qh-stage::after { height: 64px; }
+ .qh-plane { position: relative; inset: auto; width: 100%; padding-left: 140px; transform: perspective(1800px) rotateX(5deg) rotateY(-3deg) rotateZ(1deg); transform-origin: center; }
+ .qh-ghost { inset: -16px -10px 16px 175px; width: auto; height: auto; transform: none; }
+ .qh-main { position: relative; left: auto; top: auto; width: 100%; grid-template-columns: 46px minmax(0,.95fr) minmax(0,1.05fr); }
+ .qh-side { top: 120px; left: 0; width: 180px; padding: 16px 10px; }
+ .qh-side span { font-size: 12px; padding: 7px; }
+ .qh-side .qh-logo img { max-width: 140px; }
+ .qh-list { min-width: 0; padding: 20px 16px; }
+ .qh-detail { min-width: 0; padding: 20px 22px 28px; }
+ .qh-detail h3 { font-size: clamp(19px,1.8vw,25px); line-height: 1.2; overflow-wrap: break-word; }
+ .qh-detail p { font-size: 13px; }
+ .qh-crumb { flex-wrap: wrap; font-size: 10px; }
+ .qh-tabs { gap: 0; }
+ .qh-tabs span { padding-inline: 7px; font-size: 11px; white-space: nowrap; }
+ .qh-who { flex-wrap: wrap; gap: 9px; }
+ .qh-who>div { min-width: 0; }
+ .qh-actions-top { margin-left: auto; flex: 0 0 auto; max-width: 100%; font-size: 10px; padding: 6px 10px; white-space: nowrap; }
+ .qh-sw { gap: 14px; }
+ .qh-row { padding-inline: 10px; gap: 9px; }
+ .qh-row p { font-size: 11px; }
+ .qh-ev { gap: 4px; }
+ .qh-ev u { font-size: 9px; padding-inline: 6px; }
+}
+.ss-copy h2 { margin-top: 0; }
+.ss-visual-review { padding-bottom: 0; }
+.ss-decision-card { display: block; position: relative; inset: auto; width: min(100%,300px); margin: 16px 0 0 auto; }
+.ss-decision-card .ss-acts { display: grid; grid-template-columns: 1fr 1.3fr 1fr; align-items: stretch; gap: 6px; }
+.ss-decision-card .ss-a { min-width: 0; width: 100%; min-height: 36px; padding: 8px 9px; font: 500 11px/1.2 Arial,Helvetica,sans-serif; white-space: nowrap; background: #fff; color: #444; border: 1px solid #d8d8d8; border-radius: 22px; transition: background-color .15s,color .15s,border-color .15s; }
+.ss-decision-card .ss-a:hover { border-color: #2456d6; }
+html[data-theme=blue] .ss-decision-card .ss-a[aria-pressed=true] { background: #2456d6; border-color: #2456d6; color: #fff; }
+.ss-decision-card .ss-decision-status { min-height: 16px; margin-top: 10px; font-size: 10px; line-height: 1.5; color: #777; }
+@media (max-width: 700px) {
+ .qh-copy h1 { font-size: clamp(32px,8vw,44px); }
+ .qh-sub { font-size: 13px; }
+ .qh .qh-who { flex-wrap: wrap; }
+ .qh .qh-actions-top { margin-left: auto; white-space: nowrap; }
+ .ss-decision-card { width: min(100%,300px); }
+}
+@media (prefers-reduced-motion: reduce) { .ss-decision-card .ss-a { transition: none; } }
+
+/* Keep reveal motion inside the viewport and let logos shrink with their grid. */
+main { overflow-x: clip; }
+.lg-row>li { min-width: 0; }
+.lg-row img { max-width: 100%; }
+.js-rv .ss .rv.in,.js-rv .ss .rv-img.in,.js-rv .ss-rev .rv.in,.js-rv .ss-rev .rv-img.in { transform: none; }
+@media (max-width: 1000px) {
+ .js-rv .ss .ss-copy>.rv,.js-rv .ss-rev .ss-copy>.rv,.js-rv .ss .ss-visual.rv-img,.js-rv .ss-rev .ss-visual.rv-img { transform: none; }
+ .lg-row { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}

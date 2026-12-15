@@ -19,3 +19,9 @@ document.addEventListener('keydown',event=>{if(event.key==='Escape')toggleLocalA
 function localReply(text){const p=document.createElement('p');p.className='ad-msg';p.textContent=text;askPanel.querySelector('.ad-log').append(p);}
 askPanel.querySelector('.ad-form').addEventListener('submit',event=>{event.preventDefault();const input=event.target.querySelector('input');if(!input.value.trim())return;localReply(input.value.trim());localReply('This is the local design preview. Your message has not been sent.');input.value='';});
 askPanel.querySelectorAll('[data-cv],[data-vac]').forEach(button=>button.addEventListener('click',()=>localReply('File uploads are available in the connected product. No files are uploaded from this local design preview.')));
+
+const localDecisions=[...document.querySelectorAll('[data-local-decision]')];
+localDecisions.forEach(button=>button.addEventListener('click',()=>{
+ localDecisions.forEach(item=>{const selected=item===button;item.setAttribute('aria-pressed',String(selected));item.classList.toggle('on',selected);});
+ document.querySelector('.ss-decision-status').textContent=`${button.dataset.localDecision} · local preview`;
+}));

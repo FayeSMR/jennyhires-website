@@ -13,3 +13,9 @@ Run from this worktree:
 Open http://localhost:4174/maqueta/solutions.html
 
 Changes in this worktree stay local until publication is explicitly requested.
+
+## Local revision 2
+
+The hero copy is smaller, and the desktop workspace now reflows within the page so its rightmost badge and text remain visible. The three numbered section labels are removed. The follow-up decision card now uses real buttons with a stable grid, a reserved status line, and one selected state at a time. Overrides live in `local-overrides.css`; interaction updates are in `local-preview.js`.
+
+Checked at 1210, 1024, 390, and 320px: no page overflow, full workspace and badge visibility, and decision buttons remain visible without label overflow. Repeated decision changes keep the card dimensions stable. Changes remain local.
