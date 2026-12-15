@@ -1,0 +1,82 @@
+/* Ask Jenny: a corporate launcher that opens a small chat in the corner */
+.ad-launch{position:fixed;right:24px;bottom:24px;z-index:60;display:flex;align-items:center;gap:10px;height:48px;padding:0 20px 0 8px;border:1px solid #0a0a0a;border-radius:999px;background:#fff;color:#0a0a0a;font:500 14px/1 inherit;font-family:inherit;cursor:pointer;box-shadow:0 10px 30px #0000001f;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,opacity .2s}
+.ad-launch:hover{transform:translateY(-2px);box-shadow:0 16px 36px #00000026}
+.ad-launch[hidden]{display:none}
+.ad-mark{display:grid;place-items:center;width:40px;height:32px;flex:none}.ad-mark img{width:100%;height:100%;object-fit:contain}
+.ad-panel{position:fixed;right:24px;bottom:24px;z-index:61;width:min(392px,calc(100vw - 32px));height:min(580px,calc(100vh - 48px));display:flex;flex-direction:column;background:#fff;border:1px solid #e2e2e2;border-radius:22px;box-shadow:0 30px 80px #00000030;overflow:hidden;transform-origin:100% 100%;opacity:0;transform:translateY(14px) scale(.9);pointer-events:none;visibility:hidden;transition:opacity .22s,transform .32s cubic-bezier(.2,.8,.2,1),visibility 0s .32s}
+.ad-panel.open{opacity:1;transform:none;pointer-events:auto;visibility:visible;transition:opacity .22s,transform .32s cubic-bezier(.2,.8,.2,1)}
+.ad-head{display:flex;align-items:center;gap:12px;padding:16px 18px;border-bottom:1px solid #eee}
+.ad-head b{display:block;font-size:15px;font-weight:600}.ad-head small{display:block;margin-top:2px;font-size:12px;color:#666}
+.ad-x{margin-left:auto;border:0;background:none;font-size:24px;line-height:1;color:#555;cursor:pointer;width:32px;height:32px;border-radius:50%}.ad-x:hover{background:#f2f2f2}
+.ad-log{flex:1;overflow:auto;padding:18px;display:flex;flex-direction:column;gap:12px;scroll-behavior:smooth}
+.ad-msg{max-width:88%;padding:11px 14px;border-radius:16px;font-size:14px;line-height:1.5;animation:adIn .32s cubic-bezier(.2,.8,.2,1) both;white-space:pre-wrap}
+.ad-bot{align-self:flex-start;background:#f4f5f7;color:#111;border-bottom-left-radius:5px}
+.ad-me{align-self:flex-end;background:#0a0a0a;color:#fff;border-bottom-right-radius:5px}
+.ad-bot a{color:#2456d6;text-decoration:underline}
+.ad-dots{display:inline-flex;gap:4px;padding:4px 0}.ad-dots i{width:6px;height:6px;border-radius:50%;background:#999;animation:adDot 1s infinite}.ad-dots i:nth-child(2){animation-delay:.15s}.ad-dots i:nth-child(3){animation-delay:.3s}
+@keyframes adDot{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+@keyframes adIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.ad-chips{display:flex;flex-wrap:wrap;gap:8px}.ad-chips button,.ad-tools button,.ad-act{font:inherit;font-size:13px;border:1px solid #d6d6d6;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;color:#111;transition:background .2s,border-color .2s}
+.ad-chips button:hover,.ad-tools button:hover{background:#f4f5f7;border-color:#999}
+.ad-act{background:#2456d6;color:#fff;border-color:#2456d6;align-self:flex-start}.ad-act:hover{background:#1c46b4}
+.ad-card{align-self:stretch;border:1px solid #e2e2e2;border-radius:14px;padding:14px 16px;font-size:13px;animation:adIn .32s both}
+.ad-card dl{display:grid;grid-template-columns:96px 1fr;gap:8px 12px;margin:0}.ad-card dt{color:#777}.ad-card dd{margin:0}
+.ad-tools{display:flex;gap:8px;padding:0 18px 10px}
+.ad-form{display:flex;gap:8px;padding:0 18px 18px}.ad-form input,.ad-form textarea{flex:1;font:inherit;font-size:14px;border:1px solid #d6d6d6;border-radius:999px;padding:11px 16px;outline:none;transition:border-color .2s}
+.ad-form input:focus,.ad-form textarea:focus{border-color:#2456d6}
+.ad-form button{border:0;border-radius:999px;background:#2456d6;color:#fff;font:inherit;font-size:14px;padding:0 18px;cursor:pointer;transition:background .2s}.ad-form button:hover{background:#1c46b4}.ad-form button:disabled{opacity:.5}
+.ad-vac{display:flex;flex-direction:column;gap:8px;align-self:stretch;animation:adIn .32s both}.ad-vac textarea{min-height:110px;font:inherit;font-size:13px;border:1px solid #d6d6d6;border-radius:14px;padding:12px;resize:vertical;outline:none}
+@media(max-width:600px){.ad-launch,.ad-panel{right:12px;bottom:12px}}
+@media(prefers-reduced-motion:reduce){.ad-panel,.ad-msg,.ad-card,.ad-launch{transition:none;animation:none}}
+
+/* Mobile first: a bottom sheet with comfortable tap targets */
+@media(max-width:600px){
+  .ad-launch{right:16px;bottom:calc(16px + env(safe-area-inset-bottom));height:52px;padding:0 18px 0 8px}
+  .ad-panel{right:0;left:0;bottom:0;width:100%;height:min(86dvh,680px);border-radius:22px 22px 0 0;border-width:1px 0 0;transform:translateY(100%);transform-origin:50% 100%}
+  .ad-panel.open{transform:none}
+  .ad-x{width:44px;height:44px}
+  .ad-chips button,.ad-tools button,.ad-act{min-height:44px;padding:0 16px}
+  .ad-form{padding:0 16px calc(16px + env(safe-area-inset-bottom))}
+  .ad-form input{font-size:16px;min-height:48px}.ad-form button{min-width:76px}
+  .ad-vac textarea{font-size:16px}
+  .ad-msg{max-width:92%}
+}
+.ad-launch::before{content:'';position:absolute;inset:-1px;border-radius:inherit;border:1px solid #2456d6;opacity:0;animation:adPulse 3.2s ease-out 1.5s 2}
+.ad-launch{position:fixed}
+@keyframes adPulse{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(1.25)}}
+
+/* Jenny carries the file to a box while she works */
+.ad-work{align-self:stretch;border:1px solid #e6e6e6;border-radius:16px;padding:12px 14px 10px;background:#fafbfc;animation:adIn .32s both}
+.ad-work svg{display:block;width:100%;max-width:290px;margin:0 auto;overflow:visible}
+.ad-work p{margin:6px 0 0;text-align:center;font-size:12.5px;color:#555}
+
+/* Jenny (sprite from the product) walks a CV to the box, drops it in, the box confirms. */
+.ad-work svg{display:none}
+.ad-stage{position:relative;height:92px;max-width:290px;margin:0 auto;overflow:hidden;border-bottom:2px solid #e2e2e2}
+.ad-actor{position:absolute;bottom:2px;left:0;width:72px;height:72px;animation:adGo 3.2s linear infinite}
+.ad-sp{display:block;width:72px;height:72px;background:url(assets/brand/jenny-walk.png) 0 0/576px 936px no-repeat;animation:adWx .3333s steps(8) infinite,adWy 1.3333s steps(4) infinite}
+.ad-doc{position:absolute;left:46px;top:30px;width:17px;height:23px;background:#fff;border:1.5px solid #12275f;border-radius:3px;transform:rotate(8deg);background-image:linear-gradient(#2456d6,#2456d6),linear-gradient(#b4cff8,#b4cff8);background-size:9px 2px,9px 2px;background-position:3px 5px,3px 10px;background-repeat:no-repeat;animation:adDoc 3.2s linear infinite}
+.ad-fall{position:absolute;left:calc(100% - 95px);top:-26px;width:17px;height:23px;background:#fff;border:1.5px solid #12275f;border-radius:3px;opacity:0;animation:adFall 3.2s linear infinite}
+.ad-box{position:absolute;right:10px;bottom:2px;width:64px;height:38px;background:#e8f0ff;border:2px solid #12275f;border-radius:4px 4px 6px 6px}
+.ad-flap{position:absolute;left:-4px;right:-4px;top:-9px;height:9px;background:#2456d6;border-radius:3px;transform-origin:left bottom;animation:adFlap 3.2s ease-in-out infinite}
+.ad-ok{position:absolute;inset:0;display:grid;place-items:center;font-style:normal;font-weight:700;color:#2456d6;opacity:0;animation:adOk 3.2s ease-in-out infinite}
+@keyframes adWx{to{background-position-x:-576px}}
+@keyframes adWy{to{background-position-y:-288px}}
+@keyframes adGo{0%{left:0;opacity:0}6%{opacity:1}60%{left:calc(100% - 150px);opacity:1}68%,100%{left:calc(100% - 150px);opacity:0}}
+@keyframes adDoc{0%,59%{opacity:1}60%,100%{opacity:0}}
+@keyframes adFall{0%,60%{opacity:0;transform:translateY(0)}62%{opacity:1}74%{opacity:1;transform:translateY(40px) rotate(8deg)}76%,100%{opacity:0;transform:translateY(40px)}}
+@keyframes adFlap{0%,58%{transform:rotate(-32deg)}76%,92%{transform:rotate(0)}100%{transform:rotate(-32deg)}}
+@keyframes adOk{0%,76%{opacity:0;transform:scale(.5)}82%,92%{opacity:1;transform:scale(1)}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.ad-actor,.ad-sp,.ad-doc,.ad-fall,.ad-flap,.ad-ok{animation:none}.ad-actor{left:30%;opacity:1}.ad-flap{transform:rotate(-32deg)}}
+/* JennyOS look: the Ask Jenny pill is the blue action, with white text */
+.ad-launch{background:linear-gradient(135deg,#2456d6,#1c46b4);color:#fff;border-color:#2456d6;box-shadow:0 12px 30px #2456d640}
+.ad-launch:hover{box-shadow:0 16px 36px #2456d659}
+.ad-launch .ad-mark{background:#fff;border-radius:999px;width:34px;height:34px;padding:2px}
+/* Add a CV / Add a vacancy: real buttons */
+.ad-tools button{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;color:#2456d6;background:#e8f0ff;border:1px solid #2456d6;border-radius:12px;padding:10px 16px;box-shadow:0 1px 0 #2456d633;transition:background .2s,color .2s,transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .2s}
+.ad-tools button::before{content:"";width:16px;height:16px;flex:none;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+.ad-tools button[data-cv]{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 16V4m0 0-4 4m4-4 4 4M4 16v4h16v-4'/%3E%3C/svg%3E")}
+.ad-tools button[data-vac]{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 3h9l3 3v15H6zM9 11h6M9 15h6'/%3E%3C/svg%3E")}
+.ad-tools button:hover{background:#2456d6;color:#fff;border-color:#2456d6;box-shadow:0 6px 16px #2456d640;transform:translateY(-1px)}
+.ad-tools button:active{transform:scale(.97);box-shadow:none}
+.ad-tools button:focus-visible{outline:2px solid #010828;outline-offset:2px}

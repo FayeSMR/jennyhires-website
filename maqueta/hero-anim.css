@@ -1,0 +1,38 @@
+/* Hero workspace: a guided tour that moves by itself, as if someone were using it */
+.qh-lbody>*{animation:qhIn .45s cubic-bezier(.2,.8,.2,1) both}
+.qh-lbody>*:nth-child(2){animation-delay:.08s}.qh-lbody>*:nth-child(3){animation-delay:.16s}.qh-lbody>*:nth-child(4){animation-delay:.24s}.qh-lbody>*:nth-child(5){animation-delay:.32s}
+@keyframes qhIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.qh-cursor{position:absolute;z-index:6;left:0;top:0;width:20px;height:20px;pointer-events:none;transition:transform 1s cubic-bezier(.45,.05,.2,1);filter:drop-shadow(0 2px 3px #0003)}
+.qh-cursor::after{content:'';position:absolute;left:-8px;top:-8px;width:16px;height:16px;border-radius:50%;border:2px solid #2456d6;opacity:0}
+.qh-cursor.click::after{animation:qhClick .5s ease-out}
+@keyframes qhClick{from{opacity:.9;transform:scale(.4)}to{opacity:0;transform:scale(2.2)}}
+.qh-tabs span{transition:color .25s,border-color .25s}
+.qh-caret::after{content:'';display:inline-block;width:2px;height:1em;margin-left:2px;background:#2456d6;vertical-align:-.12em;animation:qhBlink .8s steps(1) infinite}
+@keyframes qhBlink{50%{opacity:0}}
+.qh-bar{height:8px;border-radius:99px;background:#eceff4;margin-top:10px;overflow:hidden}.qh-bar i{display:block;height:100%;width:0;border-radius:99px;background:#2456d6;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.qh-line{display:flex;justify-content:space-between;gap:12px;padding:14px;border-radius:13px;border:1px solid #efefef;margin-top:10px;font-size:14px}.qh-line small{color:#777}
+.qh-line.qh-stage-row{display:block}
+@media(prefers-reduced-motion:reduce){.qh-lbody>*,.qh-cursor,.qh-caret::after{animation:none;transition:none}}
+
+/* Mobile first: a flat, readable card instead of the tilted plane */
+@media(max-width:1000px){
+  .qh .qh-stage{height:auto;margin-top:36px}
+  .qh .qh-stage::after{display:none}
+  .qh .qh-plane{position:relative;inset:auto;transform:none;-webkit-mask-image:none;mask-image:none}
+  .qh .qh-ghost,.qh .qh-side,.qh .qh-rail{display:none}
+  .qh .qh-main{position:relative;left:auto;top:auto;width:100%;display:block;border-radius:20px;box-shadow:0 20px 50px #0000001a}
+  .qh .qh-list{border-right:0;border-bottom:1px solid #efefef;padding:16px}
+  .qh .qh-tabs{overflow-x:auto;scrollbar-width:none;white-space:nowrap;position:relative}.qh .qh-tabs::-webkit-scrollbar{display:none}
+  .qh .qh-tabs span{padding:12px 10px}
+  .qh .qh-detail{padding:20px 18px 24px;min-height:300px}
+  .qh .qh-sw{grid-template-columns:1fr}
+}
+.qh-tabs{position:relative}
+.qh-tabs .on{border-color:transparent!important}
+.qh-ind{position:absolute;bottom:-1px;left:0;height:2px;width:0;background:#0a0a0a;border-radius:2px;transition:left .45s cubic-bezier(.2,.8,.2,1),width .45s cubic-bezier(.2,.8,.2,1)}
+.qh-row{transition:background .35s,border-color .35s,box-shadow .35s,transform .35s}
+.qh-row.pick{background:#f1f5fd;border-color:#cfdcf5;box-shadow:0 10px 24px #2456d91a;transform:translateX(3px)}
+.qh-detail>*{transition:opacity .3s}
+.qh-glow{animation:qhGlow 1.6s ease-out}
+@keyframes qhGlow{0%{box-shadow:0 0 0 0 #2456d933}100%{box-shadow:0 0 0 18px #2456d900}}
+@media(max-width:1000px){.qh .qh-lbody .qh-row:nth-of-type(n+4){display:none}.qh .qh-lbody .qh-row{padding:12px}}

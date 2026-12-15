@@ -1,0 +1,88 @@
+/* Deep-blue test (Faye's palette sheet). Add ?theme=mono to any page to see the black and white version. */
+html[data-theme=blue]{--navy:#010828;--deep:#12275f;--brand:#1c46b4;--ui:#2456d6;--light:#4f86cf;--pale:#b4cff8;--cloud:#e8f0ff;--slate:#3c4e82}
+html[data-theme=blue] .button:not(.button-ghost):not(.hero-secondary):not(.closing-secondary),html[data-theme=blue] .aj-form button,html[data-theme=blue] .cv-go,html[data-theme=blue] .pr-toggle button.on,html[data-theme=blue] .aj-q{background:var(--ui);border-color:var(--ui);color:#fff}
+html[data-theme=blue] .button:not(.button-ghost):not(.hero-secondary):not(.closing-secondary):hover{background:var(--brand);color:#fff}
+html[data-theme=blue] .pr-feat{background:linear-gradient(160deg,var(--deep),var(--navy));border-color:var(--navy)}
+html[data-theme=blue] .try-chips button[aria-pressed=true]{background:var(--ui);border-color:var(--ui);color:#fff}
+html[data-theme=blue] .dm-steps li.on::before{background:var(--ui);border-color:var(--ui);color:#fff}
+html[data-theme=blue] .pillars li,html[data-theme=blue] .cost li,html[data-theme=blue] .seg a,html[data-theme=blue] .rs-item{border-top-color:var(--deep)}
+html[data-theme=blue] .hm-link,html[data-theme=blue] .dm-replay,html[data-theme=blue] .aj-a a{border-bottom-color:var(--light)}
+html[data-theme=blue] .dm-res .vf{color:var(--brand)}
+html[data-theme=blue] .header-contact{background:#fff!important;color:var(--deep)!important;border-color:var(--deep)}
+html[data-theme=blue] .header-contact:hover{background:var(--cloud)!important}
+/* Anything outside Faye's palette (greens, oranges) is pulled back to it */
+html[data-theme=blue] .tour-status-dot,html[data-theme=blue] .reference-node-mark,html[data-theme=blue] .pipeline-bar-review,html[data-theme=blue] .manual-card-status span{background:var(--ui)!important;color:var(--ui)!important}
+html[data-theme=blue] .attention-icon,html[data-theme=blue] .manual-card-label,html[data-theme=blue] .manual-card-status,html[data-theme=blue] .attention-card-label{color:var(--deep)!important;background:var(--cloud)!important}
+html[data-theme=blue] .people-caption,html[data-theme=blue] .audience-visual{color:var(--deep)}
+html[data-theme=blue] .tour-panel button[class*=primary],html[data-theme=blue] .tour-review-button,html[data-theme=blue] [class*=tour] button[class*=review]{background:var(--deep)!important;color:#fff!important}
+html[data-theme=blue] .tour-tab.is-active{color:var(--deep)}
+html[data-theme=blue] .button-ghost:hover{background:var(--deep)!important;color:#fff!important}
+/* Brand wordmark (supplied logo, cropped to the lettering) */
+.wordmark img{display:block;height:30px;width:auto}
+.footer .wordmark img{height:34px}
+@media(max-width:700px){.wordmark img{height:26px}.footer .wordmark img{height:30px}}
+
+/* Navigation from Faye: downward reveal, wide panel, nav beside the logo */
+/* A smooth downward reveal from the header, with no outer frame. */
+@media (min-width: 1101px) {
+ .header .nav-panel:not([hidden]) { animation: none; transform: none; }
+ .header[data-menu-preview]::after { content: ''; position: fixed; inset: 0; z-index: -2; background: #0000000c; pointer-events: none; opacity: 0; transition: opacity .4s cubic-bezier(.4,0,.2,1); }
+ .header[data-menu-preview]:has(.nav-trigger[aria-expanded=true])::after { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) { .header[data-menu-preview]::after { transition: none; } }
+
+/* Latest width annotation: nearly edge to edge, with a small corner inset. */
+@media (min-width: 1101px) {
+ .header[data-menu-preview=wide] .nav-panel {
+  left: calc((100% - 100vw) / 2 + 8px);
+  right: calc((100% - 100vw) / 2 + 8px);
+  width: auto;
+ }
+}
+
+/* The interactive workspace now follows the main hero actions. */
+@media (min-width: 1101px) {
+ .header { grid-template-columns: max-content max-content minmax(0,1fr); column-gap: 36px; }
+ .header .desktop-nav { margin-left: 0; }
+ .header .nav-trigger[aria-controls="nav-solutions"]::after { display: none; }
+}
+
+/* JennyOS light ("sky") look: soft sky behind the top of the page, white glass panels, navy ink */
+html[data-theme=blue] body{background:linear-gradient(180deg,#e8f0ff 0,#fff 760px) no-repeat,#fff}
+html[data-theme=blue] .header{background:transparent}
+/* Sky tints from the JennyOS light theme on the workspace preview and panels */
+html[data-theme=blue] .qh-side .on{background:#2456d61f;color:#010828}
+html[data-theme=blue] .qh-side .on i{border-color:#2456d6}
+html[data-theme=blue] .qh-rail{background:#f3f7ff}
+html[data-theme=blue] .qh-tabs .on,html[data-theme=blue] .qh-tab.on{color:#2456d6}
+html[data-theme=blue] .ss-card,html[data-theme=blue] .qh-plane{background:#ffffffe6}
+html[data-theme=blue] .ss-visual::before{background:radial-gradient(60% 60% at 50% 50%,#cfe0fc99,transparent 70%)}
+/* Text stays black; every other black surface, line and mark is Jenny blue */
+html[data-theme=blue] em,html[data-theme=blue] .qh-actions-top,html[data-theme=blue] .ss-a.on,html[data-theme=blue] .qh-ind,html[data-theme=blue] .qh-mark{background:#2456d6;border-color:#2456d6;color:#fff}
+html[data-theme=blue] .qh-ring{background:conic-gradient(#2456d6 calc(var(--p)*1%),#dbe6fb 0)}
+html[data-theme=blue] .offer-banner,html[data-theme=blue] .footer{background:#2456d6}
+html[data-theme=blue] .offer-banner .button,html[data-theme=blue] .offer-banner a{background:#fff;color:#010828}
+html[data-theme=blue] .footer .newsletter-input button{background:#fff;color:#010828;border-color:#fff}
+html[data-theme=blue] .footer-bottom{border-top-color:#ffffff40}
+html[data-theme=blue] .button-ghost,html[data-theme=blue] .closing-secondary,html[data-theme=blue] .hero-secondary{border-color:#2456d6}
+html[data-theme=blue] .button-ghost:hover{background:#2456d6!important;color:#fff!important}
+html[data-theme=blue] .pr-feat{background:linear-gradient(160deg,#2456d6,#1c46b4);border-color:#2456d6}
+/* Mobile menu: a soft drop-in, links follow one after another */
+@keyframes mnIn{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+@keyframes mnLink{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){
+ .mobile-nav:not([hidden]){animation:mnIn .32s cubic-bezier(.2,.8,.2,1) both}
+ .mobile-nav:not([hidden])>*{animation:mnLink .4s cubic-bezier(.2,.8,.2,1) both}
+ .mobile-nav:not([hidden])>*:nth-child(1){animation-delay:.04s}.mobile-nav:not([hidden])>*:nth-child(2){animation-delay:.08s}.mobile-nav:not([hidden])>*:nth-child(3){animation-delay:.12s}.mobile-nav:not([hidden])>*:nth-child(4){animation-delay:.16s}.mobile-nav:not([hidden])>*:nth-child(5){animation-delay:.2s}.mobile-nav:not([hidden])>*:nth-child(6){animation-delay:.24s}.mobile-nav:not([hidden])>*:nth-child(7){animation-delay:.28s}.mobile-nav:not([hidden])>*:nth-child(8){animation-delay:.32s}
+ .button{transition:background .25s,color .25s,box-shadow .25s,transform .25s cubic-bezier(.2,.8,.2,1)}
+ .button:active{transform:scale(.98)}
+ .iv-stat,.iv-way{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+ .iv-way:hover,.iv-stat:hover{transform:translateY(-3px)}
+}
+/* Page heroes: everything centred, like Solutions */
+.qh-copy,.rs,.pr,.iv{text-align:center}
+.qh-copy h1,.rs h1,.pr h1,.iv h1{max-width:19em;margin-inline:auto;text-wrap:balance}
+.qh-sub,.rs-sub,.pr-sub,.iv-sub{margin-inline:auto}
+.qh-copy .qh-actions,.iv-cta{justify-content:center}
+.pr .button{display:inline-flex}
+.pr-toggle{margin-inline:auto}

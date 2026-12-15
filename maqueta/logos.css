@@ -1,0 +1,9 @@
+/* Logo strip: one calm, even row in a single tone */
+.lg{padding-block:56px 8px;text-align:center}
+.lg-label{font-size:13px;color:#666;letter-spacing:0}
+.lg-row{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px 20px;align-items:center;justify-items:center}
+.lg-row li{display:flex;align-items:center;justify-content:center;height:34px;width:100%}
+.lg-row img{max-height:26px;max-width:120px;width:auto;object-fit:contain;filter:grayscale(1) contrast(.85);opacity:.7;transition:opacity .3s}
+.lg-row li:hover img{opacity:.9}
+.lg-note{margin-top:22px;font-size:12px;color:#999}
+@media(min-width:760px){.lg-row{grid-template-columns:repeat(6,1fr);gap:20px 36px}}
