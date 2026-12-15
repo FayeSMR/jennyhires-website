@@ -1,0 +1,14 @@
+/* Una sola pieza: sin recortes rectos ni fondos por sección. El azul fluye de arriba a abajo. */
+html[data-theme=blue] main,.solutions-page main{background:
+  radial-gradient(1100px 620px at 78% 520px,#cbdcffb3 0,#e7efff66 55%,#fff0 100%),
+  radial-gradient(900px 700px at 8% 1500px,#dbe7ffb3 0,#eef3ff66 55%,#fff0 100%),
+  radial-gradient(1200px 800px at 85% 2600px,#cfe0ff99 0,#eaf1ff55 55%,#fff0 100%),
+  radial-gradient(1000px 800px at 15% 3700px,#d9e6ff99 0,#fff0 100%),#fff!important}
+.qh{overflow:visible!important}
+.platform-ending{background:transparent!important;overflow:visible!important}
+.solutions-spacer{background:transparent!important}
+.footer{position:relative;margin-top:0}
+.footer::before{content:"";position:absolute;left:0;right:0;top:-140px;height:140px;background:linear-gradient(180deg,#2456d600,#2456d6);pointer-events:none}
+/* el plano se funde por los lados también, sin cantos */
+@media (min-width:1001px){.qh-plane{-webkit-mask-image:linear-gradient(180deg,#000 50%,transparent 97%),linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,#000 50%,transparent 97%),linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%);mask-composite:intersect}}
+.ss-visual::before,.ss-visual::after,.ss-card::before{display:none!important}
