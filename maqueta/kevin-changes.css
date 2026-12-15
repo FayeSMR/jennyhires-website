@@ -1,0 +1,12 @@
+/* Cambios de Kevin (15 dic): más azul de fondo y Ask Jenny como la Jenny del inicio de sesión */
+html[data-theme=blue] main{background:radial-gradient(ellipse 1300px 900px at 50% 420px,#b4cff8d9 0,#cfe0fcaa 38%,#e8f0ff66 62%,#ffffff00 100%),#fff}
+html[data-theme=blue] .solutions-page main{background:radial-gradient(ellipse 1400px 1000px at 50% 480px,#b4cff8d9 0,#cfe0fcaa 38%,#e8f0ff66 62%,#ffffff00 100%),#fff}
+@media(max-width:1000px){html[data-theme=blue] main,html[data-theme=blue] .solutions-page main{background:radial-gradient(ellipse 760px 700px at 50% 460px,#b4cff8d9 0,#cfe0fcaa 40%,#ffffff00 100%),#fff}}
+/* Ask Jenny: la mascota astronauta de jennyos.com/login, grande y flotando sobre una píldora azul marino */
+.ad-launch{height:52px;padding:0 22px 0 68px;background:linear-gradient(135deg,#12275f,#010828)!important;border-color:#12275f!important;box-shadow:0 14px 34px #01082859!important;overflow:visible}
+.ad-launch .ad-mark{position:absolute;left:6px;bottom:2px;width:60px!important;height:60px!important;padding:0!important;background:none!important;border-radius:0!important;filter:drop-shadow(0 6px 8px rgba(1,8,40,.35));animation:akFloat 3.4s ease-in-out infinite}
+.ad-launch .ad-mark img{width:100%;height:100%;object-fit:contain}
+.ad-launch:hover .ad-mark{animation-duration:1.6s}
+@keyframes akFloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-6px) rotate(3deg)}}
+.ad-head .ad-mark{width:52px;height:52px;filter:drop-shadow(0 4px 6px rgba(1,8,40,.25))}
+@media(prefers-reduced-motion:reduce){.ad-launch .ad-mark{animation:none}}
