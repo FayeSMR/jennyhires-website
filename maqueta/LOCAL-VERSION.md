@@ -4,7 +4,7 @@ Source reference: https://jennyhires-git-feat-web-maqueta-faye-jenny-hires.verce
 
 This isolated design copy lives on `codex/solutions-local`. The reference repository is not yet connected. Styles, brand images, and other visible images were saved from the authenticated preview. Editable HTML and local-only interactions reproduce its layout; this is not the original application checkout.
 
-Edit `solutions.html` for content and structure. The reference CSS files preserve its appearance; add future overrides in a separate stylesheet. `local-preview.js` handles local tabs, reveals, and the Ask Jenny preview. No chat messages or files are sent. Other-page links and booking links point to their original destinations.
+Edit the page HTML for content and structure. The reference CSS files preserve its appearance; add future overrides in a separate stylesheet. `local-preview.js` handles the Solutions workspace tour and reveals; `local-chat.js` handles the Ask Jenny preview. No chat messages or files are sent. Navigation between the three local pages stays local. Login and booking links retain their original destinations.
 
 Run from this worktree:
 
@@ -13,6 +13,8 @@ Run from this worktree:
 Open http://localhost:4174/maqueta/solutions.html
 
 The local Resources page is at http://localhost:4174/maqueta/resources.html. Its video reuses `../assets/video/jenny-hires-launch.mp4`, which matches the reference Resources video. `local-chat.js` supplies the shared local Ask Jenny interaction on both pages.
+
+The local Pricing page is at http://localhost:4174/maqueta/pricing.html. Its existing draft content and billing toggle match the reference. All three local pages share the exact navigation markup from `navigation.html`. After editing that file, run `python3 maqueta/sync-navigation.py` from the worktree root; `--check` verifies that every page matches. Navigation is generated into static HTML, so it needs no runtime fetch.
 
 Changes in this worktree stay local until publication is explicitly requested.
 
@@ -55,3 +57,9 @@ Verified video playback (35 seconds), equal side margins on desktop and at 390px
 ## Local Resources revision 2
 
 Increased space above the Resources title and between the title and video. The video now autoplays muted, retaining controls and looping playback. Updated the shared dropdown contact areas on both local pages: “See how Jenny could help your team move forward.” stays on one line, and Book a demo is a small black pill button with no arrow. Verified muted autoplay without pressing Play, desktop button appearance and single-line copy, mobile spacing at 390px, and no horizontal overflow or browser errors. Nothing was published.
+
+## Shared navigation revision
+
+Standardized the offer banner, logo, menu labels, dropdowns, actions, and mobile menu across local Solutions, Resources, and Pricing. Added a local Pricing copy so menu navigation no longer opens the older hosted header. All three pages use the same shared navigation definition; content links remain local, while login and booking retain their destinations.
+
+Verified identical desktop header geometry and fonts across all three pages, real navigation between them, the reference monthly/yearly billing behavior, and mobile navigation at 390px without overflow or browser errors. The shared-navigation consistency check passes. No changes were published.

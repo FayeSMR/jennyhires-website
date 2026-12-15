@@ -1,0 +1,6 @@
+/* Preserve the reference Pricing tour alongside the shared local navigation. */
+.pricing-page .tour { display: grid; grid-template-columns: .8fr 1.2fr; gap: 64px; align-items: center; padding-block: 30px 90px; }
+.pricing-page .tour-copy h2 { font-size: clamp(32px,3.5vw,48px); font-weight: 500; line-height: 1.05; letter-spacing: -.05em; }
+.pricing-page .tour-copy p { margin-top: 20px; font-size: 14px; line-height: 1.7; color: #666; }
+.pricing-page .tour-video { display: block; width: 100%; aspect-ratio: 16/9; object-fit: contain; background: #fff; border: 1px solid #e2e2e2; border-radius: 12px; }
+@media(max-width:1000px) { .pricing-page .tour { grid-template-columns: 1fr; gap: 32px; } }
