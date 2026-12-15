@@ -49,3 +49,8 @@
 .sso-list .sso-right{height:min(640px,76vh)!important}
 .sso-list .sso-vis{zoom:1.32}
 .sso-list .sso-vis .ss-card{max-width:none}
+/* Títulos de la lista en una sola línea (pedido de Faye) */
+.sso{grid-template-columns:.92fr 1.08fr!important}
+.sso-title button{font-size:clamp(20px,2.3vw,34px)!important;white-space:nowrap!important;letter-spacing:-.045em!important}
+.sso-list .sso-item{padding:18px 0 18px 26px}
+.sso-list .sso-item::before{top:18px;bottom:18px}
