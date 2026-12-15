@@ -31,3 +31,6 @@
 .qh-fc3{translate:calc(var(--p,0)*-70px) calc(var(--p,0)*60px)}
 .qh-fc{scale:calc(1 + .12*var(--p,0))}
 @media (prefers-reduced-motion:reduce){.qh-plane,.qh-fc{translate:none;scale:none}}
+/* número del anillo centrado (el estilo de la tarjeta lo descentraba) */
+.qh-fc .qh-ring{width:44px;height:44px;flex:none}
+.qh-fc .qh-ring b{display:grid;place-items:center;width:34px;height:34px;margin:0;border-radius:50%;background:#fff;font-size:12px;font-weight:600;line-height:1;color:#0a0a0a}
