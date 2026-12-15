@@ -53,13 +53,19 @@ main { overflow-x: clip; }
  .lg-row { grid-template-columns: repeat(3,minmax(0,1fr)); }
 }
 
-/* Local revision 3: direct navigation and a white hero, with colour lower down. */
+/* A soft circular blue glow behind the workspace; the rest of the page is white. */
 .header .desktop-nav .nav-page-link { font-size: 14px; font-weight: 600; line-height: 1.2; padding-block: 12px; color: #222; white-space: nowrap; }
 .header .desktop-nav .nav-page-link:hover { opacity: 1; color: #2456d6; }
 .qh-copy h1 { font-size: clamp(36px,3.9vw,60px); }
 .qh-sub { font-size: 13px; }
 html[data-theme=blue] body { background: #fff; }
-html[data-theme=blue] main { background: linear-gradient(180deg,#fff 0,#fff calc(100% - 640px),#e8f0ff 100%); }
+html[data-theme=blue] main { background: radial-gradient(circle 440px at 55% 330px,#cbdcff99 0,#e7efff88 40%,#ffffff00 100%),#fff; }
+.qh .qh-stage { margin-top: 52px; }
+.solutions-spacer { height: 180px; background: #fff; }
+@media(max-width:1000px) {
+ html[data-theme=blue] main { background: radial-gradient(circle 320px at 50% 450px,#cbdcff99 0,#e7efff88 40%,#ffffff00 100%),#fff; }
+ .solutions-spacer { height: 120px; }
+}
 #candidate-discovery { border-top: 0; }
 @media (max-width: 700px) { .qh-copy h1 { font-size: clamp(32px,8vw,42px); } }
 
@@ -77,5 +83,5 @@ html[data-theme=blue] main { background: linear-gradient(180deg,#fff 0,#fff calc
 .qh-row[role=button] { cursor: pointer; }
 .qh-lbody { min-height: 270px; }
 .qh-row[role=button]:focus-visible,.nav-page-link:focus-visible,.nav-trigger:focus-visible { outline: 2px solid #2456d6; outline-offset: 3px; }
-@media(max-width:1000px) { .qh-tour-toggle { top: -30px; right: 0; } .qh .qh-stage { margin-top: 54px; } }
+@media(max-width:1000px) { .qh-tour-toggle { top: -30px; right: 0; } .qh .qh-stage { margin-top: 78px; } }
 @media(prefers-reduced-motion:reduce) { .qh .qh-cursor,.qh-tour-toggle { display: none; } }

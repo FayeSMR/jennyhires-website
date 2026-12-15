@@ -39,3 +39,7 @@ Solutions and Resources are once again single dropdown controls: hover or click 
 ## Local revision 6
 
 Pricing now opens an arrowless dropdown too, containing View pricing, Book a demo, and Get started. The pricing-page link remains available inside the panel and in mobile navigation. Verified opening, Escape closing, Arrow Down focusing View pricing, and only one expanded menu at a time. No page overflow or browser errors were reported. Changes remain local.
+
+## Local revision 7
+
+Added more space between the hero subtitle and workspace preview. Replaced the blue fade at the end of the main page with a circular blue glow behind the hero and preview, fading out to white. Removed the customer-logo block and its placeholder text, retaining a white spacer (180px desktop, 120px mobile). Checked the desktop appearance and mobile layout at 390px, with no horizontal overflow or browser errors. Changes remain local.
