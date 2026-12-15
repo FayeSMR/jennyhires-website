@@ -15,6 +15,7 @@
 .pr-was{font-size:22px;color:#8a93a6;text-decoration:line-through;text-decoration-thickness:2px;font-weight:400;order:-1;animation:pmFade .4s ease both}
 .pr-feat .pr-was{color:#b9c3dc}
 .pr-save-tag{font-style:normal;font-size:11px;font-weight:600;color:#2456d6;background:#e8f0ff;border-radius:999px;padding:3px 9px;animation:pmFade .4s ease both}
-.pr-feat .pr-save-tag{background:#fff}
+.pricing-page .pr-feat .pr-price .pr-save-tag{background:#fff;color:#2456d6}
 @keyframes pmFade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .pr-was[hidden],.pr-save-tag[hidden]{display:none}
+.pricing-page .pr-card:not(.pr-feat) .pr-price .pr-save-tag{background:#e8f0ff;color:#2456d6}
