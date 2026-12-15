@@ -3,7 +3,7 @@
 .pm.pm-in:hover{transform:translateY(-6px);box-shadow:0 22px 48px -18px rgba(36,86,214,.28);transition-delay:0ms}
 .pr-price b{display:inline-block;font-variant-numeric:tabular-nums}
 .pm-pop{animation:pmPop .45s cubic-bezier(.34,1.56,.64,1)}
-@keyframes pmPop{0%{transform:scale(1)}40%{transform:scale(1.12);color:#2456d6}100%{transform:scale(1)}}
+@keyframes pmPop{0%{transform:scale(1)}40%{transform:scale(1.1)}100%{transform:scale(1)}}
 .pr-badge{position:relative;overflow:hidden}
 .pr-badge::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.7) 50%,transparent 70%);transform:translateX(-120%);animation:pmShine 3.6s ease-in-out 1.2s infinite}
 @keyframes pmShine{0%,55%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
@@ -19,3 +19,14 @@
 @keyframes pmFade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .pr-was[hidden],.pr-save-tag[hidden]{display:none}
 .pricing-page .pr-card:not(.pr-feat) .pr-price .pr-save-tag{background:#e8f0ff;color:#2456d6}
+/* Get started: botón azul de Jenny (blanco sobre la tarjeta destacada) */
+.pricing-page .pr-card .pr-start{position:relative;font-weight:600;gap:8px;transition:transform .2s ease,box-shadow .2s ease,background-color .2s ease,color .2s ease}
+.pricing-page .pr-card .pr-start::after{content:"→";display:inline-block;transition:transform .25s ease}
+.pricing-page .pr-card .pr-start:hover::after{transform:translateX(4px)}
+.pricing-page .pr-card:not(.pr-feat) .pr-start{background:#2456d6;border-color:#2456d6;color:#fff!important}
+.pricing-page .pr-card:not(.pr-feat) .pr-start:hover{background:#1c46b4;border-color:#1c46b4;transform:translateY(-2px);box-shadow:0 10px 22px -10px rgba(36,86,214,.6)}
+.pricing-page .pr-feat .pr-start{background:#fff;border-color:#fff;color:#12275f}
+.pricing-page .pr-feat .pr-start:hover{transform:translateY(-2px);box-shadow:0 10px 22px -10px rgba(1,8,40,.5)}
+.pricing-page .pr-card .pr-start:active{transform:scale(.97)}
+.pricing-page .pr-card .pr-start:focus-visible{outline:2px solid #2456d6;outline-offset:3px}
+.pricing-page .pr-feat .pr-start:focus-visible{outline-color:#fff}
