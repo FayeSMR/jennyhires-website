@@ -85,3 +85,9 @@ Verified the card glow visually, all section dividers removed, header/footer log
 ## Softer card glows
 
 Removed the broad circular halos from the Solutions card wrappers and the blue background on their ghost panels. Kept only subtle blue shadows attached to the actual main and floating cards, with smaller blur radii and lower opacity. The hero glow is unchanged. Verified the candidate card appearance, all three card styles, and absence of horizontal overflow. Changes remain local.
+
+## Full logo crop and stronger card shadows
+
+Found the logo clipping in the source SVG viewport: it ended at y=605, while the script lettering extends to y=634.78. Extended both navy and white wordmark viewports to y=646, leaving bottom padding without changing any paths. Updated image aspect ratios, intrinsic dimensions, and asset versions in the shared header, footers, and example workspace logo. The full lettering is now visible across all three local pages, including mobile.
+
+Raised card-shadow blue opacity to 12% for main cards and 14% for floating cards, keeping the same tight 28px/24px blur footprint. Verified the corrected logo geometry and appearance, shared page instances, mobile fit, and no horizontal overflow. Changes remain local.

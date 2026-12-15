@@ -95,14 +95,15 @@ html[data-theme=blue] .solutions-page main { background: radial-gradient(circle 
 .solutions-page .ss-visual { isolation: isolate; }
 .solutions-page .ss-visual::before { background: #fff; box-shadow: 0 20px 48px #101a3206; }
 .solutions-page .ss-visual::after { content: none; }
-.solutions-page .ss-card { box-shadow: 0 1px 0 #fff inset,0 2px 4px #101a3206,0 10px 28px #2456d612; }
-.solutions-page .ss-float { box-shadow: 0 2px 4px #101a3206,0 8px 24px #2456d614; }
+.solutions-page .ss-card { box-shadow: 0 1px 0 #fff inset,0 2px 4px #101a3206,0 10px 28px #2456d61f; }
+.solutions-page .ss-float { box-shadow: 0 2px 4px #101a3206,0 8px 24px #2456d624; }
 @media(max-width:1000px) { html[data-theme=blue] .solutions-page main { background: radial-gradient(circle 420px at 50% 550px,#cbdcff99 0,#e7efff88 40%,#ffffff00 100%),#fff; } }
 
 /* Preserve the SVG wordmark's proportions and keep it out of reveal transforms. */
 .header .wordmark,.footer .wordmark { flex-shrink: 0; width: max-content; min-width: max-content; line-height: 0; overflow: visible; }
-.header .wordmark img { width: 108px; height: auto; max-width: none; aspect-ratio: 448/125; object-fit: contain; }
-.footer .wordmark img { width: 122px; height: auto; max-width: none; aspect-ratio: 448/125; object-fit: contain; }
+.header .wordmark img { width: 108px; height: auto; max-width: none; aspect-ratio: 448/166; object-fit: contain; }
+.footer .wordmark img { width: 122px; height: auto; max-width: none; aspect-ratio: 448/166; object-fit: contain; }
+.qh-logo .qh-wordmark { width: 90px; height: auto; aspect-ratio: 448/166; }
 .footer .footer-top { transform: none!important; }
 @media(max-width:700px) { .header .wordmark img { width: 93px; } .footer .wordmark img { width: 108px; } }
 
