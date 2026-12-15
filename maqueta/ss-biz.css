@@ -26,3 +26,19 @@
 .bz .bz-btn u{text-decoration:none}
 .bz .bz-ok{background:#2456d6!important;color:#fff!important}.bz .bz-ok.is-ok{background:#1a7f4b!important}
 .bz .bz-edit{background:#fff!important;color:#12275f!important}
+/* escenas 1 y 3 */
+.s-brief{margin:6px 0 10px;min-height:2.7em;font-size:17px;line-height:1.35;font-weight:500;color:#0a0a0a}
+.s-search{display:none;align-items:center;gap:10px;padding:10px 0 12px;font-size:13px;color:#5a6580}
+.bz.searching .s-search{display:flex}
+.s-search i{width:14px;height:14px;border-radius:50%;border:2px solid #d5def5;border-top-color:#2456d6;animation:sSpin .8s linear infinite}
+@keyframes sSpin{to{transform:rotate(360deg)}}
+.bz-av.img{object-fit:cover;background:#dfe8ff}
+.bz .bz-chip.m{background:#e8f0ff!important;color:#2456d6!important}
+.bz .bz-chip.m.ready{background:#e3f6ea!important;color:#1a7f4b!important}
+.s-ck{width:22px;height:22px;border-radius:50%;border:2px solid #cfd8ee;flex:none;position:relative;transition:background-color .35s,border-color .35s}
+.bz-row.ck .s-ck{background:#1a7f4b;border-color:#1a7f4b}.bz-row.ck .s-ck::after{content:"";position:absolute;left:5px;top:3px;width:8px;height:4px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg)}
+.bz .bz-chip.prep{background:#f0f2f7!important;color:#5a6580!important}
+.bz .bz-chip.rev{background:#2456d6!important;color:#fff!important}
+.bz-chip{display:inline-flex;align-items:center;gap:7px}.bz-chip s{display:none;width:7px;height:7px;border-radius:50%;background:#9aa6c4;animation:sPulse 1s ease-in-out infinite}
+.bz-chip.prep s{display:block}.bz-chip u{text-decoration:none}
+@keyframes sPulse{50%{opacity:.25;transform:scale(.7)}}
