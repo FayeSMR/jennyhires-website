@@ -81,3 +81,7 @@ Moved the Solutions hero glow lower and expanded it outward. Removed the two rem
 Replaced the newsletter Join text with a white arrow in a circular button matching the footer blue, on all three pages. Locked header/footer logo display sizes to the SVG's original aspect ratio, disabled image dragging, and removed the footer reveal transform to prevent clipping or stretching during animation. The guided cursor now uses a 24×28 SVG with matching bounds, a non-scaling stroke, and an accurately aligned pointer tip outside the tilted workspace.
 
 Verified the card glow visually, all section dividers removed, header/footer logos loaded with consistent desktop and mobile proportions, the newsletter arrow fitting its field, and all three pages at 390px without horizontal overflow or browser errors. The viewport was reset afterward. Changes remain local.
+
+## Softer card glows
+
+Removed the broad circular halos from the Solutions card wrappers and the blue background on their ghost panels. Kept only subtle blue shadows attached to the actual main and floating cards, with smaller blur radii and lower opacity. The hero glow is unchanged. Verified the candidate card appearance, all three card styles, and absence of horizontal overflow. Changes remain local.
