@@ -10,3 +10,7 @@ html[data-theme=blue] .solutions-page main{background:radial-gradient(ellipse 14
 @keyframes akFloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-6px) rotate(3deg)}}
 .ad-head .ad-mark{width:52px;height:52px;filter:drop-shadow(0 4px 6px rgba(1,8,40,.25))}
 @media(prefers-reduced-motion:reduce){.ad-launch .ad-mark{animation:none}}
+/* saludo al pasar por encima */
+.ad-launch .ad-mark.ak-wave{animation:akWave .9s cubic-bezier(.3,1.4,.5,1)}
+@keyframes akWave{0%{transform:translateY(0) rotate(0)}25%{transform:translateY(-12px) rotate(-10deg) scale(1.12)}55%{transform:translateY(-4px) rotate(8deg) scale(1.08)}100%{transform:translateY(0) rotate(0) scale(1)}}
+.ad-launch .ad-mark svg{display:block}

@@ -12,3 +12,6 @@ html[data-theme=blue] main,.solutions-page main{background:
 /* el plano se funde por los lados también, sin cantos */
 @media (min-width:1001px){.qh-plane{-webkit-mask-image:linear-gradient(180deg,#000 50%,transparent 97%),linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,#000 50%,transparent 97%),linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%);mask-composite:intersect}}
 .ss-visual::before,.ss-visual::after,.ss-card::before{display:none!important}
+/* transición larga y suave al azul del pie (sin franja dura) */
+.footer::before{display:none!important}
+.platform-ending{padding-bottom:260px!important;background:linear-gradient(180deg,#2456d600 0,#2456d605 8%,#2456d60f 18%,#2456d624 30%,#2456d647 43%,#2456d675 57%,#2456d6a8 71%,#2456d6d4 85%,#2456d6f0 94%,#2456d6 100%) bottom/100% 420px no-repeat!important}
