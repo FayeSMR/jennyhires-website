@@ -51,3 +51,7 @@ Added more space between the hero subtitle and workspace preview. Replaced the b
 Created an editable local Resources page with the existing heading, shared header/footer, and introduction video. Removed the placeholder article grid, its subtitle and disclaimer, and the video-side heading and paragraph. The video is centered at a maximum width of 960px and fits smaller screens. Resources menu links now lead to this local page.
 
 Verified video playback (35 seconds), equal side margins on desktop and at 390px, no horizontal overflow, local Resources navigation, shared Ask Jenny open/close, and the existing Solutions tour. No browser errors were reported. Nothing was published.
+
+## Local Resources revision 2
+
+Increased space above the Resources title and between the title and video. The video now autoplays muted, retaining controls and looping playback. Updated the shared dropdown contact areas on both local pages: “See how Jenny could help your team move forward.” stays on one line, and Book a demo is a small black pill button with no arrow. Verified muted autoplay without pressing Play, desktop button appearance and single-line copy, mobile spacing at 390px, and no horizontal overflow or browser errors. Nothing was published.
