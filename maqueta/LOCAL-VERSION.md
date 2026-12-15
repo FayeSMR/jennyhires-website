@@ -73,3 +73,11 @@ The period toggle now shows the selected period's total ($50/$250/$150 monthly, 
 ## Pricing visual refinement
 
 Increased spacing above the pricing title and billing toggle, made the featured card a solid #2456d6, and added a larger circular blue glow fading outward behind the pricing section. Replaced font-glyph checks with consistent thin SVG circle-check icons, keeping them black on white cards and white on blue. Removed only the jobseeker card's placeholder-price note. Verified the full-page appearance, computed solid background, glow, icon masks, spacing, note removal, and absence of horizontal overflow or browser errors. Changes remain local.
+
+## Solutions, logo, and footer refinement
+
+Moved the Solutions hero glow lower and expanded it outward. Removed the two remaining section dividers and added blue circular light beneath all three solution visuals, including blue shadows beneath the floating cards. Reduced the desktop Resources heading slightly.
+
+Replaced the newsletter Join text with a white arrow in a circular button matching the footer blue, on all three pages. Locked header/footer logo display sizes to the SVG's original aspect ratio, disabled image dragging, and removed the footer reveal transform to prevent clipping or stretching during animation. The guided cursor now uses a 24×28 SVG with matching bounds, a non-scaling stroke, and an accurately aligned pointer tip outside the tilted workspace.
+
+Verified the card glow visually, all section dividers removed, header/footer logos loaded with consistent desktop and mobile proportions, the newsletter arrow fitting its field, and all three pages at 390px without horizontal overflow or browser errors. The viewport was reset afterward. Changes remain local.

@@ -1,6 +1,6 @@
 /* Local Resources page: the introduction video is the only resource for now. */
 .resources-page .rs { padding-block: 96px 72px; text-align: center; }
-.resources-page .rs h1 { font-size: clamp(42px,6vw,84px); font-weight: 500; line-height: 1.02; letter-spacing: -.055em; max-width: 19em; margin-inline: auto; }
+.resources-page .rs h1 { font-size: clamp(40px,5.6vw,78px); font-weight: 500; line-height: 1.02; letter-spacing: -.055em; max-width: 19em; margin-inline: auto; }
 .resources-video { display: flex; justify-content: center; padding-block: 0 80px; }
 .resources-video-player { display: block; width: min(100%,960px); height: auto; aspect-ratio: 16/9; object-fit: contain; background: #fff; border: 1px solid #e2e6ec; border-radius: 16px; }
 @media(max-width:700px) {

@@ -249,7 +249,7 @@ updateScrollEffects();
 
 if (!motionPreference.matches && 'IntersectionObserver' in window) {
   // Animate complete headings and information groups together, with no word or column staggering.
-  const revealTargets = [...document.querySelectorAll('.hero h1, .hero-description, .hero-actions, .tour-before-after, .product-tour, .audience-heading-row, .audience-grid, .about, .testimonials, .closing-intro, .footer-top, .solutions-hero-copy, .solution-detail, .solution-showcase')];
+  const revealTargets = [...document.querySelectorAll('.hero h1, .hero-description, .hero-actions, .tour-before-after, .product-tour, .audience-heading-row, .audience-grid, .about, .testimonials, .closing-intro, .solutions-hero-copy, .solution-detail, .solution-showcase')];
   revealTargets.forEach(target => target.classList.add('motion-reveal'));
   function reveal(target) {
     target.classList.add('is-revealed');

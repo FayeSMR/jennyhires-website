@@ -80,11 +80,32 @@ html[data-theme=blue] main { background: radial-gradient(circle 440px at 55% 330
 @media(max-width:700px) { .qh { padding-top: 64px; } }
 .qh-tour-toggle { position: absolute; top: 0; right: 20px; z-index: 7; border: 1px solid #e1e6ef; border-radius: 16px; background: #fff; color: #667187; padding: 6px 11px; font-size: 11px; }
 .qh-tour-toggle:hover { color: #2456d6; border-color: #b4cff8; }
-.qh .qh-cursor { opacity: 0; transition: transform .9s cubic-bezier(.45,.05,.2,1),opacity .2s; }
+.qh .qh-cursor { width: 24px; height: 28px; opacity: 0; transform-origin: top left; transition: transform .9s cubic-bezier(.45,.05,.2,1),opacity .2s; }
 .qh .qh-cursor.is-visible { opacity: 1; }
-.qh-cursor svg { display: block; width: 22px; height: 26px; }
+.qh-cursor svg { display: block; width: 100%; height: 100%; overflow: visible; shape-rendering: geometricPrecision; }
 .qh-row[role=button] { cursor: pointer; }
 .qh-lbody { min-height: 270px; }
 .qh-row[role=button]:focus-visible,.nav-page-link:focus-visible,.nav-trigger:focus-visible { outline: 2px solid #2456d6; outline-offset: 3px; }
 @media(max-width:1000px) { .qh-tour-toggle { top: -30px; right: 0; } .qh .qh-stage { margin-top: 78px; } }
 @media(prefers-reduced-motion:reduce) { .qh .qh-cursor,.qh-tour-toggle { display: none; } }
+
+/* Broader, lower Solutions halo and soft blue light beneath each example. */
+html[data-theme=blue] .solutions-page main { background: radial-gradient(circle 600px at 55% 450px,#cbdcff99 0,#e7efff88 40%,#ffffff00 100%),#fff; }
+.solutions-page .ss { border-top: 0; }
+.solutions-page .ss-visual { isolation: isolate; }
+.solutions-page .ss-visual::after { content: ''; position: absolute; z-index: -1; width: min(600px,115%); aspect-ratio: 1; left: 50%; top: 65%; transform: translate(-50%,-50%); background: radial-gradient(circle closest-side,#b4cff880 0,#dbe8ff55 45%,transparent 100%); pointer-events: none; }
+.solutions-page .ss-card { box-shadow: 0 1px 0 #fff inset,0 2px 4px #101a3208,0 28px 60px #2456d61c; }
+.solutions-page .ss-float { box-shadow: 0 2px 4px #101a3208,0 20px 48px #2456d62b; }
+@media(max-width:1000px) { html[data-theme=blue] .solutions-page main { background: radial-gradient(circle 420px at 50% 550px,#cbdcff99 0,#e7efff88 40%,#ffffff00 100%),#fff; } }
+
+/* Preserve the SVG wordmark's proportions and keep it out of reveal transforms. */
+.header .wordmark,.footer .wordmark { flex-shrink: 0; width: max-content; min-width: max-content; line-height: 0; overflow: visible; }
+.header .wordmark img { width: 108px; height: auto; max-width: none; aspect-ratio: 448/125; object-fit: contain; }
+.footer .wordmark img { width: 122px; height: auto; max-width: none; aspect-ratio: 448/125; object-fit: contain; }
+.footer .footer-top { transform: none!important; }
+@media(max-width:700px) { .header .wordmark img { width: 93px; } .footer .wordmark img { width: 108px; } }
+
+/* Rounded newsletter end with a footer-blue circular arrow control. */
+html[data-theme=blue] .footer .newsletter-input button { display: grid; place-items: center; background: #2456d6; color: #fff; border: 0; padding: 0; }
+.footer .newsletter-input button svg { display: block; width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+html[data-theme=blue] .footer .newsletter-input button:hover { background: #1c46b4; }
