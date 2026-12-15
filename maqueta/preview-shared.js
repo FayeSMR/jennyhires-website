@@ -33,7 +33,8 @@ document.addEventListener('keydown', event => {
 window.matchMedia('(min-width: 1101px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
 
 function alignDropdownList(panel) {
-  const trigger = document.querySelector('.nav-trigger');
+  const trigger = document.querySelector('.nav-trigger, .nav-page-link');
+  if (!trigger) return;
   const text = document.createRange();
   text.selectNodeContents(trigger);
   const labelLeft = text.getBoundingClientRect().left;
@@ -277,7 +278,7 @@ motionPreference.addEventListener('change', () => {
 
 // Opt-in width studies for the menu design review.
 const menuPreview = new URLSearchParams(location.search).get('menu-preview');
-if (['compact', 'balanced', 'wide'].includes(menuPreview)) {
+if (['compact', 'balanced', 'wide'].includes(menuPreview) && document.querySelector('.nav-trigger')) {
   const previewHeader = document.querySelector('.header');
   previewHeader.dataset.menuPreview = menuPreview;
   function alignMenuPreview() {

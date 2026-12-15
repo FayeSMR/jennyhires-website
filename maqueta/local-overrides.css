@@ -52,3 +52,13 @@ main { overflow-x: clip; }
  .js-rv .ss .ss-copy>.rv,.js-rv .ss-rev .ss-copy>.rv,.js-rv .ss .ss-visual.rv-img,.js-rv .ss-rev .ss-visual.rv-img { transform: none; }
  .lg-row { grid-template-columns: repeat(3,minmax(0,1fr)); }
 }
+
+/* Local revision 3: direct navigation and a white hero, with colour lower down. */
+.header .desktop-nav .nav-page-link { font-size: 14px; font-weight: 600; line-height: 1.2; padding-block: 12px; color: #222; white-space: nowrap; }
+.header .desktop-nav .nav-page-link:hover { opacity: 1; color: #2456d6; }
+.qh-copy h1 { font-size: clamp(36px,3.9vw,60px); }
+.qh-sub { font-size: 13px; }
+html[data-theme=blue] body { background: #fff; }
+html[data-theme=blue] main { background: linear-gradient(180deg,#fff 0,#fff calc(100% - 640px),#e8f0ff 100%); }
+#candidate-discovery { border-top: 0; }
+@media (max-width: 700px) { .qh-copy h1 { font-size: clamp(32px,8vw,42px); } }

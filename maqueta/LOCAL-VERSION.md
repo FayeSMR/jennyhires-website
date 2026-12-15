@@ -19,3 +19,9 @@ Changes in this worktree stay local until publication is explicitly requested.
 The hero copy is smaller, and the desktop workspace now reflows within the page so its rightmost badge and text remain visible. The three numbered section labels are removed. The follow-up decision card now uses real buttons with a stable grid, a reserved status line, and one selected state at a time. Overrides live in `local-overrides.css`; interaction updates are in `local-preview.js`.
 
 Checked at 1210, 1024, 390, and 320px: no page overflow, full workspace and badge visibility, and decision buttons remain visible without label overflow. Repeated decision changes keep the card dimensions stable. Changes remain local.
+
+## Local revision 3
+
+Reduced the hero copy again, made its background white, and moved the blue fade to the bottom of the main page. Removed the hero action link and the divider above Candidate discovery. The header now contains direct Solutions, Resources, and Pricing links, with no Who we serve entry or dropdown arrows. Solutions opens locally; Resources and Pricing open their existing reference preview pages.
+
+Verified both external navigation destinations, the mobile menu, repeated decision changes, and absence of horizontal overflow. No browser errors were reported. This revision is local only.
