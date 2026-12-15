@@ -51,7 +51,3 @@ html[data-theme=blue] .solutions-page main{background:radial-gradient(ellipse 14
 /* Mientras carga el 3D no se ve el botón viejo: el lanzador entra de una vez cuando el astronauta está listo */
 .ad-launch{transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,opacity .35s}
 .ak-wait .ad-launch{opacity:0;pointer-events:none}
-
-/* sobre la escena de Solutions el globo se esconde para no tapar la demo; el astronauta se queda */
-.ad-launch:has(.ad-mark[data-three='1'])::before,.ad-launch:has(.ad-mark[data-three='1'])::after{transition:opacity .25s,background .2s,color .2s}
-.ask-quiet .ad-launch:has(.ad-mark[data-three='1'])::before,.ask-quiet .ad-launch:has(.ad-mark[data-three='1'])::after{opacity:0}
