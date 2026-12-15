@@ -12,6 +12,8 @@ Run from this worktree:
 
 Open http://localhost:4174/maqueta/solutions.html
 
+The local Resources page is at http://localhost:4174/maqueta/resources.html. Its video reuses `../assets/video/jenny-hires-launch.mp4`, which matches the reference Resources video. `local-chat.js` supplies the shared local Ask Jenny interaction on both pages.
+
 Changes in this worktree stay local until publication is explicitly requested.
 
 ## Local revision 2
@@ -43,3 +45,9 @@ Pricing now opens an arrowless dropdown too, containing View pricing, Book a dem
 ## Local revision 7
 
 Added more space between the hero subtitle and workspace preview. Replaced the blue fade at the end of the main page with a circular blue glow behind the hero and preview, fading out to white. Removed the customer-logo block and its placeholder text, retaining a white spacer (180px desktop, 120px mobile). Checked the desktop appearance and mobile layout at 390px, with no horizontal overflow or browser errors. Changes remain local.
+
+## Local Resources revision 1
+
+Created an editable local Resources page with the existing heading, shared header/footer, and introduction video. Removed the placeholder article grid, its subtitle and disclaimer, and the video-side heading and paragraph. The video is centered at a maximum width of 960px and fits smaller screens. Resources menu links now lead to this local page.
+
+Verified video playback (35 seconds), equal side margins on desktop and at 390px, no horizontal overflow, local Resources navigation, shared Ask Jenny open/close, and the existing Solutions tour. No browser errors were reported. Nothing was published.
