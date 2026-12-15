@@ -54,3 +54,6 @@
 .sso-title button{font-size:clamp(20px,2.3vw,34px)!important;white-space:nowrap!important;letter-spacing:-.045em!important}
 .sso-list .sso-item{padding:18px 0 18px 26px}
 .sso-list .sso-item::before{top:18px;bottom:18px}
+
+/* la tarjeta de la demo se corre a la izquierda para no chocar con Ask Jenny (el lanzador ocupa unos 200px de la esquina) */
+@media(min-width:901px) and (max-width:1699px){.sso-right .ss-visual{translate:-90px 0}}
