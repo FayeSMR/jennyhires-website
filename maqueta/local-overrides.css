@@ -112,3 +112,11 @@ html[data-theme=blue] .solutions-page main { background: radial-gradient(circle 
 html[data-theme=blue] .footer .newsletter-input button { display: grid; place-items: center; background: #2456d6; color: #fff; border: 0; padding: 0; }
 .footer .newsletter-input button svg { display: block; width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 html[data-theme=blue] .footer .newsletter-input button:hover { background: #1c46b4; }
+
+/* Barra de oferta: conserva el azul de antes, pero más fina que la original */
+html[data-theme=blue] body .offer-banner{min-height:0;padding:11px 56px;gap:14px}
+html[data-theme=blue] body .offer-banner p{font-size:13px;line-height:1.4}
+html[data-theme=blue] body .offer-banner a.offer-claim{min-height:0;height:auto;padding:5px 14px;font-size:12px;line-height:1.4;border-radius:999px}
+@media(max-width:700px){html[data-theme=blue] body .offer-banner{padding:9px 40px 9px 16px;min-height:0}html[data-theme=blue] body .offer-banner p{font-size:12px}}
+/* Solutions y Pricing se veían más bajos que el logo: se suben 3px */
+@media(min-width:901px){.header nav{position:relative;top:-3px}}
