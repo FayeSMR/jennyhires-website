@@ -36,7 +36,7 @@ html[data-theme=blue] .solutions-page main{background:radial-gradient(ellipse 14
 
 /* La colita de la burbuja se mueve y cambia de color junto con ella (antes se despegaba) */
 .ad-launch:has(.ad-mark[data-three='1']){--bub:#fff;--bubtxt:#010828}
-.ad-launch:has(.ad-mark[data-three='1']):hover{--bub:#2456d6;--bubtxt:#fff}
+.ad-launch:has(.ad-mark[data-three='1']):hover{--bub:#fff;--bubtxt:#2456d6}
 .ad-launch:has(.ad-mark[data-three='1'])::after{background:var(--bub);color:var(--bubtxt);transition:background .2s,color .2s;animation:akBubble 5s ease-in-out 1s infinite}
 .ad-launch:has(.ad-mark[data-three='1'])::before{background:var(--bub);transition:background .2s;animation:akTail 5s ease-in-out 1s infinite;z-index:1;box-shadow:none}
 .ad-launch:has(.ad-mark[data-three='1']):hover::after{background:var(--bub);color:var(--bubtxt)}
@@ -51,3 +51,6 @@ html[data-theme=blue] .solutions-page main{background:radial-gradient(ellipse 14
 /* Mientras carga el 3D no se ve el botón viejo: el lanzador entra de una vez cuando el astronauta está listo */
 .ad-launch{transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,opacity .35s}
 .ak-wait .ad-launch{opacity:0;pointer-events:none}
+/* el pie deja aire abajo para que Ask Jenny no tape sus enlaces, y la burbuja se queda blanca en hover para no perderse sobre el pie azul */
+.footer{padding-bottom:150px}
+@media(max-width:600px){.footer{padding-bottom:90px}}
