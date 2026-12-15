@@ -1,0 +1,37 @@
+/* Opciones de presentación de las tres secciones (se activan con ss-options.js) */
+.ssp-stage>.ss.sso-src{display:none}
+.sso{position:absolute;inset:0 0 56px;display:grid;grid-template-columns:1fr 1fr;gap:88px;align-items:center;width:min(1360px,calc(100% - 64px));margin:auto}
+.sso-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s cubic-bezier(.22,1,.36,1)}
+.sso-body>div{overflow:hidden;min-height:0}
+/* Opción lista: títulos + imagen que cambia */
+.sso-list .sso-item{position:relative;padding:18px 0 18px 26px}
+.sso-list .sso-item::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:3px;border-radius:3px;background:#2456d6;transform:scaleY(0);transform-origin:0 0;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.sso-list .sso-item.on::before{transform:scaleY(1)}
+.sso-title{margin:0}
+.sso-title button{all:unset;cursor:pointer;display:block;font-size:clamp(30px,3.4vw,52px);line-height:1.08;letter-spacing:-.05em;font-weight:500;color:#a4adc0;transition:color .4s ease}
+.sso-title button:hover{color:#5d6a87}
+.sso-item.on .sso-title button{color:#0a0a0a}
+.sso-item.on .sso-body{grid-template-rows:1fr}
+.sso-item .sso-body .ss-intro{margin-top:18px;opacity:0;transform:translateY(8px);transition:opacity .5s ease .15s,transform .5s ease .15s}
+.sso-item .sso-body .ss-feats{opacity:0;transition:opacity .5s ease .25s}
+.sso-item.on .sso-body .ss-intro,.sso-item.on .sso-body .ss-feats{opacity:1;transform:none}
+.sso-list .sso-right{position:relative;height:min(520px,62vh)}
+.sso-list .sso-vis{position:absolute;inset:0;display:grid;align-items:center;opacity:0!important;transform:translateY(18px) scale(.96)!important;transition:opacity .6s ease,transform .7s cubic-bezier(.22,1,.36,1)!important;pointer-events:none}
+.sso-list .sso-vis.on{opacity:1!important;transform:none!important;pointer-events:auto}
+/* Opción pila: tarjetas, la activa abierta y las demás como píldoras */
+.sso-stack .sso-left{position:relative;display:grid}
+.sso-stack .sso-copy{grid-area:1/1;opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .6s cubic-bezier(.22,1,.36,1);pointer-events:none}
+.sso-stack .sso-copy.on{opacity:1;transform:none;pointer-events:auto}
+.sso-stack .sso-right{display:flex;flex-direction:column;gap:12px;align-items:center}
+.sso-card{width:min(540px,100%);background:#ffffffd9;border:1px solid #e3eafb;border-radius:22px;box-shadow:0 18px 44px -22px #12275f4d;transition:transform .55s cubic-bezier(.22,1,.36,1),opacity .4s ease,box-shadow .4s ease;transform:scale(.94);opacity:.78}
+.sso-card.on{transform:none;opacity:1;box-shadow:0 30px 70px -28px #2456d680}
+.sso-pill{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:12px;width:100%;padding:16px 22px;font-size:15px;font-weight:600;color:#12275f}
+.sso-pill i{width:9px;height:9px;border-radius:50%;background:#b4cff8;transition:background .3s ease,transform .3s ease}
+.sso-card.on .sso-pill i{background:#2456d6;transform:scale(1.3)}
+.sso-pill:focus-visible,.sso-title button:focus-visible{outline:2px solid #2456d6;outline-offset:3px;border-radius:10px}
+.sso-card.on .sso-body{grid-template-rows:1fr}
+.sso-card .sso-body>div{padding:0 18px}.sso-card.on .sso-body>div{padding-bottom:18px}
+.sso-card .ss-visual{opacity:1!important;transform:none!important;position:relative}
+.sso-card .ss-visual{zoom:.8}
+.sso-card .ss-card{box-shadow:none;border-color:#eef2fb;max-width:none}
+@media(prefers-reduced-motion:reduce){.sso *{transition:none!important}}
