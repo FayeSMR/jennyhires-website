@@ -43,7 +43,7 @@ localDecisions.forEach(button=>button.addEventListener('click',()=>{
 const tourStage=document.querySelector('.qh-stage');
 const tourCursor=document.createElement('div');
 tourCursor.className='qh-cursor';tourCursor.setAttribute('aria-hidden','true');
-tourCursor.innerHTML='<svg viewBox="0 0 24 28" preserveAspectRatio="xMinYMin meet" fill="none"><path d="M3 2L21 16L13 17L10 25L6 23L9 16L3 19V2Z" fill="#101a32" stroke="white" stroke-width="1.8" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>';
+tourCursor.innerHTML='<img src="assets/macos-arrow.png" width="28" height="40" alt="" decoding="sync" draggable="false">';
 const tourToggle=document.createElement('button');tourToggle.type='button';tourToggle.className='qh-tour-toggle';tourToggle.textContent='Pause preview';
 tourStage.append(tourCursor,tourToggle);
 let tourRevision=0,tourPlaying=true,tourVisible=false;
@@ -73,7 +73,7 @@ async function runLocalTour(){
    const target=tourStage.querySelector(selector);if(!target)continue;
    const area=tourStage.getBoundingClientRect(),box=target.getBoundingClientRect();
    tourCursor.classList.remove('click');
-   tourCursor.style.transform=`translate(${box.left-area.left+box.width*.55-3}px,${box.top-area.top+box.height*.55-2}px)`;
+   tourCursor.style.transform=`translate(${box.left-area.left+box.width*.55-5}px,${box.top-area.top+box.height*.55-5}px)`;
    tourCursor.classList.add('is-visible');
    await tourWait(950);if(!active())return;
    tourCursor.classList.add('click');action(target);

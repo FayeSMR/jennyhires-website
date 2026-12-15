@@ -80,9 +80,10 @@ html[data-theme=blue] main { background: radial-gradient(circle 440px at 55% 330
 @media(max-width:700px) { .qh { padding-top: 64px; } }
 .qh-tour-toggle { position: absolute; top: 0; right: 20px; z-index: 7; border: 1px solid #e1e6ef; border-radius: 16px; background: #fff; color: #667187; padding: 6px 11px; font-size: 11px; }
 .qh-tour-toggle:hover { color: #2456d6; border-color: #b4cff8; }
-.qh .qh-cursor { width: 24px; height: 28px; opacity: 0; transform-origin: top left; transition: transform .9s cubic-bezier(.45,.05,.2,1),opacity .2s; }
+.qh .qh-cursor { width: 28px; height: 40px; opacity: 0; filter: none; transform-origin: top left; transition: transform .9s cubic-bezier(.45,.05,.2,1),opacity .2s; }
 .qh .qh-cursor.is-visible { opacity: 1; }
-.qh-cursor svg { display: block; width: 100%; height: 100%; overflow: visible; shape-rendering: geometricPrecision; }
+.qh-cursor img { display: block; width: 100%; height: 100%; max-width: none; object-fit: contain; user-select: none; }
+.qh-cursor::after { left: -3px; top: -3px; }
 .qh-row[role=button] { cursor: pointer; }
 .qh-lbody { min-height: 270px; }
 .qh-row[role=button]:focus-visible,.nav-page-link:focus-visible,.nav-trigger:focus-visible { outline: 2px solid #2456d6; outline-offset: 3px; }

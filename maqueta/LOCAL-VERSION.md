@@ -91,3 +91,7 @@ Removed the broad circular halos from the Solutions card wrappers and the blue b
 Found the logo clipping in the source SVG viewport: it ended at y=605, while the script lettering extends to y=634.78. Extended both navy and white wordmark viewports to y=646, leaving bottom padding without changing any paths. Updated image aspect ratios, intrinsic dimensions, and asset versions in the shared header, footers, and example workspace logo. The full lettering is now visible across all three local pages, including mobile.
 
 Raised card-shadow blue opacity to 12% for main cards and 14% for floating cards, keeping the same tight 28px/24px blur footprint. Verified the corrected logo geometry and appearance, shared page instances, mobile fit, and no horizontal overflow. Changes remain local.
+
+## Native macOS animation cursor
+
+Replaced the custom SVG pointer with the macOS `NSCursor.arrow` image, exported from the system's 140×200 representation for a crisp 28×40 logical display. The click hotspot is (5,5); animation movement and click rings use that point. Kept the cursor outside the tilted workspace and removed the extra CSS shadow because the native asset includes its own rendering. Verified the asset loading, natural/display dimensions, movement and click-target appearance, with no browser errors. Changes remain local.
