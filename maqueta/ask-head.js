@@ -5,7 +5,7 @@
   const load = async () => svgText || (svgText = await (await fetch('assets/brand/jenny-mark.svg')).text());
   const heads = [];
   const wire = async (mark) => {
-    if (mark.dataset.alive) return; mark.dataset.alive = '1';
+    if (mark.dataset.alive || mark.dataset.three==='1') return; mark.dataset.alive = '1';
     let txt; try { txt = await load(); } catch { return; }
     mark.innerHTML = txt; const svg = mark.querySelector('svg'); svg.style.cssText = 'width:100%;height:100%;overflow:visible;transform-style:preserve-3d;transition:transform .25s ease-out';
     const eyes = [...svg.querySelectorAll('g')].filter((g) => g.querySelector('path[fill="#010828"]') && /scale\(162/.test(g.getAttribute('transform') || ''));
@@ -18,6 +18,7 @@
   const draw = () => {
     raf = 0;
     heads.forEach((h) => {
+      if (h.mark.dataset.three==='1') return;
       const r = h.mark.getBoundingClientRect(); if (!r.width) return;
       const dx = Math.max(-1, Math.min(1, (mx - (r.left + r.width / 2)) / 420)), dy = Math.max(-1, Math.min(1, (my - (r.top + r.height / 2)) / 420));
       h.eyes.forEach((g, i) => g.setAttribute('transform', `translate(${h.base[i][0] + dx * 11} ${h.base[i][1] + dy * 8 + (1 - h.blink) * 12}) scale(162 ${162 * h.blink})`));
