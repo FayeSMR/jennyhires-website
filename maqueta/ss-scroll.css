@@ -1,0 +1,27 @@
+/* Escena de scroll de Solutions (solo la crea ss-scroll.js en escritorio) */
+.ssp{position:relative;height:330vh}
+.ssp-anchor{position:absolute;left:0;width:1px;height:1px;scroll-margin-top:0;pointer-events:none}
+.ssp-stick{position:sticky;top:84px;height:calc(100vh - 84px);min-height:560px;display:flex;flex-direction:column}
+.ssp-stage{position:relative;flex:1}
+.ssp-stage>.ss{position:absolute;inset:0;margin:auto;padding:0 0 56px;border:0;align-content:center;opacity:0;visibility:hidden;transform:translateY(36px);transition:opacity .6s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1),visibility 0s .7s}
+.ssp-stage>.ss.is-on{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.ssp-stage>.ss.is-past{transform:translateY(-36px)}
+/* menos texto: solo el título de cada paso, sin numeración de plantilla */
+.ssp .ss-feats{margin:26px 0 0}
+.ssp .ss-feats li{padding:13px 0;grid-template-columns:14px 1fr}
+.ssp .ss-feats li::before{content:"";width:6px;height:6px;border-radius:50%;background:#2456d6;padding:0;align-self:center;justify-self:start}
+.ssp .ss-feats li p{display:none}
+.ssp .ss-feats li:nth-child(n+4){display:none}
+.ssp .ss-intro{font-size:16px;max-width:440px}
+/* el texto y el visual entran escalonados cuando la sección se activa */
+.ssp-stage>.ss .ss-copy>*,.ssp-stage>.ss .ss-visual{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .7s cubic-bezier(.22,1,.36,1)}
+.ssp-stage>.ss.is-on .ss-copy>*,.ssp-stage>.ss.is-on .ss-visual{opacity:1;transform:none}
+.ssp-stage>.ss.is-on .ss-copy>:nth-child(2){transition-delay:.08s}.ssp-stage>.ss.is-on .ss-copy>:nth-child(3){transition-delay:.16s}.ssp-stage>.ss.is-on .ss-visual{transition-delay:.12s}
+/* guía de progreso */
+.ssp-rail{display:flex;justify-content:center;gap:10px;padding-bottom:22px}
+.ssp-rail a{position:relative;display:grid;gap:8px;min-width:150px;padding:0 6px;text-decoration:none;color:#8a93a6;font-size:13px;font-weight:500;text-align:left;transition:color .3s ease}
+.ssp-rail a.on{color:#0a0a0a}
+.ssp-rail a:hover{color:#2456d6}
+.ssp-rail i{display:block;height:3px;border-radius:3px;background:#dde5f3;overflow:hidden;position:relative}
+.ssp-rail i::after{content:"";position:absolute;inset:0;background:#2456d6;transform-origin:0 50%;transform:scaleX(var(--f,0))}
+.ssp-rail a:focus-visible{outline:2px solid #2456d6;outline-offset:4px;border-radius:4px}
