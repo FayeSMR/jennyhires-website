@@ -1,7 +1,7 @@
 /* Bucles tipo vídeo para los visuales de las tres secciones */
 .dm-h{opacity:0!important;transform:translateY(14px) scale(.98)!important}
 .dm-in{transition:opacity .55s ease,transform .7s cubic-bezier(.22,1,.36,1)}
-.dm-cursor{position:absolute;left:0;top:0;width:22px;height:22px;z-index:30;pointer-events:none;opacity:0;transition:transform 1s cubic-bezier(.45,.05,.25,1),opacity .4s ease;filter:drop-shadow(0 3px 5px #12275f55)}
+.dm-cursor{position:absolute;left:0;top:0;width:22px;height:22px;z-index:30;pointer-events:none;opacity:0;transition:transform .6s cubic-bezier(.45,.05,.25,1),opacity .4s ease;filter:drop-shadow(0 3px 5px #12275f55)}
 .dm-cursor.on{opacity:1}
 .dm-cursor.press{scale:.9}
 .dm-hit{animation:dmTap .6s ease}

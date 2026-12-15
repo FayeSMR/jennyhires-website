@@ -9,7 +9,8 @@
   const tween = (ring, to) => new Promise((res) => { const t0 = performance.now(); const f = (t) => { const k = Math.min(1, (t - t0) / 800); ring.style.setProperty('--p', (to * (1 - Math.pow(1 - k, 3))).toFixed(1)); k < 1 ? requestAnimationFrame(f) : res(); }; requestAnimationFrame(f); });
   vis.forEach((v) => {
     const cur = document.createElement('div'); cur.className = 'dm-cursor'; cur.innerHTML = ARROW; v.append(cur);
-    const items = [...v.querySelectorAll(SEL)].filter((e) => !e.parentElement.closest('.ss-float') || e.classList.contains('ss-float'));
+    const all = [...v.querySelectorAll(SEL)].filter((e) => !e.parentElement.closest('.ss-float') || e.classList.contains('ss-float'));
+    const items = all.filter((e) => !all.some((o) => o !== e && o.contains(e)));
     const rings = new Map([...v.querySelectorAll('.qh-ring')].map((r) => [r, parseFloat(getComputedStyle(r).getPropertyValue('--p')) || 80]));
     const brief = v.querySelector('.ss-brief'); const briefText = brief ? brief.textContent : '';
     const acts = [...v.querySelectorAll('.ss-a')];
@@ -29,8 +30,8 @@
           e.classList.add('dm-in'); e.classList.remove('dm-h');
           if (e === brief) { brief.classList.add('dm-caret'); for (let i = 1; i <= briefText.length; i++) { if (!live()) return; brief.textContent = briefText.slice(0, i); await sleep(22); } brief.classList.remove('dm-caret'); continue; }
           e.querySelectorAll('.qh-ring').forEach((r) => tween(r, rings.get(r)));
-          if (!e.classList.contains('ss-float')) { cur.classList.add('on'); await sleep(250); move(e, .35, .5); await sleep(900); await press(e); }
-          await sleep(450);
+          if (!e.classList.contains('ss-float')) { cur.classList.add('on'); await sleep(120); move(e, .35, .5); await sleep(650); await press(e); }
+          await sleep(220);
         }
         for (const a of acts) { if (!live()) return; move(a); await sleep(900); await press(a); }
         await sleep(2400);
