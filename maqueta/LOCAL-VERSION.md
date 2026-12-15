@@ -95,3 +95,13 @@ Raised card-shadow blue opacity to 12% for main cards and 14% for floating cards
 ## Native macOS animation cursor
 
 Replaced the custom SVG pointer with the macOS `NSCursor.arrow` image, exported from the system's 140×200 representation for a crisp 28×40 logical display. The click hotspot is (5,5); animation movement and click rings use that point. Kept the cursor outside the tilted workspace and removed the extra CSS shadow because the native asset includes its own rendering. Verified the asset loading, natural/display dimensions, movement and click-target appearance, with no browser errors. Changes remain local.
+
+## Shareable preview — December 15, 2026
+
+Published the version at commit `8411122` as a separate Vercel preview:
+
+https://jennyhires-preview-26095etla-faye-smernou-s-projects.vercel.app/maqueta/solutions.html
+
+Resources and Pricing are included and linked within this preview. Deployment ID: `dpl_FpGf1FqU9KaWe2kkPRJUxyC2VxgM`. Only the 40 runtime files were packaged; local notes and development helpers were excluded. The existing production deployment was not replaced.
+
+Verified Vercel READY status, unauthenticated HTTP access to all 40 files, the latest headings and complete logo viewport, the macOS cursor image, and partial-content video streaming. Opened the public preview and verified the page, menu, logo, and cursor load successfully.
