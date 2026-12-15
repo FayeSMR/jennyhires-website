@@ -6,9 +6,10 @@ if (!matchMedia('(max-width:600px)').matches && !navigator.connection?.saveData)
     if (mark.dataset.three) return; mark.dataset.three = 'pending';
     const canvas = document.createElement('canvas'); canvas.className = 'ak3d';
     try {
-      const api = await mountJennyBlender(canvas, { follow: true, framing: 'head', cancelled: () => !mark.isConnected });
+      const api = await mountJennyBlender(canvas, { follow: true, framing: mark.closest('.ad-launch') ? 'full' : 'head', cancelled: () => !mark.isConnected });
       mark.replaceChildren(canvas); mark.dataset.three = '1'; mark._jenny = api;
       api.play('wave'); setTimeout(() => api.play('idle'), 3400);
+      if (mark.closest('.ad-launch')) setInterval(() => { if (api.action === 'idle' && !document.hidden) { api.play('wave'); setTimeout(() => api.play('idle'), 2600); } }, 9000);
     } catch { delete mark.dataset.three; }
   };
   const scan = () => document.querySelectorAll('.ad-launch .ad-mark,.ad-head .ad-mark').forEach(mount);
