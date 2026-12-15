@@ -33,7 +33,7 @@ document.addEventListener('keydown', event => {
 window.matchMedia('(min-width: 1101px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
 
 function alignDropdownList(panel) {
-  const trigger = document.querySelector('.nav-trigger, .nav-page-link');
+  const trigger = document.querySelector('.nav-page-link, .nav-trigger');
   if (!trigger) return;
   const text = document.createRange();
   text.selectNodeContents(trigger);

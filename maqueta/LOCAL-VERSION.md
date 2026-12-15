@@ -25,3 +25,9 @@ Checked at 1210, 1024, 390, and 320px: no page overflow, full workspace and badg
 Reduced the hero copy again, made its background white, and moved the blue fade to the bottom of the main page. Removed the hero action link and the divider above Candidate discovery. The header now contains direct Solutions, Resources, and Pricing links, with no Who we serve entry or dropdown arrows. Solutions opens locally; Resources and Pricing open their existing reference preview pages.
 
 Verified both external navigation destinations, the mobile menu, repeated decision changes, and absence of horizontal overflow. No browser errors were reported. This revision is local only.
+
+## Local revision 4
+
+Restored the wide, smooth Solutions and Resources dropdowns while retaining page-name navigation. Adjacent chevrons open the menus; Escape closes them. Who we serve remains removed. The workspace cursor tour moves through tabs, selects example profiles, and highlights the draft outreach control. A Play/Pause control is provided, manual workspace interaction pauses the tour, and reduced-motion preferences disable it. The tour pauses offscreen or in a hidden tab.
+
+Verified both dropdowns, Escape, cursor movement, manual tab selection, Play/Pause, and mobile navigation. No horizontal overflow or browser errors were reported. No changes were published.
