@@ -86,3 +86,6 @@ html[data-theme=blue] .pr-feat{background:linear-gradient(160deg,#2456d6,#1c46b4
 .qh-copy .qh-actions,.iv-cta{justify-content:center}
 .pr .button{display:inline-flex}
 .pr-toggle{margin-inline:auto}
+
+/* Instagram del pie: enlace real */
+a.social-button{display:inline-flex;align-items:center;justify-content:center}
