@@ -31,3 +31,7 @@ Verified both external navigation destinations, the mobile menu, repeated decisi
 Restored the wide, smooth Solutions and Resources dropdowns while retaining page-name navigation. Adjacent chevrons open the menus; Escape closes them. Who we serve remains removed. The workspace cursor tour moves through tabs, selects example profiles, and highlights the draft outreach control. A Play/Pause control is provided, manual workspace interaction pauses the tour, and reduced-motion preferences disable it. The tour pauses offscreen or in a hidden tab.
 
 Verified both dropdowns, Escape, cursor movement, manual tab selection, Play/Pause, and mobile navigation. No horizontal overflow or browser errors were reported. No changes were published.
+
+## Local revision 5
+
+Solutions and Resources are once again single dropdown controls: hover or click the label to open the panel, with no arrow or separate toggle. Pricing remains a page link. Added 40px above the desktop hero (88px total top padding), with 64px top padding on small screens. The cursor tour remains intact. Verified menu opening, keyboard toggling, Escape, and absence of horizontal overflow or browser errors.
