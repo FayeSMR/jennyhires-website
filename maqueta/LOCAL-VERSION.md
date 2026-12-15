@@ -69,3 +69,7 @@ Verified identical desktop header geometry and fonts across all three pages, rea
 Changed the heading to “Find the right plan for you” and removed the introductory paragraph, top booking button, and Pricing video block. Reworked the cards to follow the supplied layout: left-aligned plan details, price, full-width Get started button, divider, Features heading, and checked feature lists. Kept the existing blue/white palette, plan names, draft monthly rates, features, and notes. No card logos were added. Removed the separate billing labels.
 
 The period toggle now shows the selected period's total ($50/$250/$150 monthly, or $600/$3,000/$1,800 yearly) with the corresponding per-seat unit. The black dropdown demo buttons are smaller (32px high). Verified both billing states, visible button text, CTA placement above features, requested removals, and a single-column layout at 390px without overflow or browser errors. Shared navigation remains consistent. Changes remain local.
+
+## Pricing visual refinement
+
+Increased spacing above the pricing title and billing toggle, made the featured card a solid #2456d6, and added a larger circular blue glow fading outward behind the pricing section. Replaced font-glyph checks with consistent thin SVG circle-check icons, keeping them black on white cards and white on blue. Removed only the jobseeker card's placeholder-price note. Verified the full-page appearance, computed solid background, glow, icon masks, spacing, note removal, and absence of horizontal overflow or browser errors. Changes remain local.
