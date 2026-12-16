@@ -54,3 +54,12 @@ html[data-theme=blue] .solutions-page main{background:radial-gradient(ellipse 14
 /* el pie deja aire abajo para que Ask Jenny no tape sus enlaces, y la burbuja se queda blanca en hover para no perderse sobre el pie azul */
 .footer{padding-bottom:150px}
 @media(max-width:600px){.footer{padding-bottom:90px}}
+
+/* Accesibilidad: textos grises de la demo con contraste suficiente (WCAG AA, 4.5:1), mismo aspecto */
+.qh-crumb,.qh-crumb span,.qh-tabs span:not(.on){color:#767676}
+.qh-who small,.qh-draft small,.mini-note small,.qh-sw small,.ss-label,.ss-float small,.ss-feats li::before{color:#6f6f6f}
+.ss-decision-card .ss-decision-status{color:#6f6f6f}
+.qh-listhead small{color:#6f6f6f}
+.qh-search,.qh-detail small,.qh-draft small,.ss-decision-card small{color:#6f6f6f}
+.pr-desc,.pr-note,.pr-price span{color:#6f6f6f}
+html[data-theme=blue] .pr-feat .pr-desc,html[data-theme=blue] .pr-feat .pr-note,html[data-theme=blue] .pr-feat .pr-price span{color:#eef3ff}
