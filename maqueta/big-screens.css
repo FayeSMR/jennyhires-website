@@ -1,0 +1,15 @@
+
+/* Pantallas grandes: el diseño tiene un ancho máximo de ~1360 px y se veía pequeño en monitores de 27" o más.
+   Se amplía en escalones (zoom), de modo que el layout vea un ancho de ~1700 a ~2000 px, donde ya está probado.
+   Con zoom, las unidades vh no se escalan: las alturas que dependen de la ventana se dividen por --z. */
+@media (min-width: 2000px) { :root { --z: 1.2; } }
+@media (min-width: 2400px) { :root { --z: 1.4; } }
+@media (min-width: 3000px) { :root { --z: 1.7; } }
+@media (min-width: 3700px) { :root { --z: 2; } }
+@media (min-width: 2000px) {
+  html { zoom: var(--z); }
+  .ssp { height: calc(600vh / var(--z)) !important; }
+  .ssp-stick { height: calc(100vh / var(--z) - 84px) !important; }
+  .sso-list .sso-right { height: min(640px, calc(76vh / var(--z))) !important; }
+  .demo-enquiry { max-height: calc(100dvh / var(--z) - 40px) !important; }
+}
