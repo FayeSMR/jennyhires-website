@@ -1,0 +1,8 @@
+# JennyHires
+
+> Jenny is an AI recruiting colleague. She searches your candidates and public jobs, explains every match, and prepares drafts you approve.
+
+## Pages
+- [Solutions](https://jennyhires.com/): what Jenny does for recruiters: find candidates, develop business, make more placements
+- [Pricing](https://jennyhires.com/jennyhires-web/maqueta/pricing)
+- [Resources](https://jennyhires.com/jennyhires-web/maqueta/resources)
